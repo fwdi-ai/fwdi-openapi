@@ -50985,7 +50985,7 @@
         "security": [
           {
             "ServiceAccountBearer": [
-              "models:read"
+              "deployments:write"
             ]
           }
         ],
@@ -50997,7 +50997,7 @@
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
-          "models:read"
+          "deployments:write"
         ],
         "x-fwdi-stability": "stable"
       }
@@ -57024,7 +57024,7 @@
         "security": [
           {
             "ServiceAccountBearer": [
-              "usage:read"
+              "policies:read"
             ]
           }
         ],
@@ -57036,7 +57036,7 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
-          "usage:read"
+          "policies:read"
         ],
         "x-fwdi-stability": "preview"
       }
@@ -57150,7 +57150,7 @@
         "security": [
           {
             "ServiceAccountBearer": [
-              "usage:read"
+              "policies:write"
             ]
           }
         ],
@@ -57162,7 +57162,7 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
-          "usage:read"
+          "policies:write"
         ],
         "x-fwdi-stability": "preview"
       }
@@ -57258,7 +57258,7 @@
         "security": [
           {
             "ServiceAccountBearer": [
-              "usage:read"
+              "policies:read"
             ]
           }
         ],
@@ -57270,7 +57270,7 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
-          "usage:read"
+          "policies:read"
         ],
         "x-fwdi-stability": "preview"
       },
@@ -57384,7 +57384,7 @@
         "security": [
           {
             "ServiceAccountBearer": [
-              "usage:read"
+              "policies:write"
             ]
           }
         ],
@@ -57396,7 +57396,7 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
-          "usage:read"
+          "policies:write"
         ],
         "x-fwdi-stability": "preview"
       }
