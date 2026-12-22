@@ -49798,6 +49798,72 @@
             }
           }
         ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "content": {
+                    "description": "UTF-8 file content.",
+                    "type": "string"
+                  },
+                  "content_base64": {
+                    "description": "Base64-encoded file bytes.",
+                    "format": "byte",
+                    "type": "string"
+                  },
+                  "content_type": {
+                    "default": "application/jsonl",
+                    "type": "string"
+                  },
+                  "filename": {
+                    "default": "batch.jsonl",
+                    "type": "string"
+                  },
+                  "purpose": {
+                    "default": "batch",
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "application/jsonl": {
+              "schema": {
+                "format": "binary",
+                "type": "string"
+              }
+            },
+            "application/octet-stream": {
+              "schema": {
+                "format": "binary",
+                "type": "string"
+              }
+            },
+            "multipart/form-data": {
+              "schema": {
+                "properties": {
+                  "file": {
+                    "description": "File bytes to upload.",
+                    "format": "binary",
+                    "type": "string"
+                  },
+                  "purpose": {
+                    "default": "batch",
+                    "description": "Upload purpose (e.g. batch).",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "file"
+                ],
+                "type": "object"
+              }
+            }
+          },
+          "description": "File payload uploaded as multipart/form-data (`file` + optional `purpose`), JSON (`content` or `content_base64`), or raw binary/JSONL bytes.",
+          "required": true
+        },
         "responses": {
           "200": {
             "content": {

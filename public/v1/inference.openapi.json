@@ -73,130 +73,6 @@
         "title": "AdapterSlotAllocation",
         "type": "object"
       },
-      "AgentAttestRoeBody": {
-        "description": "Request payload for `POST /v1/agent/templates/roe:attest`.",
-        "properties": {
-          "approvedBy": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "Approvedby"
-          },
-          "attestationId": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "Attestationid"
-          },
-          "authorizedStagingEnvIds": {
-            "items": {
-              "type": "string"
-            },
-            "title": "Authorizedstagingenvids",
-            "type": "array"
-          },
-          "extraScopeFields": {
-            "additionalProperties": true,
-            "title": "Extrascopefields",
-            "type": "object"
-          },
-          "regulatoryFramework": {
-            "items": {
-              "type": "string"
-            },
-            "title": "Regulatoryframework",
-            "type": "array"
-          },
-          "requestId": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "Requestid"
-          },
-          "requestedBy": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "Requestedby"
-          },
-          "targetCidrs": {
-            "items": {
-              "type": "string"
-            },
-            "title": "Targetcidrs",
-            "type": "array"
-          },
-          "targetDomains": {
-            "items": {
-              "type": "string"
-            },
-            "title": "Targetdomains",
-            "type": "array"
-          },
-          "templateId": {
-            "title": "Templateid",
-            "type": "string"
-          },
-          "templateVersion": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "Templateversion"
-          },
-          "validFrom": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "Validfrom"
-          },
-          "validUntil": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "Validuntil"
-          }
-        },
-        "required": [
-          "templateId"
-        ],
-        "title": "AgentAttestRoeBody",
-        "type": "object"
-      },
       "AgentBundleSpec": {
         "additionalProperties": false,
         "description": "Versioned, strictly typed Pure Agentic IR compiled for the Deep Agents / LangGraph runtime.",
@@ -1044,60 +920,6 @@
           "reason"
         ],
         "title": "AlertCoalesceResponse",
-        "type": "object"
-      },
-      "ApprovalDecisionBody": {
-        "description": "Approve or reject a pending HITL hosted app action.",
-        "properties": {
-          "decidedBy": {
-            "anyOf": [
-              {
-                "maxLength": 128,
-                "type": "string"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "Decidedby"
-          },
-          "decision": {
-            "enum": [
-              "approve",
-              "reject"
-            ],
-            "title": "Decision",
-            "type": "string"
-          },
-          "formData": {
-            "anyOf": [
-              {
-                "additionalProperties": true,
-                "type": "object"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "Formdata"
-          },
-          "notes": {
-            "anyOf": [
-              {
-                "maxLength": 2000,
-                "type": "string"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "Notes"
-          }
-        },
-        "required": [
-          "decision"
-        ],
-        "title": "ApprovalDecisionBody",
         "type": "object"
       },
       "ArchitectAdminInsightsRequestBody": {
@@ -6921,16 +6743,6 @@
         "title": "ProposeCorrectionBody",
         "type": "object"
       },
-      "RadarStageId": {
-        "enum": [
-          "reimagine",
-          "align",
-          "deploy",
-          "adopt",
-          "realize"
-        ],
-        "type": "string"
-      },
       "RagRetrieveNodeSpec": {
         "additionalProperties": false,
         "description": "Grounded retrieval against a tenant-owned S3/GCS Vault or knowledge index.",
@@ -7125,43 +6937,6 @@
           "annual_fde_pod"
         ],
         "type": "string"
-      },
-      "ReimaginerSignOffBody": {
-        "description": "Request body for explicit RADAR stage sign-off and progression.",
-        "properties": {
-          "engagement": {
-            "additionalProperties": true,
-            "title": "Engagement",
-            "type": "object"
-          },
-          "notes": {
-            "default": "",
-            "maxLength": 2000,
-            "title": "Notes",
-            "type": "string"
-          },
-          "signerName": {
-            "anyOf": [
-              {
-                "maxLength": 160,
-                "type": "string"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "Signername"
-          },
-          "stageId": {
-            "$ref": "#/components/schemas/RadarStageId"
-          }
-        },
-        "required": [
-          "engagement",
-          "stageId"
-        ],
-        "title": "ReimaginerSignOffBody",
-        "type": "object"
       },
       "ResumeIrRunBody": {
         "additionalProperties": false,
@@ -12693,185 +12468,6 @@
         "x-fwdi-stability": "preview"
       }
     },
-    "/v1/agent/apps/{slug}/approvals/{approval_id}:decide": {
-      "post": {
-        "description": "Approve or reject a pending HITL action in the hosted app approval inbox, resuming live execution on approval.",
-        "operationId": "decideHostedAppApproval",
-        "parameters": [
-          {
-            "in": "path",
-            "name": "slug",
-            "required": true,
-            "schema": {
-              "maxLength": 63,
-              "minLength": 3,
-              "title": "Slug",
-              "type": "string"
-            }
-          },
-          {
-            "in": "path",
-            "name": "approval_id",
-            "required": true,
-            "schema": {
-              "maxLength": 128,
-              "minLength": 2,
-              "title": "Approval Id",
-              "type": "string"
-            }
-          }
-        ],
-        "requestBody": {
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/ApprovalDecisionBody"
-              }
-            }
-          },
-          "required": true
-        },
-        "responses": {
-          "200": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "additionalProperties": true,
-                  "title": "Response Decide Hosted App Approval Route V1 Agent Apps Slug Approvals Approval Id Decide Post",
-                  "type": "object"
-                }
-              }
-            },
-            "description": "Successful Response"
-          },
-          "401": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Authentication required or token invalid/expired/revoked"
-          },
-          "403": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
-          },
-          "404": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Resource not found"
-          },
-          "409": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Resource or idempotency conflict"
-          },
-          "422": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
-                }
-              }
-            },
-            "description": "Validation Error"
-          },
-          "429": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Rate limit exceeded (honor Retry-After header)"
-          },
-          "500": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Internal server error (report X-Request-Id to support)"
-          },
-          "503": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
-          }
-        },
-        "security": [
-          {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
-          }
-        ],
-        "summary": "Decide Hosted App Approval Route",
-        "tags": [
-          "forward-hosted-apps"
-        ],
-        "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "api.fwdi.ai",
-        "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
-        "x-fwdi-scopes": [
-          "agent:run"
-        ],
-        "x-fwdi-stability": "preview"
-      }
-    },
     "/v1/agent/apps/{slug}/channels": {
       "get": {
         "description": "List configured channel publisher bindings for a hosted app.",
@@ -17362,161 +16958,6 @@
         "x-fwdi-stability": "preview"
       }
     },
-    "/v1/agent/reimaginer/engagements:sign-off": {
-      "post": {
-        "description": "Record explicit authenticated approver sign-off for the active RADAR stage and advance sequentially.\n\nRequires the `reimaginer:approve` scope, verifies tenant ownership and monotonic version freshness\nagainst shared durable storage (atomically compare-and-advancing across replicas), enforces any\nengagement-level `authorizedApproverKeyIds` allowlist, and derives `signedOffBy` strictly from the\nauthenticated principal rather than caller-supplied `signerName`.\n\nReturns:\n Updated Reimaginer engagement dictionary at the next RADAR stage.",
-        "operationId": "signOffReimaginerStage",
-        "requestBody": {
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/ReimaginerSignOffBody"
-              }
-            }
-          },
-          "required": true
-        },
-        "responses": {
-          "200": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "additionalProperties": true,
-                  "title": "Response Sign Off Reimaginer Stage Route V1 Agent Reimaginer Engagements Sign Off Post",
-                  "type": "object"
-                }
-              }
-            },
-            "description": "Successful Response"
-          },
-          "401": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Authentication required or token invalid/expired/revoked"
-          },
-          "403": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
-          },
-          "404": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Resource not found"
-          },
-          "409": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Resource or idempotency conflict"
-          },
-          "422": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
-                }
-              }
-            },
-            "description": "Validation Error"
-          },
-          "429": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Rate limit exceeded (honor Retry-After header)"
-          },
-          "500": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Internal server error (report X-Request-Id to support)"
-          },
-          "503": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
-          }
-        },
-        "security": [
-          {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
-          }
-        ],
-        "summary": "Sign Off Reimaginer Stage Route",
-        "tags": [
-          "forward-agent-suite"
-        ],
-        "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "api.fwdi.ai",
-        "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
-        "x-fwdi-scopes": [
-          "agent:run"
-        ],
-        "x-fwdi-stability": "preview"
-      }
-    },
     "/v1/agent/rollouts": {
       "post": {
         "description": "Execute an isolated Agentic RL rollout episode via `TrainingEpisodeRunner` and verify its reward.",
@@ -20943,161 +20384,6 @@
           }
         ],
         "summary": "Revoke Agent Template Roe",
-        "tags": [
-          "forward-templates"
-        ],
-        "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "api.fwdi.ai",
-        "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
-        "x-fwdi-scopes": [
-          "agent:run"
-        ],
-        "x-fwdi-stability": "preview"
-      }
-    },
-    "/v1/agent/templates/roe:attest": {
-      "post": {
-        "description": "Step 2: independently verify requester-bound RoE request (2-party SoD), HMAC-sign, compile, and persist.",
-        "operationId": "attestAgentTemplateRoe",
-        "requestBody": {
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/AgentAttestRoeBody"
-              }
-            }
-          },
-          "required": true
-        },
-        "responses": {
-          "201": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "additionalProperties": true,
-                  "title": "Response Attest Agent Template Roe V1 Agent Templates Roe Attest Post",
-                  "type": "object"
-                }
-              }
-            },
-            "description": "Successful Response"
-          },
-          "401": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Authentication required or token invalid/expired/revoked"
-          },
-          "403": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
-          },
-          "404": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Resource not found"
-          },
-          "409": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Resource or idempotency conflict"
-          },
-          "422": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
-                }
-              }
-            },
-            "description": "Validation Error"
-          },
-          "429": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Rate limit exceeded (honor Retry-After header)"
-          },
-          "500": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Internal server error (report X-Request-Id to support)"
-          },
-          "503": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
-          }
-        },
-        "security": [
-          {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
-          }
-        ],
-        "summary": "Attest Agent Template Roe",
         "tags": [
           "forward-templates"
         ],
@@ -26080,6 +25366,72 @@
             }
           }
         ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "content": {
+                    "description": "UTF-8 file content.",
+                    "type": "string"
+                  },
+                  "content_base64": {
+                    "description": "Base64-encoded file bytes.",
+                    "format": "byte",
+                    "type": "string"
+                  },
+                  "content_type": {
+                    "default": "application/jsonl",
+                    "type": "string"
+                  },
+                  "filename": {
+                    "default": "batch.jsonl",
+                    "type": "string"
+                  },
+                  "purpose": {
+                    "default": "batch",
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "application/jsonl": {
+              "schema": {
+                "format": "binary",
+                "type": "string"
+              }
+            },
+            "application/octet-stream": {
+              "schema": {
+                "format": "binary",
+                "type": "string"
+              }
+            },
+            "multipart/form-data": {
+              "schema": {
+                "properties": {
+                  "file": {
+                    "description": "File bytes to upload.",
+                    "format": "binary",
+                    "type": "string"
+                  },
+                  "purpose": {
+                    "default": "batch",
+                    "description": "Upload purpose (e.g. batch).",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "file"
+                ],
+                "type": "object"
+              }
+            }
+          },
+          "description": "File payload uploaded as multipart/form-data (`file` + optional `purpose`), JSON (`content` or `content_base64`), or raw binary/JSONL bytes.",
+          "required": true
+        },
         "responses": {
           "200": {
             "content": {
