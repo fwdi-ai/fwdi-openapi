@@ -8,9 +8,9 @@
       "stableOperations": 1
     },
     "public/v1/grid.openapi-3.0.json": {
-      "bytes": 2057268,
+      "bytes": 2057098,
       "operations": 396,
-      "sha256": "d9dd1981d21cf1258c7011b7ddf953170bb83f6bf85433bc1131c4b5a913dc23",
+      "sha256": "b8b220d6c87a593db4b6794f501033b2e9fd00cded59f54edcca42906af8a399",
       "stableOperations": 36
     },
     "public/v1/grid.openapi.json": {

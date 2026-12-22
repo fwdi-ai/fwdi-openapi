@@ -3934,11 +3934,9 @@
               },
               {
                 "type": "string"
-              },
-              {
-                "type": "null"
               }
             ],
+            "nullable": true,
             "title": "Childdelegationenvelope"
           },
           "childOrgId": {
@@ -4249,11 +4247,9 @@
               },
               {
                 "type": "string"
-              },
-              {
-                "type": "null"
               }
             ],
+            "nullable": true,
             "title": "Child Delegation Envelope"
           },
           "escrow_hours": {
@@ -4284,11 +4280,9 @@
               },
               {
                 "type": "string"
-              },
-              {
-                "type": "null"
               }
             ],
+            "nullable": true,
             "title": "Grant Envelope"
           },
           "is_whole_host": {
@@ -6143,11 +6137,9 @@
               },
               {
                 "type": "string"
-              },
-              {
-                "type": "null"
               }
             ],
+            "nullable": true,
             "title": "Created At"
           },
           "filename": {
@@ -9727,11 +9719,9 @@
               },
               {
                 "type": "string"
-              },
-              {
-                "type": "null"
               }
             ],
+            "nullable": true,
             "title": "Grantenvelope"
           },
           "isWholeHost": {
