@@ -11620,8 +11620,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -11634,8 +11633,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -11773,8 +11771,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -11787,8 +11784,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -11931,8 +11927,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -11945,8 +11940,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -12097,8 +12091,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -12111,8 +12104,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -12271,8 +12263,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -12285,8 +12276,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -12440,8 +12430,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -12454,8 +12443,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -12598,8 +12586,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -12612,8 +12599,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -12764,8 +12750,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -12778,8 +12763,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -12932,8 +12916,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -12946,8 +12929,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -13108,8 +13090,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -13122,8 +13103,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -13276,8 +13256,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -13290,8 +13269,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -13450,8 +13428,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -13464,8 +13441,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -13634,8 +13610,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -13648,8 +13623,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -13789,8 +13763,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -13803,8 +13776,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -13944,8 +13916,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -13958,8 +13929,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -14107,8 +14077,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -14121,8 +14090,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -14262,8 +14230,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -14276,8 +14243,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -14415,8 +14381,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -14429,8 +14394,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -14582,8 +14546,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -14596,8 +14559,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -14757,8 +14719,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -14771,8 +14732,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -14925,8 +14885,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -14939,8 +14898,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -15083,8 +15041,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -15097,8 +15054,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -15251,8 +15207,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -15265,8 +15220,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -15416,8 +15370,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -15430,8 +15383,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -15571,8 +15523,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -15585,8 +15536,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -15739,8 +15689,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -15753,8 +15702,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -15942,8 +15890,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -15956,8 +15903,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -16095,8 +16041,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -16109,8 +16054,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -16284,8 +16228,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -16298,8 +16241,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -16463,8 +16405,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -16477,8 +16418,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -16598,8 +16538,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -16612,8 +16551,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -16772,8 +16710,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -16786,8 +16723,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -16930,8 +16866,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -16944,8 +16879,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -17117,8 +17051,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -17131,8 +17064,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -17303,8 +17235,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -17317,8 +17248,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -17489,8 +17419,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -17503,8 +17432,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -17675,8 +17603,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -17689,8 +17616,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -17861,8 +17787,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -17875,8 +17800,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -18057,8 +17981,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -18071,8 +17994,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -18252,8 +18174,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -18266,8 +18187,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -18407,8 +18327,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -18421,8 +18340,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -18542,8 +18460,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -18556,8 +18473,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -18697,8 +18613,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -18711,8 +18626,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -18852,8 +18766,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -18866,8 +18779,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -19007,8 +18919,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -19021,8 +18932,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -19162,8 +19072,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -19176,8 +19085,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -19317,8 +19225,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -19331,8 +19238,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -19564,8 +19470,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -19578,8 +19483,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -19717,8 +19621,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -19731,8 +19634,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -19873,8 +19775,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -19887,8 +19788,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -20029,8 +19929,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -20043,8 +19942,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -20229,8 +20127,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -20243,8 +20140,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -20395,8 +20291,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -20409,8 +20304,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -20550,8 +20444,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -20564,8 +20457,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -20722,8 +20614,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -20736,8 +20627,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -20888,8 +20778,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -20902,8 +20791,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -21054,8 +20942,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -21068,8 +20955,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -21220,8 +21106,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -21234,8 +21119,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -21386,8 +21270,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -21400,8 +21283,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -21570,8 +21452,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -21584,8 +21465,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -21738,8 +21618,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -21752,8 +21631,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -21927,8 +21805,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -21941,8 +21818,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -22080,8 +21956,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -22094,8 +21969,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -22247,8 +22121,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -22261,8 +22134,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -22405,8 +22277,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -22419,8 +22290,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -22573,8 +22443,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -22587,8 +22456,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -22748,8 +22616,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -22762,8 +22629,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -22916,8 +22782,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -22930,8 +22795,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -23074,8 +22938,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -23088,8 +22951,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -23242,8 +23104,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -23256,8 +23117,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -23407,8 +23267,7 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteChannel",
-          "cancelOperationId": "cancelAgentRun",
+          "cancelOperationId": "cancelRun2",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -23421,8 +23280,7 @@
             "pending",
             "running"
           ],
-          "pollOperation": "getHostedApp",
-          "pollOperationId": "getAgentRun",
+          "pollOperationId": "getRun2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -23907,8 +23765,7 @@
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
-          "cancelOperation": "cancelOpenaiBatch",
-          "cancelOperationId": "cancelBatch",
+          "cancelOperationId": "cancelOpenaiBatch",
           "defaultPollIntervalSeconds": 5,
           "failedStatuses": [
             "failed",
@@ -23924,8 +23781,7 @@
             "queued",
             "running"
           ],
-          "pollOperation": "retrieveOpenaiBatch",
-          "pollOperationId": "getBatch",
+          "pollOperationId": "retrieveOpenaiBatch",
           "statusField": "status",
           "succeededStatuses": [
             "completed"
@@ -24141,8 +23997,7 @@
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
-          "cancelOperation": "cancelOpenaiBatch",
-          "cancelOperationId": "cancelBatch",
+          "cancelOperationId": "cancelOpenaiBatch",
           "defaultPollIntervalSeconds": 5,
           "failedStatuses": [
             "failed",
@@ -24158,8 +24013,7 @@
             "queued",
             "running"
           ],
-          "pollOperation": "retrieveOpenaiBatch",
-          "pollOperationId": "getBatch",
+          "pollOperationId": "retrieveOpenaiBatch",
           "statusField": "status",
           "succeededStatuses": [
             "completed"
@@ -24375,8 +24229,7 @@
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
-          "cancelOperation": "cancelOpenaiBatch",
-          "cancelOperationId": "cancelBatch",
+          "cancelOperationId": "cancelOpenaiBatch",
           "defaultPollIntervalSeconds": 5,
           "failedStatuses": [
             "failed",
@@ -24392,8 +24245,7 @@
             "queued",
             "running"
           ],
-          "pollOperation": "retrieveOpenaiBatch",
-          "pollOperationId": "getBatch",
+          "pollOperationId": "retrieveOpenaiBatch",
           "statusField": "status",
           "succeededStatuses": [
             "completed"
@@ -24609,8 +24461,7 @@
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
-          "cancelOperation": "cancelOpenaiBatch",
-          "cancelOperationId": "cancelBatch",
+          "cancelOperationId": "cancelOpenaiBatch",
           "defaultPollIntervalSeconds": 5,
           "failedStatuses": [
             "failed",
@@ -24626,8 +24477,7 @@
             "queued",
             "running"
           ],
-          "pollOperation": "retrieveOpenaiBatch",
-          "pollOperationId": "getBatch",
+          "pollOperationId": "retrieveOpenaiBatch",
           "statusField": "status",
           "succeededStatuses": [
             "completed"
@@ -32469,8 +32319,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -32485,8 +32334,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -32749,8 +32597,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -32765,8 +32612,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -32998,8 +32844,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -33014,8 +32859,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -33248,8 +33092,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -33264,8 +33107,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -33496,8 +33338,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -33512,8 +33353,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -33746,8 +33586,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -33762,8 +33601,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -34022,8 +33860,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -34038,8 +33875,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -34298,8 +34134,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -34314,8 +34149,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -34581,8 +34415,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -34597,8 +34430,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -34864,8 +34696,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -34880,8 +34711,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -35147,8 +34977,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -35163,8 +34992,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -35423,8 +35251,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -35439,8 +35266,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -35706,8 +35532,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -35722,8 +35547,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -35989,8 +35813,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -36005,8 +35828,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -36261,8 +36083,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -36277,8 +36098,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -36511,8 +36331,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -36527,8 +36346,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -36791,8 +36609,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -36807,8 +36624,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -37040,8 +36856,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -37056,8 +36871,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -37290,8 +37104,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -37306,8 +37119,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -37538,8 +37350,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -37554,8 +37365,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -37788,8 +37598,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -37804,8 +37613,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -38064,8 +37872,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -38080,8 +37887,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -38326,8 +38132,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -38342,8 +38147,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -38602,8 +38406,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -38618,8 +38421,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -38885,8 +38687,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -38901,8 +38702,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -39168,8 +38968,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -39184,8 +38983,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -39451,8 +39249,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -39467,8 +39264,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -39727,8 +39523,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -39743,8 +39538,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -40010,8 +39804,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -40026,8 +39819,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -40293,8 +40085,7 @@
           "awaitingHumanStatuses": [
             "awaiting_approval"
           ],
-          "cancelOperation": "deleteClient2",
-          "cancelOperationId": "controlTrainingJob",
+          "cancelOperationId": "deleteTrainingSession",
           "defaultPollIntervalSeconds": 10,
           "failedStatuses": [
             "failed",
@@ -40309,8 +40100,7 @@
             "pausing",
             "paused"
           ],
-          "pollOperation": "getClient2",
-          "pollOperationId": "getTrainingJob",
+          "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
