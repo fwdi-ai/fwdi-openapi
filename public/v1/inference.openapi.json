@@ -28605,7 +28605,7 @@
         "security": [
           {
             "ServiceAccountBearer": [
-              "secops:write"
+              "agent:run"
             ]
           }
         ],
@@ -28617,7 +28617,7 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
-          "secops:write"
+          "agent:run"
         ],
         "x-fwdi-stability": "preview"
       }
@@ -28731,7 +28731,7 @@
         "security": [
           {
             "ServiceAccountBearer": [
-              "secops:write"
+              "agent:run"
             ]
           }
         ],
@@ -28743,7 +28743,7 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
-          "secops:write"
+          "agent:run"
         ],
         "x-fwdi-stability": "preview"
       }
@@ -28902,7 +28902,7 @@
         "security": [
           {
             "ServiceAccountBearer": [
-              "secops:read"
+              "agent:read"
             ]
           }
         ],
@@ -28914,7 +28914,7 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
-          "secops:read"
+          "agent:read"
         ],
         "x-fwdi-stability": "preview"
       }
@@ -29054,7 +29054,7 @@
         "security": [
           {
             "ServiceAccountBearer": [
-              "secops:read"
+              "agent:read"
             ]
           }
         ],
@@ -29066,7 +29066,7 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
-          "secops:read"
+          "agent:read"
         ],
         "x-fwdi-stability": "preview"
       }
