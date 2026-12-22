@@ -1,0 +1,17 @@
+name: Verify OpenAPI Contracts
+
+on:
+  pull_request:
+  push:
+    branches: [main, test]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Verify SHA-256 manifest, OpenAPI structure, and leak hygiene
+        run: python3 scripts/verify_contracts.py
