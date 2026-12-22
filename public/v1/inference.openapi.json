@@ -11592,31 +11592,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -11743,31 +11718,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -11899,31 +11849,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -12063,31 +11988,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -12235,31 +12135,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -12402,31 +12277,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -12558,31 +12408,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -12722,31 +12547,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -12888,31 +12688,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -13062,31 +12837,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -13228,31 +12978,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -13400,31 +13125,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -13735,31 +13435,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -13888,31 +13563,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -14049,31 +13699,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -14202,31 +13827,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -14353,31 +13953,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -14518,31 +14093,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -14691,31 +14241,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -14857,31 +14382,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -15013,31 +14513,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -15342,31 +14817,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -15495,31 +14945,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -15661,31 +15086,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -16013,31 +15413,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -16200,31 +15575,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -16377,31 +15727,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -16510,31 +15835,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -16682,31 +15982,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -16838,31 +16113,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -17023,31 +16273,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -17575,31 +16800,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -17759,31 +16959,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -18146,31 +17321,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -18299,31 +17449,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -18432,31 +17557,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -18585,31 +17685,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -18738,31 +17813,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -18891,31 +17941,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -19044,31 +18069,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -19442,31 +18442,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -19593,31 +18568,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -19747,31 +18697,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -19901,31 +18826,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -20099,31 +18999,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -20263,31 +19138,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -20416,31 +19266,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -20586,31 +19411,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -20750,31 +19550,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -20914,31 +19689,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -21078,31 +19828,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -21242,31 +19967,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -21424,31 +20124,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -21590,31 +20265,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -21777,31 +20427,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -21928,31 +20553,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -22093,31 +20693,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -22249,31 +20824,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -22588,31 +21138,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -22754,31 +21279,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -22910,31 +21410,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -23239,31 +21714,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun2",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun2",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -23491,30 +21941,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [],
-          "cancelOperationId": "cancelOpenaiBatch",
-          "defaultPollIntervalSeconds": 5,
-          "failedStatuses": [
-            "failed",
-            "expired",
-            "cancelled",
-            "canceled"
-          ],
-          "inProgressStatuses": [
-            "validating",
-            "in_progress",
-            "finalizing",
-            "cancelling",
-            "queued",
-            "running"
-          ],
-          "pollOperationId": "retrieveOpenaiBatch",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed"
-          ]
-        },
         "x-fwdi-paginated": true,
         "x-fwdi-scopes": [
           "batches:read"
@@ -24187,30 +22613,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [],
-          "cancelOperationId": "cancelOpenaiBatch",
-          "defaultPollIntervalSeconds": 5,
-          "failedStatuses": [
-            "failed",
-            "expired",
-            "cancelled",
-            "canceled"
-          ],
-          "inProgressStatuses": [
-            "validating",
-            "in_progress",
-            "finalizing",
-            "cancelling",
-            "queued",
-            "running"
-          ],
-          "pollOperationId": "retrieveOpenaiBatch",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed"
-          ]
-        },
         "x-fwdi-scopes": [
           "batches:write"
         ],
@@ -27005,32 +25407,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
-          ],
-          "pollOperationId": "getTrainingSession",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "training:write"
         ],
@@ -27239,32 +25615,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
-          ],
-          "pollOperationId": "getTrainingSession",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "training:write"
         ],
@@ -27472,32 +25822,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
-          ],
-          "pollOperationId": "getTrainingSession",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "training:read"
         ],
@@ -28286,32 +26610,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
-          ],
-          "pollOperationId": "getTrainingSession",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "training:read"
         ],
@@ -28564,32 +26862,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
-          ],
-          "pollOperationId": "getTrainingSession",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "training:read"
         ],
@@ -28812,29 +27084,26 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "deleteClient",
+          "defaultPollIntervalSeconds": 3,
           "failedStatuses": [
             "failed",
-            "cancelled",
-            "canceled",
-            "error"
+            "terminated",
+            "closed"
           ],
           "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
+            "initializing",
+            "provisioning",
+            "resuming",
+            "parking"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getClient",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "active",
+            "ready",
+            "parked"
           ]
         },
         "x-fwdi-scopes": [
@@ -29059,32 +27328,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
-          ],
-          "pollOperationId": "getTrainingSession",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "training:write"
         ],
@@ -29306,29 +27549,26 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "deleteClient",
+          "defaultPollIntervalSeconds": 3,
           "failedStatuses": [
             "failed",
-            "cancelled",
-            "canceled",
-            "error"
+            "terminated",
+            "closed"
           ],
           "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
+            "initializing",
+            "provisioning",
+            "resuming",
+            "parking"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getClient",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "active",
+            "ready",
+            "parked"
           ]
         },
         "x-fwdi-scopes": [
@@ -29553,32 +27793,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
-          ],
-          "pollOperationId": "getTrainingSession",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "training:read"
         ],
@@ -29828,29 +28042,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTinkerCompatFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTinkerCompatFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -30102,29 +28312,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTinkerCompatFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTinkerCompatFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -30383,29 +28589,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTinkerCompatFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTinkerCompatFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -30664,29 +28866,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTinkerCompatFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTinkerCompatFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -30945,29 +29143,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTinkerCompatFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTinkerCompatFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -31219,29 +29413,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTinkerCompatFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTinkerCompatFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -31500,29 +29690,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTinkerCompatFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTinkerCompatFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -31781,29 +29967,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTinkerCompatFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTinkerCompatFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -32051,29 +30233,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTinkerCompatFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTinkerCompatFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -32298,32 +30476,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
-          ],
-          "pollOperationId": "getTrainingSession",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "training:write"
         ],
@@ -32537,32 +30689,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
-          ],
-          "pollOperationId": "getTrainingSession",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "training:read"
         ],
@@ -32815,32 +30941,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
-          ],
-          "pollOperationId": "getTrainingSession",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "training:read"
         ],
@@ -33063,29 +31163,26 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
+          "awaitingHumanStatuses": [],
           "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "defaultPollIntervalSeconds": 3,
           "failedStatuses": [
             "failed",
-            "cancelled",
-            "canceled",
-            "error"
+            "terminated",
+            "closed"
           ],
           "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
+            "initializing",
+            "provisioning",
+            "resuming",
+            "parking"
           ],
           "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "active",
+            "ready",
+            "parked"
           ]
         },
         "x-fwdi-scopes": [
@@ -33310,32 +31407,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
-          ],
-          "pollOperationId": "getTrainingSession",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "training:write"
         ],
@@ -33557,29 +31628,26 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
+          "awaitingHumanStatuses": [],
           "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "defaultPollIntervalSeconds": 3,
           "failedStatuses": [
             "failed",
-            "cancelled",
-            "canceled",
-            "error"
+            "terminated",
+            "closed"
           ],
           "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
+            "initializing",
+            "provisioning",
+            "resuming",
+            "parking"
           ],
           "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "active",
+            "ready",
+            "parked"
           ]
         },
         "x-fwdi-scopes": [
@@ -33804,32 +31872,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
-          ],
-          "pollOperationId": "getTrainingSession",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "training:read"
         ],
@@ -34079,29 +32121,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTrainingFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTrainingFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -34353,29 +32391,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTrainingFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTrainingFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -34634,29 +32668,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTrainingFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTrainingFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -34915,29 +32945,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTrainingFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTrainingFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -35196,29 +33222,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTrainingFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTrainingFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -35470,29 +33492,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTrainingFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTrainingFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -35751,29 +33769,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTrainingFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTrainingFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -36032,29 +34046,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTrainingFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTrainingFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -36302,29 +34312,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTrainingFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTrainingFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -36549,32 +34555,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
-          ],
-          "pollOperationId": "getTrainingSession",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "training:write"
         ],
@@ -36827,32 +34807,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
-          ],
-          "pollOperationId": "getTrainingSession",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "training:read"
         ],
@@ -37075,29 +35029,26 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
+          "awaitingHumanStatuses": [],
           "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "defaultPollIntervalSeconds": 3,
           "failedStatuses": [
             "failed",
-            "cancelled",
-            "canceled",
-            "error"
+            "terminated",
+            "closed"
           ],
           "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
+            "initializing",
+            "provisioning",
+            "resuming",
+            "parking"
           ],
           "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "active",
+            "ready",
+            "parked"
           ]
         },
         "x-fwdi-scopes": [
@@ -37322,32 +35273,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
-          ],
-          "pollOperationId": "getTrainingSession",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "training:write"
         ],
@@ -37569,29 +35494,26 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
+          "awaitingHumanStatuses": [],
           "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "defaultPollIntervalSeconds": 3,
           "failedStatuses": [
             "failed",
-            "cancelled",
-            "canceled",
-            "error"
+            "terminated",
+            "closed"
           ],
           "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
+            "initializing",
+            "provisioning",
+            "resuming",
+            "parking"
           ],
           "pollOperationId": "getTrainingSession",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "active",
+            "ready",
+            "parked"
           ]
         },
         "x-fwdi-scopes": [
@@ -37816,32 +35738,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
-          ],
-          "pollOperationId": "getTrainingSession",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "training:read"
         ],
@@ -38091,29 +35987,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTrainingFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTrainingFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -38350,32 +36242,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running",
-            "pausing",
-            "paused"
-          ],
-          "pollOperationId": "getTrainingSession",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "training:read"
         ],
@@ -38625,29 +36491,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTrainingFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTrainingFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -38906,29 +36768,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTrainingFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTrainingFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -39187,29 +37045,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTrainingFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTrainingFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -39468,29 +37322,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTrainingFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTrainingFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -39742,29 +37592,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTrainingFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTrainingFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -40023,29 +37869,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTrainingFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTrainingFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
@@ -40304,29 +38146,25 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "deleteTrainingSession",
-          "defaultPollIntervalSeconds": 10,
+          "awaitingHumanStatuses": [],
+          "cancelOperationId": "cancelTrainingFuture",
+          "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
             "cancelled",
             "canceled",
-            "error"
+            "dependency_failed"
           ],
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running",
-            "pausing",
-            "paused"
+            "running"
           ],
-          "pollOperationId": "getTrainingSession",
+          "pollOperationId": "getTrainingFuture",
           "statusField": "status",
           "succeededStatuses": [
-            "completed",
-            "succeeded"
+            "succeeded",
+            "completed"
           ]
         },
         "x-fwdi-scopes": [
