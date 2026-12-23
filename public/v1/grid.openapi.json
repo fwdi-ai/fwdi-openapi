@@ -29120,7 +29120,6 @@
     },
     "/v1/batches": {
       "get": {
-        "deprecated": true,
         "operationId": "listBatches",
         "parameters": [
           {
@@ -29254,7 +29253,7 @@
           "batches"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "api.fwdi.ai",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-paginated": true,
         "x-fwdi-scopes": [
@@ -29263,7 +29262,6 @@
         "x-fwdi-stability": "stable"
       },
       "post": {
-        "deprecated": true,
         "operationId": "createBatch",
         "parameters": [
           {
@@ -29397,7 +29395,7 @@
           "batches"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "api.fwdi.ai",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -29433,7 +29431,6 @@
     },
     "/v1/batches/{batch_id}": {
       "get": {
-        "deprecated": true,
         "operationId": "getBatch",
         "parameters": [
           {
@@ -29550,7 +29547,7 @@
           "batches"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "api.fwdi.ai",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -29586,7 +29583,6 @@
     },
     "/v1/batches/{batch_id}/cancel": {
       "post": {
-        "deprecated": true,
         "operationId": "cancelBatch",
         "parameters": [
           {
@@ -29703,7 +29699,7 @@
           "batches"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "api.fwdi.ai",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "batches:write"
