@@ -14637,6 +14637,7 @@
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
+            "expired",
             "cancelled",
             "canceled",
             "error"
@@ -14644,7 +14645,9 @@
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running"
+            "running",
+            "sleeping",
+            "resuming"
           ],
           "pollOperationId": "getDualIrRunStatus",
           "statusField": "status",
@@ -20781,6 +20784,7 @@
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
+            "expired",
             "cancelled",
             "canceled",
             "error"
@@ -20788,7 +20792,9 @@
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running"
+            "running",
+            "sleeping",
+            "resuming"
           ],
           "pollOperationId": "getDualIrRunStatus",
           "statusField": "status",
@@ -20946,6 +20952,7 @@
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
+            "expired",
             "cancelled",
             "canceled",
             "error"
@@ -20953,7 +20960,9 @@
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running"
+            "running",
+            "sleeping",
+            "resuming"
           ],
           "pollOperationId": "getDualIrRunStatus",
           "statusField": "status",
@@ -21531,6 +21540,7 @@
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
+            "expired",
             "cancelled",
             "canceled",
             "error"
@@ -21538,7 +21548,9 @@
           "inProgressStatuses": [
             "queued",
             "pending",
-            "running"
+            "running",
+            "sleeping",
+            "resuming"
           ],
           "pollOperationId": "getDualIrRunStatus",
           "statusField": "status",
