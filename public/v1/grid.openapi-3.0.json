@@ -13113,9 +13113,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "usage:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Self Entitlement Summary",
@@ -13221,9 +13219,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Grid Hosted Apps",
@@ -13347,9 +13343,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Grid Hosted App",
@@ -13478,9 +13472,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Grid Hosted App",
@@ -13619,9 +13611,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Grid Hosted App Approvals",
@@ -13750,9 +13740,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Grid App Channels",
@@ -13889,9 +13877,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Upsert Grid App Channel",
@@ -14030,9 +14016,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Toggle Grid Cron Channel",
@@ -14179,9 +14163,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Delete Grid App Channel",
@@ -14320,9 +14302,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Mint Grid Guest Hitl Link",
@@ -14461,9 +14441,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Grid Mcp Streamable Http",
@@ -14602,9 +14580,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Run Grid Hosted App",
@@ -14755,9 +14731,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Console Architect Admin Insights",
@@ -14883,9 +14857,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Build Console Architect App",
@@ -15011,9 +14983,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Compile Console Backoffice Sop Flowchart",
@@ -15139,9 +15109,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Console Architect Plan",
@@ -15279,9 +15247,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Architect Workspace",
@@ -15407,9 +15373,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Auto Deploy Agent From Request",
@@ -15515,9 +15479,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Agent Catalog",
@@ -15656,9 +15618,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Promote Grid Correction",
@@ -15796,9 +15756,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Delegate Agent Run",
@@ -15948,9 +15906,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Agent Deployment",
@@ -16095,9 +16051,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Invoke Deployed Agent",
@@ -16203,9 +16157,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Agent Deployments",
@@ -16329,9 +16281,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Agent Deployment",
@@ -16458,9 +16408,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Delete Agent Deployment",
@@ -16585,9 +16533,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Agent Deployment",
@@ -16722,9 +16668,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Update Agent Deployment",
@@ -16861,9 +16805,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Promote Agent Deployment Artifact",
@@ -16989,9 +16931,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Auto Deploy Agent From Request",
@@ -17115,9 +17055,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Estimate Agent Run",
@@ -17271,9 +17209,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Rollback Grid Flow Version",
@@ -17417,9 +17353,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Grid Flow Versions",
@@ -17525,9 +17459,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Agent Flywheel",
@@ -17651,9 +17583,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Configure Agent Flywheel",
@@ -17777,9 +17707,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Configure Agent Flywheel",
@@ -17907,9 +17835,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Trigger Agent Flywheel Cycle",
@@ -18015,9 +17941,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Agent Mcp Servers",
@@ -18141,9 +18065,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Agent Mcp Server",
@@ -18270,9 +18192,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Delete Agent Mcp Server",
@@ -18407,9 +18327,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Update Agent Mcp Server",
@@ -18536,9 +18454,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Verify Agent Mcp Server",
@@ -18666,9 +18582,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Openshell K8S Bundle",
@@ -18795,9 +18709,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Verify Or Advise Openshell Policy",
@@ -18903,9 +18815,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Openshell Cluster Telemetry",
@@ -19031,9 +18941,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Console Reimaginer Engagement",
@@ -19170,9 +19078,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Sign Off Console Reimaginer Stage",
@@ -19278,9 +19184,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Reimaginer Workspace",
@@ -19416,9 +19320,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Agent Runs",
@@ -19543,9 +19445,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Agent Run Receipt",
@@ -19654,9 +19554,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Console Studio Connectors",
@@ -19783,9 +19681,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Disconnect Console Studio Oauth",
@@ -19922,9 +19818,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Complete Console Studio Oauth",
@@ -20061,9 +19955,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Connect Console Studio Oauth",
@@ -20189,9 +20081,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Save Console Studio Flow",
@@ -20327,9 +20217,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Console Studio Published Version",
@@ -20466,9 +20354,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Publish Console Studio Flow",
@@ -20594,9 +20480,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Generate Console Studio Flow",
@@ -20722,9 +20606,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Validate Console Studio Flow",
@@ -20850,9 +20732,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Update Console Guardrail Policy",
@@ -20978,9 +20858,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Test Console Guardrail Policy",
@@ -21107,9 +20985,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Harden Console Studio Simulation",
@@ -21235,9 +21111,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Run Console Studio Simulation",
@@ -21366,9 +21240,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Studio Workspace",
@@ -21511,9 +21383,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Grid Agent Traces",
@@ -21652,9 +21522,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Propose Grid Correction From Trace",
@@ -21780,9 +21648,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Transcribe Agent Voice",
@@ -21888,9 +21754,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Agent Vaults",
@@ -22014,9 +21878,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Agent Vault",
@@ -22143,9 +22005,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Delete Agent Vault",
@@ -22270,9 +22130,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Agent Vault",
@@ -22407,9 +22265,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Update Agent Vault",
@@ -22551,9 +22407,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Issue Vault Temporary Credentials",
@@ -22680,9 +22534,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Vault Files",
@@ -22818,9 +22670,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Delete Vault File",
@@ -22957,9 +22807,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Commit Vault File",
@@ -23096,9 +22944,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Presign Vault Object Upload",
@@ -23256,9 +23102,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Vault Tus Upload",
@@ -23390,9 +23234,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Delete Vault Tus Upload",
@@ -23526,9 +23368,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Vault Tus Upload",
@@ -23678,9 +23518,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Patch Vault Tus Upload",
@@ -23822,9 +23660,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Issue Vault Temporary Credentials",
@@ -23948,9 +23784,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create a tenant-isolated 3D Vector Map projection job (local Forward or federated Hive)",
@@ -24092,9 +23926,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get status and manifest of a tenant-isolated 3D Vector Map projection job",
@@ -24250,9 +24082,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Stream 3D Vector Map points as VMAP v1 binary Float32 or JSON",
@@ -24404,9 +24234,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "agent:run"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Project a live semantic query into an existing 3D Vector Map",
@@ -24529,9 +24357,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "audit:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Export Audit",
@@ -24657,9 +24483,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Grant",
@@ -24786,9 +24610,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Grant",
@@ -24925,9 +24747,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Register Grant",
@@ -25054,9 +24874,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Download Grant Template",
@@ -25193,9 +25011,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "batches:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Batch Jobs",
@@ -25329,9 +25145,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "batches:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Batch Job",
@@ -25481,9 +25295,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "batches:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Batch Job",
@@ -25633,9 +25445,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "batches:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Cancel Batch Job",
@@ -25771,9 +25581,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "batches:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Batches",
@@ -25908,9 +25716,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "batches:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Batch",
@@ -26061,9 +25867,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "batches:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Retrieve Batch",
@@ -26214,9 +26018,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "batches:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Cancel Batch",
@@ -26439,9 +26241,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "inference:invoke"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Shared Vcluster Chat Completion",
@@ -26548,9 +26348,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Observability Options",
@@ -26655,9 +26453,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Clusters",
@@ -26793,9 +26589,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Cluster",
@@ -26933,9 +26727,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Run Vcluster Chaos Storm Route",
@@ -27063,9 +26855,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Customer Custom Pricing Route",
@@ -27212,9 +27002,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Upsert Customer Custom Pricing Route",
@@ -27340,9 +27128,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Evaluate Cluster Sales Escalation",
@@ -27447,9 +27233,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List On Demand Allocations",
@@ -27709,9 +27493,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Quote Cluster",
@@ -27817,9 +27599,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Shared Vcluster Runtime Status",
@@ -27967,9 +27747,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Cluster Storage Availability Route",
@@ -28129,9 +27907,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Spot Test Environment Profile",
@@ -28257,9 +28033,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Verify Spot Test Environment",
@@ -28385,9 +28159,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Delete Cluster",
@@ -28511,9 +28283,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Cluster",
@@ -28695,9 +28465,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Cluster Access Delegations",
@@ -28844,9 +28612,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Cluster Access Delegation",
@@ -29008,9 +28774,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Delete Cluster Access Delegation",
@@ -29139,9 +28903,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Cluster Addons",
@@ -29281,9 +29043,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Cluster Addon Operation",
@@ -29448,9 +29208,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Disable Cluster Addon",
@@ -29615,9 +29373,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Enable Cluster Addon",
@@ -29772,9 +29528,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Preview Cluster Addon",
@@ -29939,9 +29693,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Rollback Cluster Addon",
@@ -30106,9 +29858,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Upgrade Cluster Addon",
@@ -30265,9 +30015,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Authorize Cluster Toleration",
@@ -30419,9 +30167,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Mark Cluster Invoice Overdue",
@@ -30558,9 +30304,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Assign Cluster Compute Nodes Route",
@@ -30697,9 +30441,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Update Cluster Kubectl Firewall Route",
@@ -30834,9 +30576,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Update Cluster Kubectl Firewall Route",
@@ -30987,9 +30727,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Cluster Hardware Faults",
@@ -31138,9 +30876,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Approve Cluster Hardware Fault Drain",
@@ -31287,9 +31023,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Cluster Logs Route",
@@ -31425,9 +31159,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Resize Cluster Lustre",
@@ -31564,9 +31296,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Update Cluster Maintenance Policy Route",
@@ -31701,9 +31431,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Update Cluster Maintenance Policy Route",
@@ -31829,9 +31557,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Cluster Supercluster Manifests",
@@ -31968,9 +31694,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Update Cluster Node Access Policy Route",
@@ -32107,9 +31831,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Complete Cluster Node Access Reimage Downgrade Route",
@@ -32236,9 +31958,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Cluster Observability Route",
@@ -32364,9 +32084,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Observability",
@@ -32500,9 +32218,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Update Observability",
@@ -32643,9 +32359,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Find Members",
@@ -32771,9 +32485,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Viewers",
@@ -32903,9 +32615,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Remove Viewer",
@@ -33033,9 +32743,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Add Viewer",
@@ -33195,9 +32903,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Dispatch Plane2B Customer Stack Route",
@@ -33344,9 +33050,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Settle Cluster Prepayment",
@@ -33472,9 +33176,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Cluster Private Links",
@@ -33608,9 +33310,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Cluster Private Link",
@@ -33745,9 +33445,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Delete Cluster Private Link",
@@ -33882,9 +33580,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Verify Cluster Private Link Route",
@@ -34021,9 +33717,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Run Cluster Provisioning Pipeline Route",
@@ -34150,9 +33844,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Cluster Provisioning Status Route",
@@ -34288,9 +33980,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Reclaim Cluster Borrowed P0",
@@ -34418,9 +34108,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Cluster Hardware Remediation Policy",
@@ -34556,9 +34244,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Update Cluster Hardware Remediation Policy",
@@ -34694,9 +34380,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Trigger Cluster Self Heal",
@@ -34843,9 +34527,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Settle Cluster Prepayment",
@@ -34972,9 +34654,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Managed Ssh Login Route",
@@ -35111,9 +34791,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Add Managed Ssh Key Route",
@@ -35248,9 +34926,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Update Managed Ssh Keys Route",
@@ -35387,9 +35063,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Update Cluster Storage Route",
@@ -35524,9 +35198,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Update Cluster Storage Route",
@@ -35652,9 +35324,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Cluster S3 Mounts",
@@ -35788,9 +35458,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Cluster S3 Mount",
@@ -35925,9 +35593,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Delete Cluster S3 Mount",
@@ -36062,9 +35728,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Verify Cluster S3 Mount",
@@ -36200,9 +35864,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Swap Cluster Generation",
@@ -36344,9 +36006,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Upgrade Cluster Control Plane Route",
@@ -36527,9 +36187,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Cluster Upgrade Paths Route",
@@ -36671,9 +36329,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Converge Cluster Gpu Nodes Route",
@@ -36809,9 +36465,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Cluster Upgrade Operation Route",
@@ -36947,9 +36601,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Rollback Cluster Control Plane Upgrade Route",
@@ -37085,9 +36737,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Runs",
@@ -37241,9 +36891,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Run",
@@ -37388,9 +37036,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Run",
@@ -37530,9 +37176,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Artifact",
@@ -37677,9 +37321,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Cancel Run",
@@ -37834,9 +37476,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Import Gcat",
@@ -37983,9 +37623,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Export Run",
@@ -38140,9 +37778,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Handoff",
@@ -38269,9 +37905,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Dedicated Vcluster Route",
@@ -38408,9 +38042,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Verify Cluster Vcluster Workload Route",
@@ -38552,9 +38184,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Provision Dedicated Vcluster Route",
@@ -38681,9 +38311,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Dedicated Vcluster Workloads Route",
@@ -38823,9 +38451,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Run Dedicated Vcluster Workload Route",
@@ -38987,9 +38613,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "deployments:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Deployments",
@@ -39123,9 +38747,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "deployments:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Deployment",
@@ -39278,9 +38900,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "deployments:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Delete Deployment",
@@ -39402,9 +39022,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "deployments:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Deployment",
@@ -39565,9 +39183,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "deployments:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Update Deployment",
@@ -39711,9 +39327,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "deployments:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Reconcile Deployment",
@@ -39837,9 +39451,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "evaluations:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Environments",
@@ -39962,9 +39574,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "evaluations:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Register Environment",
@@ -40100,9 +39710,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "evaluations:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Environment",
@@ -40207,9 +39815,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "evaluations:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Reports",
@@ -40332,9 +39938,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "evaluations:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Post Report",
@@ -40459,9 +40063,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "evaluations:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Score Non Generative",
@@ -40566,9 +40168,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "evaluations:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Hosted Evaluations",
@@ -40703,9 +40303,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "evaluations:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Run Hosted Evaluation",
@@ -40831,9 +40429,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "evaluations:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Hosted Evaluation",
@@ -40960,9 +40556,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "evaluations:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Evaluation Leaderboard",
@@ -41067,9 +40661,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "evaluations:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Evaluators",
@@ -41194,9 +40786,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "evaluations:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Evaluator",
@@ -41322,9 +40912,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "evaluations:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Evaluator",
@@ -41462,9 +41050,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "evaluations:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Validate Evaluator",
@@ -41569,9 +41155,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "My Requests",
@@ -41694,9 +41278,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Request Access",
@@ -41822,9 +41404,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Elastic Yield Policy",
@@ -41958,9 +41538,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Update Elastic Yield Policy",
@@ -42086,9 +41664,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Reclaim Elastic Yield Cluster",
@@ -42314,9 +41890,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "fde:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Connector Bundle Artifacts",
@@ -42453,9 +42027,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "fde:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Register Connector Staging",
@@ -42581,9 +42153,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "fde:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Synthesize Connector Bundle",
@@ -42720,9 +42290,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "fde:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Update Shadow Calibration",
@@ -42858,9 +42426,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "fde:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Approve Shadow Skill Patch",
@@ -42987,9 +42553,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "fde:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Hybrid Reimaginer Workbench",
@@ -43126,9 +42690,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "fde:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Record Dual Sod Radar Sign Off",
@@ -43254,9 +42816,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "fde:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Qualify Fde Lora Rl Batch",
@@ -43382,9 +42942,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "fde:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Trigger Fde Roe Kill Switch",
@@ -43522,9 +43080,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "files:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Files",
@@ -43725,9 +43281,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "files:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Upload File",
@@ -43854,9 +43408,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "files:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Remove File",
@@ -43979,9 +43531,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "files:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Retrieve File",
@@ -44104,9 +43654,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "files:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Retrieve File Content",
@@ -44209,9 +43757,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "policies:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Governance",
@@ -44332,9 +43878,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "policies:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Put Governance",
@@ -44471,9 +44015,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "usage:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Keys",
@@ -44580,9 +44122,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Server Marketplace Inventory",
@@ -44708,9 +44248,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Marketplace Server Collection Lease",
@@ -44847,9 +44385,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "clusters:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Lease Marketplace Server Unit",
@@ -44979,9 +44515,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "models:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Models",
@@ -45105,9 +44639,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "deployments:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Register Custom",
@@ -45210,9 +44742,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "policies:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Policy",
@@ -45333,9 +44863,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "policies:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Put Policy",
@@ -45441,9 +44969,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "usage:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Reseller Allocations",
@@ -45548,9 +45074,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "sandboxes:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Sandboxes",
@@ -45686,9 +45210,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "sandboxes:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Sandbox",
@@ -45916,9 +45438,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "sandboxes:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Sandbox Networks",
@@ -46041,9 +45561,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "sandboxes:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Sandbox Network",
@@ -46169,9 +45687,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "sandboxes:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Terminate Sandbox",
@@ -46295,9 +45811,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "sandboxes:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Sandbox",
@@ -46446,9 +45960,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "sandboxes:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Checkpoint Sandbox",
@@ -46584,9 +46096,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "sandboxes:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Exec Sandbox",
@@ -46722,9 +46232,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "sandboxes:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Fork Sandbox",
@@ -46873,9 +46381,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "sandboxes:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Pause Sandbox",
@@ -47024,9 +46530,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "sandboxes:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Resume Sandbox",
@@ -47190,9 +46694,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "sandboxes:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Snapshot Sandbox",
@@ -47318,9 +46820,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "sandboxes:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Sandbox Tunnels",
@@ -47454,9 +46954,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "sandboxes:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Sandbox Tunnel",
@@ -47592,9 +47090,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "sandboxes:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Upgrade Sandbox Openshell",
@@ -47744,9 +47240,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Secops Alert Dispatches",
@@ -47886,9 +47380,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Replay Secops Alert Dispatches",
@@ -48016,9 +47508,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Secops Alert Routes",
@@ -48154,9 +47644,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Upsert Secops Alert Route",
@@ -48293,9 +47781,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Delete Secops Alert Route",
@@ -48433,9 +47919,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Secops Connector Bindings",
@@ -48572,9 +48056,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Delete Secops Connector Binding",
@@ -48719,9 +48201,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Upsert Secops Connector Binding",
@@ -48858,9 +48338,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Test Secops Connector Binding",
@@ -48998,9 +48476,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Ingest Ai Fleet Telemetry",
@@ -49138,9 +48614,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Pull Ocsf Bucket Jsonl",
@@ -49278,9 +48752,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Ingest Ocsf Events",
@@ -49430,9 +48902,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Query Secops Lake Alerts",
@@ -49594,9 +49064,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Query Secops Lake Events",
@@ -49724,9 +49192,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Secops Lake Metering",
@@ -49875,9 +49341,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Replay Secops Lake Billing Outbox",
@@ -50016,9 +49480,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Emit And Dispatch Secops Storage Snapshot",
@@ -50156,9 +49618,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Run Secops Purple Team Validation",
@@ -50296,9 +49756,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Dispatch Soc Lora Rl Batch",
@@ -50438,9 +49896,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Soc Lora Rl Dispatches",
@@ -50578,9 +50034,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "secops:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Qualify Soc Lora Rl Batch",
@@ -50726,9 +50180,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "policies:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Copy Settings",
@@ -50852,9 +50304,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "policies:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Localize Copy Settings",
@@ -50960,9 +50410,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "policies:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Organization Settings",
@@ -51086,9 +50534,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "policies:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Update Organization Settings",
@@ -51421,9 +50867,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "support:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Support Requests",
@@ -51558,9 +51002,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "support:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Support Request",
@@ -51685,9 +51127,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "support:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Support Request",
@@ -51881,9 +51321,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Templates",
@@ -52007,9 +51445,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Publish Template",
@@ -52115,9 +51551,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Template Installations",
@@ -52244,9 +51678,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Template Installation",
@@ -52373,9 +51805,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Installation Roe",
@@ -52512,9 +51942,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Request Installation Roe",
@@ -52651,9 +52079,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Revoke Installation Roe",
@@ -52790,9 +52216,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Submit Installation Secops Shadow Feedback",
@@ -52929,9 +52353,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Promote Installation Secops Autonomy",
@@ -53058,9 +52480,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Installation Secops Shadow Readiness",
@@ -53197,9 +52617,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Rollback Template Installation",
@@ -53336,9 +52754,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Upgrade Template Installation",
@@ -53444,9 +52860,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Marketplace Ga Readiness",
@@ -53573,9 +52987,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Roe Request",
@@ -53702,9 +53114,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Roe Attestation",
@@ -53863,9 +53273,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Roe Audit Receipts",
@@ -54002,9 +53410,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Revoke Roe Attestation",
@@ -54141,9 +53547,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Template",
@@ -54280,9 +53684,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Dry Run Template",
@@ -54429,9 +53831,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Instantiate Template",
@@ -54568,9 +53968,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Revoke Template Version",
@@ -54707,9 +54105,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "templates:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Request Template Roe",
@@ -54858,9 +54254,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "traces:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Traces",
@@ -54984,9 +54378,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "traces:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Ingest Trace",
@@ -55112,9 +54504,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "traces:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Trace",
@@ -55250,9 +54640,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "traces:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Promote Trace",
@@ -55377,9 +54765,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "traces:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Export Traces To Rollouts",
@@ -55505,9 +54891,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Activation Request",
@@ -55634,9 +55018,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Submit Agentic Rl",
@@ -55771,9 +55153,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Artifacts",
@@ -55899,9 +55279,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Artifact",
@@ -56037,9 +55415,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Promote Artifact",
@@ -56165,9 +55541,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Execute Async Rl Step",
@@ -56292,9 +55666,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Plan",
@@ -56421,9 +55793,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Plan",
@@ -56560,9 +55930,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Approve Plan",
@@ -56689,9 +56057,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Submit Plan",
@@ -56818,9 +56184,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Trials",
@@ -56967,9 +56331,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Control Trial",
@@ -57094,9 +56456,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Preview Recipes",
@@ -57221,9 +56581,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Submit Cpt",
@@ -57378,9 +56736,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Generate",
@@ -57507,9 +56863,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Generation",
@@ -57646,9 +57000,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Review Generation",
@@ -57773,9 +57125,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Register Import",
@@ -57900,9 +57250,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Preview Import",
@@ -58029,9 +57377,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Preview",
@@ -58208,9 +57554,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Preview Evidence",
@@ -58347,9 +57691,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Review Extraction",
@@ -58474,9 +57816,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Upload Endpoint",
@@ -58603,9 +57943,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Import",
@@ -58710,9 +58048,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Datasets",
@@ -58837,9 +58173,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Dataset",
@@ -58965,9 +58299,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Dataset",
@@ -59094,9 +58426,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Card",
@@ -59223,9 +58553,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Policy",
@@ -59360,9 +58688,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Grant Policy",
@@ -59508,9 +58834,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Render Dataset Samples",
@@ -59649,9 +58973,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Complete Dataset Upload",
@@ -59779,9 +59101,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Dataset Upload Endpoint",
@@ -59906,9 +59226,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Generation Run",
@@ -60035,9 +59353,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Generation Run",
@@ -60174,9 +59490,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Control Generation Run",
@@ -60303,9 +59617,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Publish Generation Run",
@@ -60410,9 +59722,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Jobs",
@@ -60549,9 +59859,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Submit Job",
@@ -60707,9 +60015,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Job",
@@ -60875,9 +60181,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Job Checkpoints",
@@ -61003,9 +60307,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Job Events",
@@ -61131,9 +60433,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Job Report",
@@ -61259,9 +60559,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Job Reward Curve",
@@ -61387,9 +60685,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Job Scoreboard",
@@ -61515,9 +60811,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Cancel Job",
@@ -61653,9 +60947,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Deploy Job Checkpoint",
@@ -61796,9 +61088,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Pause Job",
@@ -61924,9 +61214,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Resume Job",
@@ -62031,9 +61319,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Plans",
@@ -62158,9 +61444,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Plan",
@@ -62286,9 +61570,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Plan",
@@ -62426,9 +61708,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Approve Plan",
@@ -62566,9 +61846,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Select Plan Winner",
@@ -62694,9 +61972,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Submit Plan",
@@ -62822,9 +62098,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Submit Plan Sweep",
@@ -62949,9 +62223,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Submit Pretrain",
@@ -63086,9 +62358,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Primitive Capabilities",
@@ -63225,9 +62495,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Primitive Sessions",
@@ -63353,9 +62621,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Close Primitive Session",
@@ -63479,9 +62745,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Primitive Session",
@@ -63629,9 +62893,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Primitive Session Checkpoints",
@@ -63767,9 +63029,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Primitive Session Futures",
@@ -63910,9 +63170,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Park Primitive Session",
@@ -64053,9 +63311,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Resume Primitive Session",
@@ -64180,9 +63436,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Promote Adapter",
@@ -64309,9 +63563,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Submit Rft",
@@ -64468,9 +63720,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Submit Rl",
@@ -64627,9 +63877,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Submit Sft",
@@ -64796,9 +64044,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "training:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Submit By Kind",
@@ -64963,9 +64209,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "usage:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Usage",
@@ -65068,9 +64312,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "usage:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Usage Alerts",
@@ -65196,9 +64438,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "usage:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Post Authorization Check",
@@ -65341,9 +64581,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "usage:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Export Usage",
@@ -65446,9 +64684,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "usage:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Quota Ledger",
@@ -65575,9 +64811,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "usage:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Get Run Usage",
@@ -65714,9 +64948,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "volumes:read"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "List Volumes",
@@ -65850,9 +65082,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "volumes:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Create Volume",
@@ -65976,9 +65206,7 @@
         },
         "security": [
           {
-            "ServiceAccountBearer": [
-              "volumes:write"
-            ]
+            "ServiceAccountBearer": []
           }
         ],
         "summary": "Delete Volume",
