@@ -7997,7 +7997,7 @@
           "health"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [],
         "x-fwdi-stability": "stable"
@@ -18351,7 +18351,7 @@
           "secops-shadow"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "agent:run"
@@ -18477,7 +18477,7 @@
           "secops-shadow"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "agent:run"
@@ -18648,7 +18648,7 @@
           "secops-shadow"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "agent:read"
@@ -18800,7 +18800,7 @@
           "secops-shadow"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "agent:read"

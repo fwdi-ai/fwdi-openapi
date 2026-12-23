@@ -10869,7 +10869,7 @@
         "security": [],
         "summary": "Health",
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [],
         "x-fwdi-stability": "preview"
@@ -10974,7 +10974,7 @@
         ],
         "summary": "Health",
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "usage:read"
@@ -11075,7 +11075,7 @@
         ],
         "summary": "Health Ready",
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "usage:read"
@@ -11182,7 +11182,7 @@
         ],
         "summary": "Healthz",
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "usage:read"
@@ -11282,7 +11282,7 @@
         ],
         "summary": "Metrics",
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "usage:read"
@@ -11382,7 +11382,7 @@
         ],
         "summary": "Ready",
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "usage:read"
@@ -11482,7 +11482,7 @@
         ],
         "summary": "Ready",
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "usage:read"
@@ -24528,7 +24528,7 @@
         ],
         "summary": "List Models",
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "models:read"
@@ -24729,7 +24729,7 @@
         ],
         "summary": "Retrieve Model",
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "models:read"
@@ -24835,7 +24835,7 @@
           "openrouter-provider"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "inference:invoke"
@@ -24939,7 +24939,7 @@
           "openrouter-provider"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "models:read"
@@ -25066,7 +25066,7 @@
           "openrouter-provider"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "inference:invoke"
@@ -25191,7 +25191,7 @@
           "openrouter-provider"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "models:read"
@@ -25601,7 +25601,7 @@
           "rl-rollouts"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "training:write"
@@ -25809,7 +25809,7 @@
           "rl-rollouts"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "training:write"
@@ -26016,7 +26016,7 @@
           "rl-rollouts"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "training:read"
@@ -26142,7 +26142,7 @@
           "secops-shadow"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "agent:run"
@@ -26268,7 +26268,7 @@
           "secops-shadow"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "agent:run"
@@ -26439,7 +26439,7 @@
           "secops-shadow"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "agent:read"
@@ -26591,7 +26591,7 @@
           "secops-shadow"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "agent:read"
@@ -26804,7 +26804,7 @@
           "tinker-compat"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "training:read"
@@ -27056,7 +27056,7 @@
           "tinker-compat"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "training:read"
@@ -27277,7 +27277,7 @@
           "tinker-compat"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -27521,7 +27521,7 @@
           "tinker-compat"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "training:write"
@@ -27741,7 +27741,7 @@
           "tinker-compat"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -27985,7 +27985,7 @@
           "tinker-compat"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "training:read"
@@ -28233,7 +28233,7 @@
           "tinker-compat"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -28503,7 +28503,7 @@
           "tinker-compat"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -28780,7 +28780,7 @@
           "tinker-compat"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -29057,7 +29057,7 @@
           "tinker-compat"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -29334,7 +29334,7 @@
           "tinker-compat"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -29604,7 +29604,7 @@
           "tinker-compat"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -29881,7 +29881,7 @@
           "tinker-compat"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -30158,7 +30158,7 @@
           "tinker-compat"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -30424,7 +30424,7 @@
           "tinker-compat"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -30668,7 +30668,7 @@
           "tinker-compat"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "training:write"
@@ -30881,7 +30881,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "training:read"
@@ -31133,7 +31133,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "training:read"
@@ -31354,7 +31354,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -31598,7 +31598,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "training:write"
@@ -31818,7 +31818,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -32062,7 +32062,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "training:read"
@@ -32310,7 +32310,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -32580,7 +32580,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -32857,7 +32857,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -33134,7 +33134,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -33411,7 +33411,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -33681,7 +33681,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -33958,7 +33958,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -34235,7 +34235,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -34501,7 +34501,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -34745,7 +34745,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "training:write"
@@ -34997,7 +34997,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "training:read"
@@ -35218,7 +35218,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -35462,7 +35462,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "training:write"
@@ -35682,7 +35682,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -35926,7 +35926,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "training:read"
@@ -36174,7 +36174,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -36430,7 +36430,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "training:read"
@@ -36678,7 +36678,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -36955,7 +36955,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -37232,7 +37232,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -37509,7 +37509,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -37779,7 +37779,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -38056,7 +38056,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],
@@ -38333,7 +38333,7 @@
           "training-primitives"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [],

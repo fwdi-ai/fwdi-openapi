@@ -4,7 +4,7 @@
     "public/v1/agent.openapi.json": {
       "bytes": 539499,
       "operations": 76,
-      "sha256": "ccbebe2c2ba966c06fa76a0dddc988eb7332e91ce963a0de8d0301103a63ec70",
+      "sha256": "efc31058a87eab2e9d554cc971d743d217b96f55b4e0fa8026cd73911b8c4e93",
       "stableOperations": 1
     },
     "public/v1/grid.openapi-3.0.json": {
@@ -22,7 +22,7 @@
     "public/v1/inference.openapi.json": {
       "bytes": 1069646,
       "operations": 150,
-      "sha256": "cd6fcb8558c7e8d822751b4c33e4359c27df5073eb892319ae63ea7345812a78",
+      "sha256": "dfb951507f34404b226ce0298051b46a087e9fb98e13c16dc01dbb5f02926814",
       "stableOperations": 0
     }
   },
