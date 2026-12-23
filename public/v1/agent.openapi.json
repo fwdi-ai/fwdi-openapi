@@ -9795,31 +9795,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun3",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun3",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -11172,7 +11147,6 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperationId": "cancelRun3",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -11185,7 +11159,7 @@
             "pending",
             "running"
           ],
-          "pollOperationId": "getRun3",
+          "pollOperationId": "getDualIrRunStatus2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -14710,31 +14684,6 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
-        "x-fwdi-lifecycle": {
-          "awaitingHumanStatuses": [
-            "interrupted",
-            "awaiting_approval"
-          ],
-          "cancelOperationId": "cancelRun3",
-          "defaultPollIntervalSeconds": 2,
-          "failedStatuses": [
-            "failed",
-            "cancelled",
-            "canceled",
-            "error"
-          ],
-          "inProgressStatuses": [
-            "queued",
-            "pending",
-            "running"
-          ],
-          "pollOperationId": "getRun3",
-          "statusField": "status",
-          "succeededStatuses": [
-            "completed",
-            "succeeded"
-          ]
-        },
         "x-fwdi-scopes": [
           "agent:run"
         ],
@@ -17337,6 +17286,30 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-idempotent": false,
+        "x-fwdi-lifecycle": {
+          "awaitingHumanStatuses": [
+            "interrupted",
+            "awaiting_approval"
+          ],
+          "defaultPollIntervalSeconds": 2,
+          "failedStatuses": [
+            "failed",
+            "cancelled",
+            "canceled",
+            "error"
+          ],
+          "inProgressStatuses": [
+            "queued",
+            "pending",
+            "running"
+          ],
+          "pollOperationId": "getDualIrRunStatus2",
+          "statusField": "status",
+          "succeededStatuses": [
+            "completed",
+            "succeeded"
+          ]
+        },
         "x-fwdi-scopes": [
           "agent:read"
         ],
@@ -17483,7 +17456,6 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperationId": "cancelRun3",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -17496,7 +17468,7 @@
             "pending",
             "running"
           ],
-          "pollOperationId": "getRun3",
+          "pollOperationId": "getDualIrRunStatus2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
@@ -18069,7 +18041,6 @@
             "interrupted",
             "awaiting_approval"
           ],
-          "cancelOperationId": "cancelRun3",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
             "failed",
@@ -18082,7 +18053,7 @@
             "pending",
             "running"
           ],
-          "pollOperationId": "getRun3",
+          "pollOperationId": "getDualIrRunStatus2",
           "statusField": "status",
           "succeededStatuses": [
             "completed",
