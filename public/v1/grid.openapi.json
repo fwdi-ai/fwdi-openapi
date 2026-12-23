@@ -49580,15 +49580,18 @@
           "cancelOperationId": "deleteSandbox",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
+            "stopped",
             "failed",
             "terminated",
             "closed"
           ],
           "inProgressStatuses": [
+            "creating",
             "provisioning",
             "starting",
             "forking",
-            "snapshotting"
+            "snapshotting",
+            "checkpointing"
           ],
           "pollOperationId": "getSandbox",
           "statusField": "status",
@@ -50189,15 +50192,18 @@
           "cancelOperationId": "deleteSandbox",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
+            "stopped",
             "failed",
             "terminated",
             "closed"
           ],
           "inProgressStatuses": [
+            "creating",
             "provisioning",
             "starting",
             "forking",
-            "snapshotting"
+            "snapshotting",
+            "checkpointing"
           ],
           "pollOperationId": "getSandbox",
           "statusField": "status",
@@ -50616,15 +50622,18 @@
           "cancelOperationId": "deleteSandbox",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
+            "stopped",
             "failed",
             "terminated",
             "closed"
           ],
           "inProgressStatuses": [
+            "creating",
             "provisioning",
             "starting",
             "forking",
-            "snapshotting"
+            "snapshotting",
+            "checkpointing"
           ],
           "pollOperationId": "getSandbox",
           "statusField": "status",
@@ -50767,15 +50776,18 @@
           "cancelOperationId": "deleteSandbox",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
+            "stopped",
             "failed",
             "terminated",
             "closed"
           ],
           "inProgressStatuses": [
+            "creating",
             "provisioning",
             "starting",
             "forking",
-            "snapshotting"
+            "snapshotting",
+            "checkpointing"
           ],
           "pollOperationId": "getSandbox",
           "statusField": "status",
@@ -50918,15 +50930,18 @@
           "cancelOperationId": "deleteSandbox",
           "defaultPollIntervalSeconds": 2,
           "failedStatuses": [
+            "stopped",
             "failed",
             "terminated",
             "closed"
           ],
           "inProgressStatuses": [
+            "creating",
             "provisioning",
             "starting",
             "forking",
-            "snapshotting"
+            "snapshotting",
+            "checkpointing"
           ],
           "pollOperationId": "getSandbox",
           "statusField": "status",
@@ -56760,7 +56775,7 @@
     },
     "/v1/templates/installations/{installation_id}/secops-shadow:feedback": {
       "post": {
-        "description": "Record authenticated analyst shadow-mode feedback advancing a SecOps trust ramp (``).",
+        "description": "Record authenticated analyst shadow-mode feedback advancing an installation's trust ramp (``).\n\nAccepts SecOps, CX, ITSM/SRE, FinServ, and Healthcare installations. `readyForAutoContain` reports whether\nthe recorded history meets the installed template's shadow thresholds.",
         "operationId": "submitInstallationSecopsShadowFeedback",
         "parameters": [
           {

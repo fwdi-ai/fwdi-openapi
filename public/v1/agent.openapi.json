@@ -16349,7 +16349,7 @@
     },
     "/v1/agent/templates/{template_id}:secops-shadow-feedback": {
       "post": {
-        "description": "Record server-timestamped analyst shadow feedback scoped strictly to `(principal.tenant_id, template_id)`.",
+        "description": "Record server-timestamped analyst shadow feedback scoped strictly to `(principal.tenant_id, template_id)`.\n\nAlso serves the CX, ITSM/SRE, FinServ, and Healthcare templates, whose shadow ramps read the same history.",
         "operationId": "recordAgentTemplateSecopsShadowFeedback2",
         "parameters": [
           {
