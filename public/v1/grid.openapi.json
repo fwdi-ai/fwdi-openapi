@@ -28870,12 +28870,14 @@
             "finalizing",
             "cancelling",
             "queued",
+            "pending",
             "running"
           ],
           "pollOperationId": "getBatch",
           "statusField": "status",
           "succeededStatuses": [
-            "completed"
+            "completed",
+            "succeeded"
           ]
         },
         "x-fwdi-scopes": [
@@ -29020,12 +29022,14 @@
             "finalizing",
             "cancelling",
             "queued",
+            "pending",
             "running"
           ],
           "pollOperationId": "getBatch",
           "statusField": "status",
           "succeededStatuses": [
-            "completed"
+            "completed",
+            "succeeded"
           ]
         },
         "x-fwdi-scopes": [
@@ -29457,12 +29461,14 @@
             "finalizing",
             "cancelling",
             "queued",
+            "pending",
             "running"
           ],
           "pollOperationId": "getBatch",
           "statusField": "status",
           "succeededStatuses": [
-            "completed"
+            "completed",
+            "succeeded"
           ]
         },
         "x-fwdi-scopes": [
@@ -29608,12 +29614,14 @@
             "finalizing",
             "cancelling",
             "queued",
+            "pending",
             "running"
           ],
           "pollOperationId": "getBatch",
           "statusField": "status",
           "succeededStatuses": [
-            "completed"
+            "completed",
+            "succeeded"
           ]
         },
         "x-fwdi-scopes": [
@@ -42937,7 +42945,8 @@
           "cancelOperationId": "deleteDeployment",
           "defaultPollIntervalSeconds": 3,
           "failedStatuses": [
-            "failed"
+            "failed",
+            "deleted"
           ],
           "inProgressStatuses": [
             "pending",
@@ -43221,7 +43230,8 @@
           "cancelOperationId": "deleteDeployment",
           "defaultPollIntervalSeconds": 3,
           "failedStatuses": [
-            "failed"
+            "failed",
+            "deleted"
           ],
           "inProgressStatuses": [
             "pending",
@@ -43389,7 +43399,8 @@
           "cancelOperationId": "deleteDeployment",
           "defaultPollIntervalSeconds": 3,
           "failedStatuses": [
-            "failed"
+            "failed",
+            "deleted"
           ],
           "inProgressStatuses": [
             "pending",
@@ -43534,7 +43545,8 @@
           "cancelOperationId": "deleteDeployment",
           "defaultPollIntervalSeconds": 3,
           "failedStatuses": [
-            "failed"
+            "failed",
+            "deleted"
           ],
           "inProgressStatuses": [
             "pending",
@@ -59763,7 +59775,7 @@
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [
-            "awaiting_approval"
+            "waiting_for_approval"
           ],
           "cancelOperationId": "cancelJob",
           "defaultPollIntervalSeconds": 10,
@@ -59777,8 +59789,12 @@
             "queued",
             "pending",
             "running",
+            "validating",
+            "evaluating",
+            "promoting",
             "pausing",
-            "paused"
+            "paused",
+            "cancelling"
           ],
           "pollOperationId": "getTrainingJob",
           "statusField": "status",
@@ -61346,7 +61362,7 @@
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [
-            "awaiting_approval"
+            "waiting_for_approval"
           ],
           "cancelOperationId": "cancelJob",
           "defaultPollIntervalSeconds": 10,
@@ -61360,8 +61376,12 @@
             "queued",
             "pending",
             "running",
+            "validating",
+            "evaluating",
+            "promoting",
             "pausing",
-            "paused"
+            "paused",
+            "cancelling"
           ],
           "pollOperationId": "getTrainingJob",
           "statusField": "status",
@@ -64682,7 +64702,7 @@
         "x-fwdi-idempotent": true,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [
-            "awaiting_approval"
+            "waiting_for_approval"
           ],
           "cancelOperationId": "cancelJob",
           "defaultPollIntervalSeconds": 10,
@@ -64696,8 +64716,12 @@
             "queued",
             "pending",
             "running",
+            "validating",
+            "evaluating",
+            "promoting",
             "pausing",
-            "paused"
+            "paused",
+            "cancelling"
           ],
           "pollOperationId": "getTrainingJob",
           "statusField": "status",
@@ -64836,7 +64860,7 @@
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [
-            "awaiting_approval"
+            "waiting_for_approval"
           ],
           "cancelOperationId": "cancelJob",
           "defaultPollIntervalSeconds": 10,
@@ -64850,8 +64874,12 @@
             "queued",
             "pending",
             "running",
+            "validating",
+            "evaluating",
+            "promoting",
             "pausing",
-            "paused"
+            "paused",
+            "cancelling"
           ],
           "pollOperationId": "getTrainingJob",
           "statusField": "status",
@@ -67076,7 +67104,7 @@
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [
-            "awaiting_approval"
+            "waiting_for_approval"
           ],
           "cancelOperationId": "cancelJob",
           "defaultPollIntervalSeconds": 10,
@@ -67090,8 +67118,12 @@
             "queued",
             "pending",
             "running",
+            "validating",
+            "evaluating",
+            "promoting",
             "pausing",
-            "paused"
+            "paused",
+            "cancelling"
           ],
           "pollOperationId": "getTrainingJob",
           "statusField": "status",
@@ -68442,7 +68474,7 @@
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [
-            "awaiting_approval"
+            "waiting_for_approval"
           ],
           "cancelOperationId": "cancelJob",
           "defaultPollIntervalSeconds": 10,
@@ -68456,8 +68488,12 @@
             "queued",
             "pending",
             "running",
+            "validating",
+            "evaluating",
+            "promoting",
             "pausing",
-            "paused"
+            "paused",
+            "cancelling"
           ],
           "pollOperationId": "getTrainingJob",
           "statusField": "status",
@@ -68597,7 +68633,7 @@
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [
-            "awaiting_approval"
+            "waiting_for_approval"
           ],
           "cancelOperationId": "cancelJob",
           "defaultPollIntervalSeconds": 10,
@@ -68611,8 +68647,12 @@
             "queued",
             "pending",
             "running",
+            "validating",
+            "evaluating",
+            "promoting",
             "pausing",
-            "paused"
+            "paused",
+            "cancelling"
           ],
           "pollOperationId": "getTrainingJob",
           "statusField": "status",
@@ -68752,7 +68792,7 @@
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [
-            "awaiting_approval"
+            "waiting_for_approval"
           ],
           "cancelOperationId": "cancelJob",
           "defaultPollIntervalSeconds": 10,
@@ -68766,8 +68806,12 @@
             "queued",
             "pending",
             "running",
+            "validating",
+            "evaluating",
+            "promoting",
             "pausing",
-            "paused"
+            "paused",
+            "cancelling"
           ],
           "pollOperationId": "getTrainingJob",
           "statusField": "status",
@@ -68917,7 +68961,7 @@
         "x-fwdi-idempotent": false,
         "x-fwdi-lifecycle": {
           "awaitingHumanStatuses": [
-            "awaiting_approval"
+            "waiting_for_approval"
           ],
           "cancelOperationId": "cancelJob",
           "defaultPollIntervalSeconds": 10,
@@ -68931,8 +68975,12 @@
             "queued",
             "pending",
             "running",
+            "validating",
+            "evaluating",
+            "promoting",
             "pausing",
-            "paused"
+            "paused",
+            "cancelling"
           ],
           "pollOperationId": "getTrainingJob",
           "statusField": "status",

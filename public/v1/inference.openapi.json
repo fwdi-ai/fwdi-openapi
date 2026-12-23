@@ -22165,12 +22165,14 @@
             "finalizing",
             "cancelling",
             "queued",
+            "pending",
             "running"
           ],
           "pollOperationId": "retrieveOpenaiBatch",
           "statusField": "status",
           "succeededStatuses": [
-            "completed"
+            "completed",
+            "succeeded"
           ]
         },
         "x-fwdi-scopes": [
@@ -22397,12 +22399,14 @@
             "finalizing",
             "cancelling",
             "queued",
+            "pending",
             "running"
           ],
           "pollOperationId": "retrieveOpenaiBatch",
           "statusField": "status",
           "succeededStatuses": [
-            "completed"
+            "completed",
+            "succeeded"
           ]
         },
         "x-fwdi-scopes": [
