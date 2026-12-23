@@ -48738,7 +48738,6 @@
     },
     "/v1/models": {
       "get": {
-        "deprecated": true,
         "operationId": "listModels",
         "parameters": [
           {
@@ -48862,7 +48861,7 @@
           "models"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "api.fwdi.ai",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "models:read"
@@ -48872,7 +48871,6 @@
     },
     "/v1/models/custom": {
       "post": {
-        "deprecated": true,
         "operationId": "registerCustomModel",
         "requestBody": {
           "content": {
@@ -48988,7 +48986,7 @@
           "models"
         ],
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "api.fwdi.ai",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "deployments:write"

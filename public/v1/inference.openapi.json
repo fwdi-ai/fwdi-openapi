@@ -24528,7 +24528,7 @@
         ],
         "summary": "List Models",
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "api.fwdi.ai",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "models:read"
@@ -24729,7 +24729,7 @@
         ],
         "summary": "Retrieve Model",
         "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "api.fwdi.ai",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
           "models:read"
