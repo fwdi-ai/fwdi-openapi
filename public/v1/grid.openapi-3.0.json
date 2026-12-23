@@ -63465,20 +63465,19 @@
           "defaultPollIntervalSeconds": 3,
           "failedStatuses": [
             "failed",
-            "terminated",
-            "closed"
+            "closed",
+            "evicted"
           ],
           "inProgressStatuses": [
-            "initializing",
-            "provisioning",
+            "creating",
+            "parking",
             "resuming",
-            "parking"
+            "closing"
           ],
           "pollOperationId": "getPrimitiveSession",
           "statusField": "status",
           "succeededStatuses": [
             "active",
-            "ready",
             "parked"
           ]
         },
