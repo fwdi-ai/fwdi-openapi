@@ -3102,6 +3102,91 @@
         "title": "CreateAgentVaultBody",
         "type": "object"
       },
+      "CreateAuditLogSinkPayload": {
+        "additionalProperties": false,
+        "description": "Request body for ``POST /v1/clusters/{cluster_id}/audit-logs/sinks``.",
+        "properties": {
+          "authMode": {
+            "enum": [
+              "per_cluster_gsa",
+              "customer_wif"
+            ],
+            "nullable": true,
+            "title": "Authmode",
+            "type": "string"
+          },
+          "bucket": {
+            "maxLength": 256,
+            "nullable": true,
+            "title": "Bucket",
+            "type": "string"
+          },
+          "name": {
+            "maxLength": 63,
+            "minLength": 3,
+            "title": "Name",
+            "type": "string"
+          },
+          "prefix": {
+            "default": "k8s-audit-logs",
+            "maxLength": 256,
+            "nullable": true,
+            "title": "Prefix",
+            "type": "string"
+          },
+          "region": {
+            "maxLength": 64,
+            "nullable": true,
+            "title": "Region",
+            "type": "string"
+          },
+          "roleArn": {
+            "maxLength": 512,
+            "nullable": true,
+            "title": "Rolearn",
+            "type": "string"
+          },
+          "secretRef": {
+            "maxLength": 128,
+            "nullable": true,
+            "title": "Secretref",
+            "type": "string"
+          },
+          "sinkType": {
+            "enum": [
+              "gcs",
+              "s3",
+              "webhook"
+            ],
+            "title": "Sinktype",
+            "type": "string"
+          },
+          "url": {
+            "maxLength": 2048,
+            "nullable": true,
+            "title": "Url",
+            "type": "string"
+          },
+          "wifAudience": {
+            "maxLength": 512,
+            "nullable": true,
+            "title": "Wifaudience",
+            "type": "string"
+          },
+          "wifServiceAccountEmail": {
+            "maxLength": 256,
+            "nullable": true,
+            "title": "Wifserviceaccountemail",
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "sinkType"
+        ],
+        "title": "CreateAuditLogSinkPayload",
+        "type": "object"
+      },
       "CreateBatchFacadeRequest": {
         "description": "OpenAI Create Batch shape + Grid extensions.",
         "properties": {
@@ -3335,15 +3420,6 @@
             "nullable": true,
             "title": "Custom Unit Hourly Rate Usd",
             "type": "number"
-          },
-          "deployment_plane": {
-            "default": "plane2a_shared_vcluster",
-            "enum": [
-              "plane2a_shared_vcluster",
-              "plane2b_customer_stack"
-            ],
-            "title": "Deployment Plane",
-            "type": "string"
           },
           "driver_version": {
             "nullable": true,
@@ -3614,22 +3690,6 @@
             "nullable": true,
             "title": "Payment Lead Calendar Days",
             "type": "integer"
-          },
-          "plane2b_grant_envelope": {
-            "additionalProperties": true,
-            "nullable": true,
-            "title": "Plane2B Grant Envelope",
-            "type": "object"
-          },
-          "plane2b_worker_provider": {
-            "default": "gcp_gce",
-            "enum": [
-              "gcp_gce",
-              "liquid_compute",
-              "vast_ai"
-            ],
-            "title": "Plane2B Worker Provider",
-            "type": "string"
           },
           "prefer_hyperdisk_ml_weights": {
             "default": false,
@@ -3991,6 +4051,91 @@
           "namespace"
         ],
         "title": "CreateNamespaceDelegationPayload",
+        "type": "object"
+      },
+      "CreateOrgAuditSinkPayload": {
+        "additionalProperties": false,
+        "description": "Request body for ``POST /v1/audit/sinks``.",
+        "properties": {
+          "authMode": {
+            "enum": [
+              "per_org_gsa",
+              "customer_wif"
+            ],
+            "nullable": true,
+            "title": "Authmode",
+            "type": "string"
+          },
+          "bucket": {
+            "maxLength": 256,
+            "nullable": true,
+            "title": "Bucket",
+            "type": "string"
+          },
+          "name": {
+            "maxLength": 63,
+            "minLength": 3,
+            "title": "Name",
+            "type": "string"
+          },
+          "prefix": {
+            "default": "org-audit-logs",
+            "maxLength": 256,
+            "nullable": true,
+            "title": "Prefix",
+            "type": "string"
+          },
+          "region": {
+            "maxLength": 64,
+            "nullable": true,
+            "title": "Region",
+            "type": "string"
+          },
+          "roleArn": {
+            "maxLength": 512,
+            "nullable": true,
+            "title": "Rolearn",
+            "type": "string"
+          },
+          "secretRef": {
+            "maxLength": 128,
+            "nullable": true,
+            "title": "Secretref",
+            "type": "string"
+          },
+          "sinkType": {
+            "enum": [
+              "gcs",
+              "s3",
+              "webhook"
+            ],
+            "title": "Sinktype",
+            "type": "string"
+          },
+          "url": {
+            "maxLength": 2048,
+            "nullable": true,
+            "title": "Url",
+            "type": "string"
+          },
+          "wifAudience": {
+            "maxLength": 512,
+            "nullable": true,
+            "title": "Wifaudience",
+            "type": "string"
+          },
+          "wifServiceAccountEmail": {
+            "maxLength": 256,
+            "nullable": true,
+            "title": "Wifserviceaccountemail",
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "sinkType"
+        ],
+        "title": "CreateOrgAuditSinkPayload",
         "type": "object"
       },
       "CreatePrivateLinkRequest": {
@@ -7175,6 +7320,44 @@
         "title": "ImportSpec",
         "type": "object"
       },
+      "IngestAuditLogEventsPayload": {
+        "additionalProperties": false,
+        "description": "Request body for ``POST /v1/clusters/{cluster_id}/audit-logs/events``.",
+        "properties": {
+          "items": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "title": "Items",
+            "type": "array"
+          }
+        },
+        "title": "IngestAuditLogEventsPayload",
+        "type": "object"
+      },
+      "IngestOrgAuditEventsPayload": {
+        "additionalProperties": false,
+        "description": "Request body for ``POST /v1/audit/events``.",
+        "properties": {
+          "events": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "title": "Events",
+            "type": "array"
+          },
+          "tenantId": {
+            "maxLength": 128,
+            "nullable": true,
+            "title": "Tenantid",
+            "type": "string"
+          }
+        },
+        "title": "IngestOrgAuditEventsPayload",
+        "type": "object"
+      },
       "IngestTraceRequest": {
         "properties": {
           "axiomDatasetPolicyHash": {
@@ -8015,70 +8198,6 @@
           }
         },
         "title": "PauseTrainingJobRequest",
-        "type": "object"
-      },
-      "Plane2BLifecycleDispatchRequest": {
-        "properties": {
-          "cell_id": {
-            "maxLength": 16,
-            "nullable": true,
-            "title": "Cell Id",
-            "type": "string"
-          },
-          "contract_locked": {
-            "nullable": true,
-            "title": "Contract Locked",
-            "type": "boolean"
-          },
-          "cpu_worker_ips": {
-            "items": {
-              "type": "string"
-            },
-            "nullable": true,
-            "title": "Cpu Worker Ips",
-            "type": "array"
-          },
-          "order_form_reference": {
-            "nullable": true,
-            "title": "Order Form Reference",
-            "type": "string"
-          },
-          "plane2b_grant_envelope": {
-            "additionalProperties": true,
-            "nullable": true,
-            "title": "Plane2B Grant Envelope",
-            "type": "object"
-          },
-          "replacement_worker_ip": {
-            "nullable": true,
-            "title": "Replacement Worker Ip",
-            "type": "string"
-          },
-          "target_accelerator_type": {
-            "nullable": true,
-            "title": "Target Accelerator Type",
-            "type": "string"
-          },
-          "target_gpu_worker_count": {
-            "minimum": 0.0,
-            "nullable": true,
-            "title": "Target Gpu Worker Count",
-            "type": "integer"
-          },
-          "unhealthy_worker_ip": {
-            "nullable": true,
-            "title": "Unhealthy Worker Ip",
-            "type": "string"
-          },
-          "worker_node_ips": {
-            "items": {
-              "type": "string"
-            },
-            "title": "Worker Node Ips",
-            "type": "array"
-          }
-        },
-        "title": "Plane2BLifecycleDispatchRequest",
         "type": "object"
       },
       "PresignVaultUploadBody": {
@@ -9788,12 +9907,6 @@
             "nullable": true,
             "title": "Invoice Id",
             "type": "string"
-          },
-          "plane2b_grant_envelope": {
-            "additionalProperties": true,
-            "nullable": true,
-            "title": "Plane2B Grant Envelope",
-            "type": "object"
           }
         },
         "title": "SettlePrepaymentRequest",
@@ -11401,6 +11514,48 @@
         "title": "UpdateAgentVaultBody",
         "type": "object"
       },
+      "UpdateAuditLogConfigPayload": {
+        "additionalProperties": false,
+        "description": "Request body for ``PUT /v1/clusters/{cluster_id}/audit-logs/config``.",
+        "properties": {
+          "enabled": {
+            "nullable": true,
+            "title": "Enabled",
+            "type": "boolean"
+          },
+          "flushIntervalSeconds": {
+            "maximum": 300.0,
+            "minimum": 5.0,
+            "nullable": true,
+            "title": "Flushintervalseconds",
+            "type": "integer"
+          },
+          "maxBatchBytes": {
+            "maximum": 33554432.0,
+            "minimum": 65536.0,
+            "nullable": true,
+            "title": "Maxbatchbytes",
+            "type": "integer"
+          },
+          "policyProfile": {
+            "enum": [
+              "cis_default",
+              "metadata_all",
+              "request_all"
+            ],
+            "nullable": true,
+            "title": "Policyprofile",
+            "type": "string"
+          },
+          "queryIngestEnabled": {
+            "nullable": true,
+            "title": "Queryingestenabled",
+            "type": "boolean"
+          }
+        },
+        "title": "UpdateAuditLogConfigPayload",
+        "type": "object"
+      },
       "UpdateClusterMaintenancePolicyRequest": {
         "properties": {
           "auto_converge_gpu_nodes_when_idle": {
@@ -11679,6 +11834,41 @@
           }
         },
         "title": "UpdateNodeRemoteAccessRequest",
+        "type": "object"
+      },
+      "UpdateOrgAuditConfigPayload": {
+        "additionalProperties": false,
+        "description": "Request body for ``PUT /v1/audit/config``.",
+        "properties": {
+          "flushIntervalSeconds": {
+            "maximum": 300.0,
+            "minimum": 5.0,
+            "nullable": true,
+            "title": "Flushintervalseconds",
+            "type": "integer"
+          },
+          "includeCategories": {
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "title": "Includecategories",
+            "type": "array"
+          },
+          "retentionDays": {
+            "maximum": 365.0,
+            "minimum": 7.0,
+            "nullable": true,
+            "title": "Retentiondays",
+            "type": "integer"
+          },
+          "streamingEnabled": {
+            "nullable": true,
+            "title": "Streamingenabled",
+            "type": "boolean"
+          }
+        },
+        "title": "UpdateOrgAuditConfigPayload",
         "type": "object"
       },
       "UpgradeClusterControlPlaneRequest": {
@@ -24204,6 +24394,622 @@
         "x-fwdi-stability": "preview"
       }
     },
+    "/v1/audit/config": {
+      "get": {
+        "description": "Return organization-wide Serverless & Control Plane audit log streaming config and IAM setup guide.",
+        "operationId": "getOrgAuditLogConfig",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Get Org Audit Config V1 Audit Config Get",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Get Org Audit Config",
+        "tags": [
+          "audit"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-scopes": [
+          "audit:read"
+        ],
+        "x-fwdi-stability": "preview"
+      },
+      "put": {
+        "description": "Enable/disable organization-wide audit log streaming and configure categories/retention.",
+        "operationId": "updateOrgAuditLogConfig",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateOrgAuditConfigPayload"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Update Org Audit Config V1 Audit Config Put",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Update Org Audit Config",
+        "tags": [
+          "audit"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-scopes": [
+          "audit:read"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/audit/events": {
+      "get": {
+        "description": "Query tenant-isolated organization & serverless audit events in JSON, NDJSON, or CSV format.",
+        "operationId": "queryOrgAuditLogEvents",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "category",
+            "required": false,
+            "schema": {
+              "maxLength": 32,
+              "nullable": true,
+              "title": "Category",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "service",
+            "required": false,
+            "schema": {
+              "maxLength": 64,
+              "nullable": true,
+              "title": "Service",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "action",
+            "required": false,
+            "schema": {
+              "maxLength": 64,
+              "nullable": true,
+              "title": "Action",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "actor",
+            "required": false,
+            "schema": {
+              "maxLength": 256,
+              "nullable": true,
+              "title": "Actor",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "resourceType",
+            "required": false,
+            "schema": {
+              "maxLength": 64,
+              "nullable": true,
+              "title": "Resourcetype",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "resourceId",
+            "required": false,
+            "schema": {
+              "maxLength": 128,
+              "nullable": true,
+              "title": "Resourceid",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "since",
+            "required": false,
+            "schema": {
+              "maxLength": 64,
+              "nullable": true,
+              "title": "Since",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "until",
+            "required": false,
+            "schema": {
+              "maxLength": 64,
+              "nullable": true,
+              "title": "Until",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "cursor",
+            "required": false,
+            "schema": {
+              "minimum": 1,
+              "nullable": true,
+              "title": "Cursor",
+              "type": "integer"
+            }
+          },
+          {
+            "in": "query",
+            "name": "limit",
+            "required": false,
+            "schema": {
+              "default": 50,
+              "maximum": 500,
+              "minimum": 1,
+              "title": "Limit",
+              "type": "integer"
+            }
+          },
+          {
+            "in": "query",
+            "name": "format",
+            "required": false,
+            "schema": {
+              "default": "json",
+              "enum": [
+                "json",
+                "ndjson",
+                "csv"
+              ],
+              "title": "Format",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Query Org Audit Events",
+        "tags": [
+          "audit"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-scopes": [
+          "audit:read"
+        ],
+        "x-fwdi-stability": "preview"
+      },
+      "post": {
+        "description": "Ingest scrubbed multi-tenant Serverless / Control Plane audit events (admin or internal service).",
+        "operationId": "ingestOrgAuditLogEvents",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "X-Internal-Audit-Secret",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "X-Internal-Audit-Secret",
+              "type": "string"
+            }
+          },
+          {
+            "in": "header",
+            "name": "X-Organization-Id",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "X-Organization-Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/IngestOrgAuditEventsPayload"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "202": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Ingest Org Audit Events V1 Audit Events Post",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Ingest Org Audit Events",
+        "tags": [
+          "audit"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-scopes": [
+          "audit:read"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
     "/v1/audit/export": {
       "get": {
         "operationId": "exportAuditLog",
@@ -24315,6 +25121,612 @@
           }
         ],
         "summary": "Export Audit",
+        "tags": [
+          "audit"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-scopes": [
+          "audit:read"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/audit/sinks": {
+      "get": {
+        "description": "List active organization-wide audit log streaming sinks (GCS, S3, HTTPS Webhook).",
+        "operationId": "listOrgAuditLogSinks",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response List Org Audit Sinks V1 Audit Sinks Get",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "List Org Audit Sinks",
+        "tags": [
+          "audit"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-scopes": [
+          "audit:read"
+        ],
+        "x-fwdi-stability": "preview"
+      },
+      "post": {
+        "description": "Create an organization-wide audit log streaming sink (requires ``Idempotency-Key``).",
+        "operationId": "createOrgAuditLogSink",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "Idempotency-Key",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateOrgAuditSinkPayload"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Create Org Audit Sink V1 Audit Sinks Post",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Create Org Audit Sink",
+        "tags": [
+          "audit"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [
+          "audit:read"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/audit/sinks/flush": {
+      "post": {
+        "description": "Trigger immediate delivery of pending organization & serverless audit events to active sinks.",
+        "operationId": "flushOrgAuditLogSinks",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Flush Org Audit Sinks V1 Audit Sinks Flush Post",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Flush Org Audit Sinks",
+        "tags": [
+          "audit"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-scopes": [
+          "audit:read"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/audit/sinks/{sink_id}": {
+      "delete": {
+        "description": "Delete an organization audit log sink.",
+        "operationId": "deleteOrgAuditLogSink",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "sink_id",
+            "required": true,
+            "schema": {
+              "maxLength": 128,
+              "pattern": "^osnk_[A-Za-z0-9_-]{4,120}$",
+              "title": "Sink Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Delete Org Audit Sink V1 Audit Sinks Sink Id Delete",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Delete Org Audit Sink",
+        "tags": [
+          "audit"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-scopes": [
+          "audit:read"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/audit/sinks/{sink_id}/verify": {
+      "post": {
+        "description": "Live-probe an organization audit log sink and persist verified status honestly.",
+        "operationId": "verifyOrgAuditLogSink",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "sink_id",
+            "required": true,
+            "schema": {
+              "maxLength": 128,
+              "pattern": "^osnk_[A-Za-z0-9_-]{4,120}$",
+              "title": "Sink Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Verify Org Audit Sink V1 Audit Sinks Sink Id Verify Post",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Verify Org Audit Sink",
         "tags": [
           "audit"
         ],
@@ -29824,6 +31236,1333 @@
         "x-fwdi-stability": "preview"
       }
     },
+    "/v1/clusters/{cluster_id}/audit-logs/config": {
+      "get": {
+        "description": "Inspect Kubernetes API audit log streaming configuration and active CIS policy.",
+        "operationId": "getAuditLogConfig",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "cluster_id",
+            "required": true,
+            "schema": {
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9._-]{1,128}$",
+              "title": "Cluster Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Get Audit Log Config V1 Clusters Cluster Id Audit Logs Config Get",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Get Audit Log Config",
+        "tags": [
+          "clusters"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-scopes": [
+          "clusters:read"
+        ],
+        "x-fwdi-stability": "preview"
+      },
+      "put": {
+        "description": "Enable/disable audit log streaming or update the Kubernetes audit policy profile.",
+        "operationId": "updateAuditLogConfig",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "cluster_id",
+            "required": true,
+            "schema": {
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9._-]{1,128}$",
+              "title": "Cluster Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateAuditLogConfigPayload"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Update Audit Log Config V1 Clusters Cluster Id Audit Logs Config Put",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Update Audit Log Config",
+        "tags": [
+          "clusters"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-scopes": [
+          "clusters:write"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/clusters/{cluster_id}/audit-logs/events": {
+      "get": {
+        "description": "Query recent Kubernetes ``audit.k8s.io/v1`` events in JSON or NDJSON format.",
+        "operationId": "queryAuditLogEvents",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "cluster_id",
+            "required": true,
+            "schema": {
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9._-]{1,128}$",
+              "title": "Cluster Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "verb",
+            "required": false,
+            "schema": {
+              "maxLength": 32,
+              "nullable": true,
+              "title": "Verb",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "namespace",
+            "required": false,
+            "schema": {
+              "maxLength": 128,
+              "nullable": true,
+              "title": "Namespace",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "resource",
+            "required": false,
+            "schema": {
+              "maxLength": 128,
+              "nullable": true,
+              "title": "Resource",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "user",
+            "required": false,
+            "schema": {
+              "maxLength": 256,
+              "nullable": true,
+              "title": "User",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "minStatusCode",
+            "required": false,
+            "schema": {
+              "maximum": 599,
+              "minimum": 100,
+              "nullable": true,
+              "title": "Minstatuscode",
+              "type": "integer"
+            }
+          },
+          {
+            "in": "query",
+            "name": "since",
+            "required": false,
+            "schema": {
+              "maxLength": 64,
+              "nullable": true,
+              "title": "Since",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "until",
+            "required": false,
+            "schema": {
+              "maxLength": 64,
+              "nullable": true,
+              "title": "Until",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "limit",
+            "required": false,
+            "schema": {
+              "default": 50,
+              "maximum": 500,
+              "minimum": 1,
+              "title": "Limit",
+              "type": "integer"
+            }
+          },
+          {
+            "in": "query",
+            "name": "format",
+            "required": false,
+            "schema": {
+              "default": "json",
+              "enum": [
+                "json",
+                "ndjson"
+              ],
+              "title": "Format",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Query Audit Log Events",
+        "tags": [
+          "clusters"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-scopes": [
+          "clusters:read"
+        ],
+        "x-fwdi-stability": "preview"
+      },
+      "post": {
+        "description": "Ingest scrubbed Kubernetes ``audit.k8s.io/v1`` events via sidecar ingest token or org admin auth.",
+        "operationId": "ingestAuditLogEvents",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "cluster_id",
+            "required": true,
+            "schema": {
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9._-]{1,128}$",
+              "title": "Cluster Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "header",
+            "name": "X-Cluster-Audit-Ingest-Token",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "X-Cluster-Audit-Ingest-Token",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/IngestAuditLogEventsPayload"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "202": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Ingest Audit Log Events V1 Clusters Cluster Id Audit Logs Events Post",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Ingest Audit Log Events",
+        "tags": [
+          "clusters"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-scopes": [
+          "clusters:write"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/clusters/{cluster_id}/audit-logs/oidc-identity": {
+      "get": {
+        "description": "Return cluster OIDC issuer, public-only JWKS (`/openid/v1/jwks`), writer GSA, and WIF setup guide.",
+        "operationId": "getAuditLogOidcIdentity",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "cluster_id",
+            "required": true,
+            "schema": {
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9._-]{1,128}$",
+              "title": "Cluster Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Get Audit Log Oidc Identity V1 Clusters Cluster Id Audit Logs Oidc Identity Get",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Get Audit Log Oidc Identity",
+        "tags": [
+          "clusters"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-scopes": [
+          "clusters:read"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/clusters/{cluster_id}/audit-logs/sinks": {
+      "get": {
+        "description": "List configured Kubernetes audit log streaming sinks for a Dedicated AI Cluster.",
+        "operationId": "listAuditLogSinks",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "cluster_id",
+            "required": true,
+            "schema": {
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9._-]{1,128}$",
+              "title": "Cluster Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response List Audit Log Sinks V1 Clusters Cluster Id Audit Logs Sinks Get",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "List Audit Log Sinks",
+        "tags": [
+          "clusters"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-scopes": [
+          "clusters:read"
+        ],
+        "x-fwdi-stability": "preview"
+      },
+      "post": {
+        "description": "Register a GCS (GSA or customer WIF), S3 (IAM Role), or HTTPS webhook audit log sink.",
+        "operationId": "createAuditLogSink",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "cluster_id",
+            "required": true,
+            "schema": {
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9._-]{1,128}$",
+              "title": "Cluster Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "Idempotency-Key",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateAuditLogSinkPayload"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Create Audit Log Sink V1 Clusters Cluster Id Audit Logs Sinks Post",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Create Audit Log Sink",
+        "tags": [
+          "clusters"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [
+          "clusters:write"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/clusters/{cluster_id}/audit-logs/sinks/{sink_id}": {
+      "delete": {
+        "description": "Delete a configured audit log streaming sink from a Dedicated AI Cluster.",
+        "operationId": "deleteAuditLogSink",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "cluster_id",
+            "required": true,
+            "schema": {
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9._-]{1,128}$",
+              "title": "Cluster Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "path",
+            "name": "sink_id",
+            "required": true,
+            "schema": {
+              "maxLength": 128,
+              "pattern": "^asnk_[A-Za-z0-9_-]{4,120}$",
+              "title": "Sink Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Delete Audit Log Sink V1 Clusters Cluster Id Audit Logs Sinks Sink Id Delete",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Delete Audit Log Sink",
+        "tags": [
+          "clusters"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-scopes": [
+          "clusters:write"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/clusters/{cluster_id}/audit-logs/sinks/{sink_id}/verify": {
+      "post": {
+        "description": "Verify destination IAM / SSRF / TLS contract for a configured audit log sink.",
+        "operationId": "verifyAuditLogSink",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "cluster_id",
+            "required": true,
+            "schema": {
+              "maxLength": 128,
+              "pattern": "^[A-Za-z0-9._-]{1,128}$",
+              "title": "Cluster Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "path",
+            "name": "sink_id",
+            "required": true,
+            "schema": {
+              "maxLength": 128,
+              "pattern": "^asnk_[A-Za-z0-9_-]{4,120}$",
+              "title": "Sink Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Verify Audit Log Sink V1 Clusters Cluster Id Audit Logs Sinks Sink Id Verify Post",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Verify Audit Log Sink",
+        "tags": [
+          "clusters"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-scopes": [
+          "clusters:write"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
     "/v1/clusters/{cluster_id}/billing/authorize-toleration": {
       "post": {
         "description": "Authorize a grace period / toleration extension and restore cluster + dedicated vCluster execution.",
@@ -32697,166 +35436,6 @@
           }
         ],
         "summary": "Add Viewer",
-        "tags": [
-          "clusters"
-        ],
-        "x-fwdi-audience": "public",
-        "x-fwdi-canonical-host": "bff.fwdi.ai",
-        "x-fwdi-idempotent": false,
-        "x-fwdi-scopes": [
-          "clusters:write"
-        ],
-        "x-fwdi-stability": "preview"
-      }
-    },
-    "/v1/clusters/{cluster_id}/plane2b/{action}": {
-      "post": {
-        "description": "Dispatch a Plane 2B customer private stack Temporal workflow on queue `infra.customer_stacks` (``).",
-        "operationId": "dispatchPlane2bCustomerStack",
-        "parameters": [
-          {
-            "in": "path",
-            "name": "cluster_id",
-            "required": true,
-            "schema": {
-              "title": "Cluster Id",
-              "type": "string"
-            }
-          },
-          {
-            "in": "path",
-            "name": "action",
-            "required": true,
-            "schema": {
-              "enum": [
-                "stage_control_plane",
-                "provision_workers",
-                "scale",
-                "replace_worker",
-                "swap_hardware",
-                "suspend_workers",
-                "destroy_stack"
-              ],
-              "title": "Action",
-              "type": "string"
-            }
-          }
-        ],
-        "requestBody": {
-          "content": {
-            "application/json": {
-              "schema": {
-                "allOf": [
-                  {
-                    "$ref": "#/components/schemas/Plane2BLifecycleDispatchRequest"
-                  }
-                ],
-                "nullable": true,
-                "title": "Req"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "additionalProperties": true,
-                  "title": "Response Dispatch Plane2B Customer Stack Route V1 Clusters Cluster Id Plane2B Action Post",
-                  "type": "object"
-                }
-              }
-            },
-            "description": "Successful Response"
-          },
-          "401": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Authentication required or token invalid/expired/revoked"
-          },
-          "403": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
-          },
-          "404": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Resource not found"
-          },
-          "409": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Resource or idempotency conflict"
-          },
-          "422": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
-                }
-              }
-            },
-            "description": "Validation Error"
-          },
-          "429": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Rate limit exceeded (honor Retry-After header)"
-          },
-          "500": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Internal server error (report X-Request-Id to support)"
-          },
-          "503": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
-          }
-        },
-        "security": [
-          {
-            "ServiceAccountBearer": []
-          }
-        ],
-        "summary": "Dispatch Plane2B Customer Stack Route",
         "tags": [
           "clusters"
         ],
