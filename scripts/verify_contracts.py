@@ -15,6 +15,21 @@ FORBIDDEN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("internal_issue_id", re.compile(r"\b(?:ENG|FCLI|PRO|MAR|MAN|REV)-\d+\b")),
     ("rfc1918_ip", re.compile(r"\b(?:10\.\d{1,3}\.\d{1,3}\.\d{1,3}|172\.(?:1[6-9]|2\d|3[01])\.\d{1,3}\.\d{1,3}|192\.168\.\d{1,3}\.\d{1,3})\b")),
     ("private_secret", re.compile(r"\b(?:fwsa|fwk|axk)_[A-Za-z0-9_-]{16,}\b")),
+    ("internal_plane_token", re.compile(r"\bplane2[ab][_\w]*\b", re.IGNORECASE)),
+)
+
+_TOKEN_RE = re.compile(r"[a-z0-9][a-z0-9_-]{3,40}")
+
+# SHA-256 digests of forbidden internal/customer identifiers (stored hashed so no literals appear in OSS source).
+FORBIDDEN_TOKEN_SHA256: frozenset[str] = frozenset(
+    {
+        "03ff8f7b5949e1ac76343683c501e410d125caf886664aef81d5c2a2a96026d5",
+        "19c114de7d291d14f86dbf783289e87463ebf1fe212c4cde206f18e3380c1a63",
+        "a45af2f9b6e937287adad3954ff5f05ea6b064627b669a2ace5b2059cbe7ed04",
+        "b8f4c28c257fd02fc23fcf9e6b91f8d314fe0520e4f163b10371d542c7abfe07",
+        "ed5bc7c6760a5b93ac0897e5ccf05d94fe1db52668525ee3a4dedd0d898a543d",
+        "f7f00962bf64839e0ab7d257e404de3fb53d7a073dd082807b6da3592852db51",
+    }
 )
 
 
@@ -47,6 +62,12 @@ def main() -> int:
             hits = sorted(set(pat.findall(text)))
             if hits:
                 errors.append(f"Leak ({rule}) in {candidate.relative_to(ROOT)}: {hits[:5]}")
+        for match in _TOKEN_RE.finditer(text.lower()):
+            digest = hashlib.sha256(match.group(0).encode("utf-8")).hexdigest()
+            if digest in FORBIDDEN_TOKEN_SHA256:
+                errors.append(
+                    f"Leak (forbidden_identifier_digest) in {candidate.relative_to(ROOT)}: {digest[:12]}"
+                )
 
     suite = json.loads((ROOT / "conformance/v1/suite.json").read_text(encoding="utf-8"))
     if not isinstance(suite.get("vectors"), list) or len(suite["vectors"]) < 10:
