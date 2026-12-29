@@ -1,6 +1,18 @@
 {
   "contractVersion": "1.0.0-alpha.1",
   "files": {
+    "partner/v1/partner.openapi-3.0.json": {
+      "bytes": 134596,
+      "operations": 20,
+      "sha256": "4e77b60896aa9363dd22c995df15c8b11755474a629705f1385df9656f67226b",
+      "stableOperations": 0
+    },
+    "partner/v1/partner.openapi.json": {
+      "bytes": 140561,
+      "operations": 20,
+      "sha256": "e668914d761d1b35ec4e064387f34bc6a3bc8368a96d6d2197818d05df023015",
+      "stableOperations": 0
+    },
     "public/v1/agent.openapi.json": {
       "bytes": 3741,
       "operations": 0,
@@ -8,15 +20,15 @@
       "stableOperations": 0
     },
     "public/v1/grid.openapi-3.0.json": {
-      "bytes": 3039716,
+      "bytes": 3042258,
       "operations": 502,
-      "sha256": "36ae73b5f6c8af9110cb6828e1f2a5334291837a6e1fe468d02821850a186380",
+      "sha256": "d8af87bb0e83b8562d4ede8231e8131300ffc02ab93fc9d8eb63cf37ce25c45f",
       "stableOperations": 45
     },
     "public/v1/grid.openapi.json": {
-      "bytes": 3272995,
+      "bytes": 3275537,
       "operations": 502,
-      "sha256": "94d2b0cf1b33d8fb63c7b1776e1b28fe11ecc9488905fea0e1d2eddf84f5a44c",
+      "sha256": "998e65e478ffdc116bc71b252759e070c177f84fc4d3c5aa3eb8429b467d3841",
       "stableOperations": 45
     },
     "public/v1/identity.openapi-3.0.json": {
@@ -31,10 +43,16 @@
       "sha256": "56f82a3b50d2efc2bf2bf93e56b3a8bdf6bbb4919d0484c1c8d53b078893721d",
       "stableOperations": 19
     },
-    "public/v1/inference.openapi.json": {
-      "bytes": 583539,
+    "public/v1/inference.openapi-3.0.json": {
+      "bytes": 521217,
       "operations": 75,
-      "sha256": "c5af318e8e2d9227aed062e70fca458bc8733b229a24f6c1622f04c130ce5e3d",
+      "sha256": "5645bd18f80c143589df28ab610e18e7530018d7748054223bfed9e2f9882f87",
+      "stableOperations": 17
+    },
+    "public/v1/inference.openapi.json": {
+      "bytes": 585160,
+      "operations": 75,
+      "sha256": "3d6bba707d3066eadf0b008476eb0294e576b3eb4f82330870341e0f446b0ca0",
       "stableOperations": 17
     }
   },

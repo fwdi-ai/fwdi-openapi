@@ -15,3 +15,14 @@ jobs:
           python-version: "3.13"
       - name: Verify SHA-256 manifest, OpenAPI structure, and leak hygiene
         run: python3 scripts/verify_contracts.py
+      - name: Verify deterministic multi-language SDK codegen & cross-SDK equivalence
+        run: |
+          python3 scripts/generate_sdks.py \
+            --rust-out /tmp/gen-1/rust --ts-out /tmp/gen-1/ts \
+            --python-out /tmp/gen-1/py --docs-out /tmp/gen-1/docs
+          python3 scripts/generate_sdks.py \
+            --rust-out /tmp/gen-2/rust --ts-out /tmp/gen-2/ts \
+            --python-out /tmp/gen-2/py --docs-out /tmp/gen-2/docs
+          diff -ru /tmp/gen-1 /tmp/gen-2
+          python3 scripts/check_sdk_equivalence.py \
+            --rust-gen /tmp/gen-1/rust --ts-gen /tmp/gen-1/ts --python-gen /tmp/gen-1/py
