@@ -2262,6 +2262,18 @@
             "title": "Decision",
             "type": "string"
           },
+          "editedArguments": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Editedarguments"
+          },
           "formData": {
             "anyOf": [
               {
@@ -22172,6 +22184,18 @@
             ],
             "title": "Decision",
             "type": "string"
+          },
+          "editedArguments": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Editedarguments"
           },
           "formData": {
             "anyOf": [

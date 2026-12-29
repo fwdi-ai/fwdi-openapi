@@ -1598,6 +1598,12 @@
             "title": "Decision",
             "type": "string"
           },
+          "editedArguments": {
+            "additionalProperties": true,
+            "nullable": true,
+            "title": "Editedarguments",
+            "type": "object"
+          },
           "formData": {
             "additionalProperties": true,
             "nullable": true,
@@ -16516,6 +16522,12 @@
             ],
             "title": "Decision",
             "type": "string"
+          },
+          "editedArguments": {
+            "additionalProperties": true,
+            "nullable": true,
+            "title": "Editedarguments",
+            "type": "object"
           },
           "formData": {
             "additionalProperties": true,
