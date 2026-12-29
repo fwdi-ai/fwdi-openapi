@@ -76,7 +76,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "mcp disconnect"
         ],
@@ -109,7 +109,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "studio connectors disconnect"
         ],
@@ -140,7 +140,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api deleteAgentVault"
         ],
@@ -171,7 +171,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "vault delete-file"
         ],
@@ -295,8 +295,10 @@
           "clusters delete"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters delete"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters delete"
         ],
@@ -327,7 +329,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api revokeClusterCompanyApproval"
         ],
@@ -340,10 +342,9 @@
       },
       "operationId": "revokeClusterCompanyApproval",
       "otherAddresses": [],
-      "outcome": "planned",
+      "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -387,7 +388,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api deleteClusterAccessDelegation"
         ],
@@ -420,7 +421,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters audit-logs sinks delete"
         ],
@@ -509,8 +510,10 @@
           "clusters private-links delete"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters private-links delete"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters private-links delete"
         ],
@@ -541,7 +544,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters s3-mounts delete"
         ],
@@ -567,26 +570,30 @@
       "clients": {
         "consoleLibraryOnly": false,
         "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
+        "pythonCommands": [
+          "service-accounts delete"
+        ],
+        "pythonSdk": true,
+        "rustCommands": [
+          "service-accounts delete"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
-          "api deleteComputePod"
+          "service-accounts delete"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "deleteComputePod",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -636,7 +643,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "yield partner withdraw"
         ],
@@ -865,7 +872,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api deleteSecopsAlert"
         ],
@@ -896,7 +903,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api deleteSecopsConnectorBinding"
         ],
@@ -954,23 +961,23 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api deleteTrace"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "deleteTrace",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-model-factory-cli",
       "whoMayUse": "signed-in-human"
     },
     {
@@ -1263,7 +1270,9 @@
           "capabilities"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
+        "rustCommands": [
+          "capabilities"
+        ],
         "rustSdk": true,
         "targetRustCommands": [
           "capabilities"
@@ -1430,7 +1439,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "architect insights"
         ],
@@ -1461,7 +1470,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "architect workspace"
         ],
@@ -1652,7 +1661,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "mcp list"
         ],
@@ -1743,7 +1752,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "reimaginer workspace"
         ],
@@ -1952,7 +1961,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "studio connectors list"
         ],
@@ -1983,7 +1992,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "studio flows version"
         ],
@@ -2016,7 +2025,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "studio workspace"
         ],
@@ -2081,7 +2090,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "vault list"
         ],
@@ -2112,7 +2121,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "vault get"
         ],
@@ -2143,7 +2152,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "vault files"
         ],
@@ -2205,7 +2214,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "vector-maps jobs get"
         ],
@@ -2238,7 +2247,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "vector-maps points"
         ],
@@ -2400,7 +2409,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api getGrant"
         ],
@@ -2431,7 +2440,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api downloadGrantTemplate"
         ],
@@ -2584,6 +2593,118 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "GET /v1/benchmarks/baselines",
+      "area": "Workspace & audit",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api getBenchmarkBaselines"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getBenchmarkBaselines",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/benchmarks/runs",
+      "area": "Workspace & audit",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api listBenchmarkRuns"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "listBenchmarkRuns",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/benchmarks/runs/{}",
+      "area": "Workspace & audit",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api getBenchmarkRun"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getBenchmarkRun",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/benchmarks/runs/{}/attestation",
+      "area": "Workspace & audit",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api getBenchmarkRunAttestation"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getBenchmarkRunAttestation",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "GET /v1/catalog/clusters",
       "area": "Workspace & audit",
       "audience": "public",
@@ -2593,23 +2714,23 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api getPublicClusterCatalog"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "getPublicClusterCatalog",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-workspace-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -2887,7 +3008,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters storage availability"
         ],
@@ -2986,7 +3107,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api listClusterCompanyApprovals"
         ],
@@ -2999,10 +3120,9 @@
       },
       "operationId": "listClusterCompanyApprovals",
       "otherAddresses": [],
-      "outcome": "planned",
+      "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -3016,8 +3136,10 @@
           "clusters list"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters list"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters list"
         ],
@@ -3083,6 +3205,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [
+          "clusters create",
           "clusters get"
         ],
         "rustSdk": true,
@@ -3117,8 +3240,10 @@
           "clusters list"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters list"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters list"
         ],
@@ -3131,10 +3256,9 @@
       },
       "operationId": "listClusterAddons",
       "otherAddresses": [],
-      "outcome": "planned",
+      "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -3167,6 +3291,34 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "GET /v1/clusters/{}/attestation",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api getClusterAttestation"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getClusterAttestation",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "GET /v1/clusters/{}/audit-logs/config",
       "area": "Clusters",
       "audience": "public",
@@ -3180,7 +3332,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters audit-logs status"
         ],
@@ -3244,7 +3396,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters audit-logs oidc-identity"
         ],
@@ -3277,7 +3429,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters audit-logs sinks list"
         ],
@@ -3342,7 +3494,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters hardware-faults"
         ],
@@ -3359,6 +3511,146 @@
       "regionalOnly": false,
       "service": "grid-api",
       "trackingWorkstream": "phase-c-clusters-cli",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/clusters/{}/health-checks",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api listHealthChecks"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "listHealthChecks",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/clusters/{}/health-checks/catalog",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api getHealthCheckCatalog"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getHealthCheckCatalog",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/clusters/{}/health-checks/{}",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api getHealthCheck"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getHealthCheck",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/clusters/{}/health-checks/{}/export",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api exportHealthCheck"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "exportHealthCheck",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/clusters/{}/health-checks/{}/nodes/{}/output",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api getHealthCheckNodeOutput"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getHealthCheckNodeOutput",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
       "whoMayUse": "anyone"
     },
     {
@@ -3441,7 +3733,8 @@
         ],
         "pythonSdk": true,
         "rustCommands": [
-          "clusters events"
+          "clusters events",
+          "clusters logs"
         ],
         "rustSdk": true,
         "targetRustCommands": [
@@ -3507,8 +3800,10 @@
           "clusters manifests"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters manifests"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters manifests"
         ],
@@ -3538,8 +3833,10 @@
           "clusters health"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters health"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters health"
         ],
@@ -3552,10 +3849,9 @@
       },
       "operationId": "getClusterObservability",
       "otherAddresses": [],
-      "outcome": "planned",
+      "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -3571,8 +3867,10 @@
           "clusters grafana get"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters grafana get"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters grafana get"
         ],
@@ -3666,8 +3964,10 @@
           "clusters private-links list"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters private-links list"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters private-links list"
         ],
@@ -3697,8 +3997,10 @@
           "clusters health"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters health"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters health"
         ],
@@ -3711,10 +4013,9 @@
       },
       "operationId": "getClusterProvisioningStatus",
       "otherAddresses": [],
-      "outcome": "planned",
+      "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -3731,7 +4032,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters remediation-policy"
         ],
@@ -3764,7 +4065,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters ssh"
         ],
@@ -3795,7 +4096,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters s3-mounts list"
         ],
@@ -3827,8 +4128,10 @@
           "clusters upgrade paths"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters upgrade paths"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters maintenance approve",
           "clusters maintenance list",
@@ -3843,10 +4146,9 @@
       },
       "operationId": "getClusterUpgradePaths",
       "otherAddresses": [],
-      "outcome": "planned",
+      "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -3861,8 +4163,10 @@
           "clusters upgrade status"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters upgrade status"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters maintenance show",
           "clusters upgrade status"
@@ -3892,11 +4196,11 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api listRuns"
         ],
-        "typescriptSdk": false
+        "typescriptSdk": true
       },
       "inScope": true,
       "live": {
@@ -3905,10 +4209,9 @@
       },
       "operationId": "listRuns",
       "otherAddresses": [],
-      "outcome": "planned",
+      "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -3922,12 +4225,14 @@
           "clusters validation get"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters validation get"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters validation get"
         ],
-        "typescriptSdk": false
+        "typescriptSdk": true
       },
       "inScope": true,
       "live": {
@@ -3936,10 +4241,9 @@
       },
       "operationId": "getRun",
       "otherAddresses": [],
-      "outcome": "planned",
+      "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -3956,11 +4260,11 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters validation artifact-download"
         ],
-        "typescriptSdk": false
+        "typescriptSdk": true
       },
       "inScope": true,
       "live": {
@@ -3976,6 +4280,34 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "GET /v1/clusters/{}/validation-runs/{}/attestation",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api getRunAttestation"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getRunAttestation",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "GET /v1/clusters/{}/validation-runs/{}/export",
       "area": "Clusters",
       "audience": "public",
@@ -3988,12 +4320,14 @@
           "clusters validation export"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters validation export"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters validation export"
         ],
-        "typescriptSdk": false
+        "typescriptSdk": true
       },
       "inScope": true,
       "live": {
@@ -4002,10 +4336,9 @@
       },
       "operationId": "exportRun",
       "otherAddresses": [],
-      "outcome": "planned",
+      "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -4082,7 +4415,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api getComputeAvailability"
         ],
@@ -4108,26 +4441,30 @@
       "clients": {
         "consoleLibraryOnly": false,
         "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
+        "pythonCommands": [
+          "service-accounts list"
+        ],
+        "pythonSdk": true,
+        "rustCommands": [
+          "service-accounts list"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
-          "api listComputePods"
+          "service-accounts list"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "listComputePods",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -4137,45 +4474,117 @@
       "clients": {
         "consoleLibraryOnly": false,
         "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
+        "pythonCommands": [
+          "agent run",
+          "batch submit",
+          "capabilities",
+          "clusters audit-logs oidc-identity",
+          "clusters connect",
+          "clusters create",
+          "clusters doctor",
+          "clusters kubeconfig",
+          "compute list",
+          "context current",
+          "context list",
+          "context set",
+          "env install",
+          "env push",
+          "eval run",
+          "keys create",
+          "qualify scorecard",
+          "reimaginer shadow-calibration",
+          "reseller allocations create",
+          "secops ingest",
+          "service-accounts create",
+          "service-accounts credentials create",
+          "service-accounts get",
+          "studio guardrails set",
+          "support create",
+          "traces export-env",
+          "traces list",
+          "yield cert-report",
+          "yield diff"
+        ],
+        "pythonSdk": true,
+        "rustCommands": [
+          "agent run",
+          "batch submit",
+          "capabilities",
+          "clusters create",
+          "clusters kubeconfig",
+          "compute list",
+          "context current",
+          "context list",
+          "eval run",
+          "keys create",
+          "service-accounts create",
+          "service-accounts credentials create",
+          "service-accounts get"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
-          "api getComputePod"
+          "agent run",
+          "batch submit",
+          "capabilities",
+          "clusters audit-logs oidc-identity",
+          "clusters connect",
+          "clusters create",
+          "clusters doctor",
+          "clusters kubeconfig",
+          "compute list",
+          "context current",
+          "context list",
+          "context set",
+          "env install",
+          "env push",
+          "eval run",
+          "keys create",
+          "qualify scorecard",
+          "reimaginer shadow-calibration",
+          "reseller allocations create",
+          "secops ingest",
+          "service-accounts create",
+          "service-accounts credentials create",
+          "service-accounts get",
+          "studio guardrails set",
+          "support create",
+          "traces export-env",
+          "traces list",
+          "yield cert-report",
+          "yield diff"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "getComputePod",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
       "action": "GET /v1/compute/pods/{}/ports",
-      "area": "Compute",
+      "area": "Clusters",
       "audience": "public",
       "clients": {
         "consoleLibraryOnly": false,
         "consoleScreens": [],
         "pythonCommands": [],
-        "pythonSdk": false,
+        "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api listComputePodPorts"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
@@ -4185,7 +4594,7 @@
       "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-d-compute-pods",
+      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -4198,23 +4607,23 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api listComputePodTunnels"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "listComputePodTunnels",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -4301,7 +4710,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "env list"
         ],
@@ -4332,7 +4741,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "env install"
         ],
@@ -4491,7 +4900,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api listEvaluators"
         ],
@@ -4520,7 +4929,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api getEvaluator"
         ],
@@ -4553,7 +4962,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "marketplace access-requests list"
         ],
@@ -4587,7 +4996,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "yield diff",
           "yield status"
@@ -4622,7 +5031,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "marketplace listings"
         ],
@@ -4656,7 +5065,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "yield cert-report",
           "yield partner list"
@@ -4779,7 +5188,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "reimaginer workbench"
         ],
@@ -4906,7 +5315,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api getGovernancePolicy"
         ],
@@ -5001,7 +5410,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "marketplace servers"
         ],
@@ -5106,7 +5515,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "onboarding status"
         ],
@@ -5293,7 +5702,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api getRoutingPolicy"
         ],
@@ -5326,7 +5735,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "reseller allocations list"
         ],
@@ -5359,7 +5768,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "reseller allocations reconcile"
         ],
@@ -5392,7 +5801,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "reseller commissions"
         ],
@@ -5423,7 +5832,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "reseller links list"
         ],
@@ -5443,6 +5852,62 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "GET /v1/reservations",
+      "area": "Workspace & audit",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api listCustomerReservations"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "listCustomerReservations",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/reservations/{}",
+      "area": "Workspace & audit",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api getCustomerReservation"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getCustomerReservation",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "GET /v1/rl/rollouts/pool",
       "area": "Model Factory",
       "audience": "public",
@@ -5450,7 +5915,7 @@
         "consoleLibraryOnly": false,
         "consoleScreens": [],
         "pythonCommands": [],
-        "pythonSdk": false,
+        "pythonSdk": true,
         "rustCommands": [],
         "rustSdk": false,
         "targetRustCommands": [
@@ -5458,17 +5923,17 @@
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "getRolloutPoolStatus",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "gateway-api",
+      "trackingWorkstream": "phase-c-model-factory-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -5479,7 +5944,7 @@
         "consoleLibraryOnly": false,
         "consoleScreens": [],
         "pythonCommands": [],
-        "pythonSdk": false,
+        "pythonSdk": true,
         "rustCommands": [],
         "rustSdk": false,
         "targetRustCommands": [
@@ -5487,17 +5952,17 @@
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "getRolloutBatchReceipt",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "gateway-api",
+      "trackingWorkstream": "phase-c-model-factory-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -5544,23 +6009,23 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api getSandboxCapabilities"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "getSandboxCapabilities",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-sandboxes-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -5601,14 +6066,12 @@
       "clients": {
         "consoleLibraryOnly": true,
         "consoleScreens": [],
-        "pythonCommands": [
-          "sandbox ssh"
-        ],
+        "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
         "rustSdk": true,
         "targetRustCommands": [
-          "sandbox ssh"
+          "api getSandbox"
         ],
         "typescriptSdk": true
       },
@@ -5619,10 +6082,9 @@
       },
       "operationId": "getSandbox",
       "otherAddresses": [],
-      "outcome": "planned",
+      "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-c-sandboxes-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -5637,7 +6099,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api listSandboxTunnels"
         ],
@@ -5668,7 +6130,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api listSecopsAlertDispatches"
         ],
@@ -5699,7 +6161,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api listSecopsAlertRoutes"
         ],
@@ -5730,7 +6192,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api listSecopsConnectorBindings"
         ],
@@ -5759,23 +6221,23 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api querySecopsLakeAlerts"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "querySecopsLakeAlerts",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-secops-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -5788,23 +6250,23 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api querySecopsLakeEvents"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "querySecopsLakeEvents",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-secops-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -5817,23 +6279,23 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api getSecopsLakeMetering"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "getSecopsLakeMetering",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-secops-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -5848,7 +6310,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api listSocLoraRlDispatches"
         ],
@@ -5908,7 +6370,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api getCopySettings"
         ],
@@ -5941,7 +6403,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "settings get"
         ],
@@ -6011,7 +6473,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "support list"
         ],
@@ -6042,7 +6504,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "support get"
         ],
@@ -6490,7 +6952,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "traces export-env",
           "traces list"
@@ -6520,7 +6982,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api getTrace"
         ],
@@ -6644,13 +7106,13 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api getAsyncRlCapabilities"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
@@ -7427,7 +7889,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "train sessions capabilities"
         ],
@@ -7918,7 +8380,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api getQuotaWebhookStatus"
         ],
@@ -7976,7 +8438,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api updateAgentMcpServer"
         ],
@@ -8005,7 +8467,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api updateAgentVault"
         ],
@@ -8071,7 +8533,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters grafana set"
         ],
@@ -8101,8 +8563,10 @@
           "clusters storage update"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters storage update"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters storage update"
         ],
@@ -8200,7 +8664,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "settings set"
         ],
@@ -8229,23 +8693,23 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api updateTraceConsent"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "updateTraceConsent",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-model-factory-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -8488,7 +8952,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "architect build"
         ],
@@ -8517,23 +8981,23 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api compileConsoleBackofficeSopFlowchart"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "compileConsoleBackofficeSopFlowchart",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-agents-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -8550,7 +9014,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "architect plan"
         ],
@@ -8871,7 +9335,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api createAgentMcpServer"
         ],
@@ -8904,7 +9368,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "mcp verify"
         ],
@@ -8966,7 +9430,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "reimaginer engagements create"
         ],
@@ -8999,7 +9463,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "reimaginer engagements sign-off"
         ],
@@ -9096,7 +9560,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "studio connectors complete"
         ],
@@ -9130,7 +9594,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "studio connectors connect"
         ],
@@ -9163,7 +9627,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "studio flows save"
         ],
@@ -9196,7 +9660,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "studio flows publish"
         ],
@@ -9229,7 +9693,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "studio flows generate"
         ],
@@ -9262,7 +9726,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "studio flows validate"
         ],
@@ -9295,7 +9759,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "studio guardrails test"
         ],
@@ -9328,7 +9792,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "studio simulations harden"
         ],
@@ -9361,7 +9825,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "studio simulations run"
         ],
@@ -9458,7 +9922,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api createAgentVault"
         ],
@@ -9516,7 +9980,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api presignVaultObjectUpload"
         ],
@@ -9580,7 +10044,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api issueVaultTemporaryCredentials2"
         ],
@@ -9615,7 +10079,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "vector-maps jobs create"
         ],
@@ -9648,7 +10112,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "vector-maps query"
         ],
@@ -9836,7 +10300,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api createGrant"
         ],
@@ -9867,7 +10331,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api registerGrant"
         ],
@@ -10011,6 +10475,90 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "POST /v1/benchmarks/runs",
+      "area": "Workspace & audit",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api createBenchmarkRun"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "createBenchmarkRun",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/benchmarks/runs/{}/attestation/verify",
+      "area": "Workspace & audit",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api verifyBenchmarkRunAttestation"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "verifyBenchmarkRunAttestation",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/benchmarks/verify",
+      "area": "Workspace & audit",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api verifyBenchmark"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "verifyBenchmark",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "POST /v1/chat/completions",
       "area": "Inference",
       "audience": "public",
@@ -10051,8 +10599,10 @@
           "clusters create"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters create"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters create"
         ],
@@ -10178,8 +10728,10 @@
           "clusters quote"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters quote"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters quote"
         ],
@@ -10239,7 +10791,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api grantClusterCompanyApproval"
         ],
@@ -10252,10 +10804,9 @@
       },
       "operationId": "grantClusterCompanyApproval",
       "otherAddresses": [],
-      "outcome": "planned",
+      "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -10299,7 +10850,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api createClusterAccessDelegation"
         ],
@@ -10331,7 +10882,9 @@
           "clusters create"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
+        "rustCommands": [
+          "clusters create"
+        ],
         "rustSdk": true,
         "targetRustCommands": [
           "clusters create"
@@ -10345,10 +10898,9 @@
       },
       "operationId": "createClusterActionRequest",
       "otherAddresses": [],
-      "outcome": "planned",
+      "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -10569,7 +11121,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters audit-logs sinks create"
         ],
@@ -10602,7 +11154,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters audit-logs sinks verify"
         ],
@@ -10666,7 +11218,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters approve-drain"
         ],
@@ -10686,6 +11238,62 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "POST /v1/clusters/{}/health-checks",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api createHealthCheck"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "createHealthCheck",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/clusters/{}/health-checks/{}/cancel",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api cancelHealthCheck"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "cancelHealthCheck",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "POST /v1/clusters/{}/lustre/resize",
       "area": "Clusters",
       "audience": "public",
@@ -10698,8 +11306,10 @@
           "clusters storage lustre-resize"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters storage lustre-resize"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters storage lustre-resize"
         ],
@@ -10731,7 +11341,9 @@
           "clusters create"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
+        "rustCommands": [
+          "clusters create"
+        ],
         "rustSdk": true,
         "targetRustCommands": [
           "clusters create"
@@ -10745,10 +11357,9 @@
       },
       "operationId": "createClusterMaintenanceWindow",
       "otherAddresses": [],
-      "outcome": "planned",
+      "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "signed-in-human"
     },
     {
@@ -10826,8 +11437,10 @@
           "clusters private-links create"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters private-links create"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters private-links create"
         ],
@@ -10859,8 +11472,10 @@
           "clusters private-links verify"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters private-links verify"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters private-links verify"
         ],
@@ -11021,7 +11636,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters s3-mounts create"
         ],
@@ -11054,7 +11669,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters s3-mounts verify"
         ],
@@ -11120,8 +11735,10 @@
           "clusters upgrade trigger"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters upgrade trigger"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters maintenance approve",
           "clusters upgrade trigger"
@@ -11188,8 +11805,10 @@
           "clusters upgrade rollback"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters upgrade rollback"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters maintenance rollback",
           "clusters upgrade rollback"
@@ -11221,11 +11840,11 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters validation create"
         ],
-        "typescriptSdk": false
+        "typescriptSdk": true
       },
       "inScope": true,
       "live": {
@@ -11241,6 +11860,34 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "POST /v1/clusters/{}/validation-runs/{}/attestation/verify",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api verifyRunAttestation"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "verifyRunAttestation",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "POST /v1/clusters/{}/validation-runs/{}/cancel",
       "area": "Clusters",
       "audience": "public",
@@ -11251,12 +11898,14 @@
           "clusters validation cancel"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters validation cancel"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters validation cancel"
         ],
-        "typescriptSdk": false
+        "typescriptSdk": true
       },
       "inScope": true,
       "live": {
@@ -11265,10 +11914,9 @@
       },
       "operationId": "cancelRun",
       "otherAddresses": [],
-      "outcome": "planned",
+      "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -11282,8 +11930,10 @@
           "clusters validation customer-acceptance"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters validation customer-acceptance"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters validation customer-acceptance"
         ],
@@ -11313,12 +11963,14 @@
           "clusters validation handoff"
         ],
         "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
+        "rustCommands": [
+          "clusters validation handoff"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters validation handoff"
         ],
-        "typescriptSdk": false
+        "typescriptSdk": true
       },
       "inScope": true,
       "live": {
@@ -11327,10 +11979,9 @@
       },
       "operationId": "handoff",
       "otherAddresses": [],
-      "outcome": "planned",
+      "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -11462,45 +12113,49 @@
       "clients": {
         "consoleLibraryOnly": false,
         "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
+        "pythonCommands": [
+          "service-accounts create"
+        ],
+        "pythonSdk": true,
+        "rustCommands": [
+          "service-accounts create"
+        ],
+        "rustSdk": true,
         "targetRustCommands": [
-          "api createComputePod"
+          "service-accounts create"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "createComputePod",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
       "action": "POST /v1/compute/pods/{}/exec",
-      "area": "Compute",
+      "area": "Clusters",
       "audience": "public",
       "clients": {
         "consoleLibraryOnly": false,
         "consoleScreens": [],
         "pythonCommands": [],
-        "pythonSdk": false,
+        "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api execComputePod"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
@@ -11510,26 +12165,26 @@
       "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-d-compute-pods",
+      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
       "action": "POST /v1/compute/pods/{}/ssh-token",
-      "area": "Compute",
+      "area": "Clusters",
       "audience": "public",
       "clients": {
         "consoleLibraryOnly": false,
         "consoleScreens": [],
         "pythonCommands": [],
-        "pythonSdk": false,
+        "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api createComputePodSshToken"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
@@ -11539,7 +12194,7 @@
       "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-d-compute-pods",
+      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -11552,23 +12207,23 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api createComputePodTunnel"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "createComputePodTunnel",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-clusters-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -11581,23 +12236,23 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api previewDealDeskPartnerPool"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "previewDealDeskPartnerPool",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-marketplace-cli",
       "whoMayUse": "partner"
     },
     {
@@ -11712,7 +12367,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "env push",
           "env register"
@@ -11843,7 +12498,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api createEvaluator"
         ],
@@ -11874,7 +12529,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api validateEvaluator"
         ],
@@ -11907,7 +12562,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "marketplace access-requests create"
         ],
@@ -11940,7 +12595,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "yield reclaim"
         ],
@@ -11973,7 +12628,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "yield enroll-partner"
         ],
@@ -12006,7 +12661,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "yield partner certify"
         ],
@@ -12037,7 +12692,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "yield partner heartbeat"
         ],
@@ -12279,7 +12934,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "reimaginer shadow-calibration"
         ],
@@ -12310,7 +12965,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api approveShadowSkillPatch"
         ],
@@ -12343,7 +12998,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "reimaginer dual-sod-sign-off"
         ],
@@ -12372,7 +13027,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api qualifyFdeLoraRlBatch"
         ],
@@ -12763,23 +13418,23 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api createMarketplaceServerCollectionLease"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "createMarketplaceServerCollectionLease",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-marketplace-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -12794,7 +13449,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "marketplace lease"
         ],
@@ -12887,7 +13542,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "onboarding complete"
         ],
@@ -13173,23 +13828,23 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api createResellerCollectionAllocation"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "createResellerCollectionAllocation",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-marketplace-cli",
       "whoMayUse": "signed-in-human"
     },
     {
@@ -13202,7 +13857,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api upsertResellerClientLink"
         ],
@@ -13233,7 +13888,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api createResellerSubOrganization"
         ],
@@ -13297,7 +13952,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "reseller suspend"
         ],
@@ -13326,24 +13981,52 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api emitResellerSubCustomerUsage"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "emitResellerSubCustomerUsage",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-marketplace-cli",
       "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "POST /v1/reservations/{}/check",
+      "area": "Workspace & audit",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api checkCustomerReservationCapacity"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "checkCustomerReservationCapacity",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
     },
     {
       "action": "POST /v1/rl/policy-revisions/{}/sync",
@@ -13353,7 +14036,7 @@
         "consoleLibraryOnly": false,
         "consoleScreens": [],
         "pythonCommands": [],
-        "pythonSdk": false,
+        "pythonSdk": true,
         "rustCommands": [],
         "rustSdk": false,
         "targetRustCommands": [
@@ -13361,17 +14044,17 @@
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "syncPolicyRevisionToRolloutPool",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "gateway-api",
+      "trackingWorkstream": "phase-c-model-factory-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -13382,7 +14065,7 @@
         "consoleLibraryOnly": false,
         "consoleScreens": [],
         "pythonCommands": [],
-        "pythonSdk": false,
+        "pythonSdk": true,
         "rustCommands": [],
         "rustSdk": false,
         "targetRustCommands": [
@@ -13390,17 +14073,17 @@
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "executePinnedRollouts",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "gateway-api",
+      "trackingWorkstream": "phase-c-model-factory-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -13513,8 +14196,7 @@
           "pages/sandboxes/index.vue"
         ],
         "pythonCommands": [
-          "sandbox exec",
-          "sandbox ssh"
+          "sandbox exec"
         ],
         "pythonSdk": true,
         "rustCommands": [
@@ -13522,8 +14204,7 @@
         ],
         "rustSdk": true,
         "targetRustCommands": [
-          "sandbox exec",
-          "sandbox ssh"
+          "sandbox exec"
         ],
         "typescriptSdk": true
       },
@@ -13675,13 +14356,13 @@
     },
     {
       "action": "POST /v1/sandboxes/{}/ssh-token",
-      "area": "Model Factory",
+      "area": "Sandboxes & tunnels",
       "audience": "public",
       "clients": {
         "consoleLibraryOnly": false,
         "consoleScreens": [],
         "pythonCommands": [],
-        "pythonSdk": false,
+        "pythonSdk": true,
         "rustCommands": [],
         "rustSdk": false,
         "targetRustCommands": [
@@ -13689,7 +14370,7 @@
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
@@ -13699,7 +14380,7 @@
       "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-c-model-factory-cli",
+      "trackingWorkstream": "phase-c-sandboxes-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -13716,7 +14397,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "sandbox tunnel-create"
         ],
@@ -13774,11 +14455,13 @@
       "audience": "public",
       "clients": {
         "consoleLibraryOnly": false,
-        "consoleScreens": [],
+        "consoleScreens": [
+          "components/console/ConsolePlacementPicker.vue"
+        ],
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api postSchedulerQuote"
         ],
@@ -13840,7 +14523,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api upsertSecopsAlert"
         ],
@@ -13871,7 +14554,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api testSecopsConnectorBinding"
         ],
@@ -14049,7 +14732,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api runSecopsPurpleTeamValidation"
         ],
@@ -14080,7 +14763,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api dispatchSocLoraRlBatch"
         ],
@@ -14111,7 +14794,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api qualifySocLoraRlBatch"
         ],
@@ -14140,7 +14823,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api localizeCopySettings"
         ],
@@ -14171,7 +14854,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "support create"
         ],
@@ -14790,7 +15473,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "traces ingest"
         ],
@@ -14824,7 +15507,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "traces promote"
         ],
@@ -14853,7 +15536,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api exportTracesToRollouts"
         ],
@@ -14882,23 +15565,23 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api purgeExpiredTraces"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "purgeExpiredTraces",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-model-factory-cli",
       "whoMayUse": "signed-in-human"
     },
     {
@@ -16571,7 +17254,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api registerQuotaWebhook"
         ],
@@ -16584,10 +17267,9 @@
       },
       "operationId": "registerQuotaWebhook",
       "otherAddresses": [],
-      "outcome": "planned",
+      "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-c-workspace-cli",
       "whoMayUse": "signed-in-human"
     },
     {
@@ -16600,7 +17282,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api testQuotaWebhook"
         ],
@@ -16613,10 +17295,9 @@
       },
       "operationId": "testQuotaWebhook",
       "otherAddresses": [],
-      "outcome": "planned",
+      "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
-      "trackingWorkstream": "phase-c-workspace-cli",
       "whoMayUse": "signed-in-human"
     },
     {
@@ -16666,7 +17347,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "studio guardrails set"
         ],
@@ -16735,7 +17416,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters audit-logs disable",
           "clusters audit-logs enable"
@@ -16767,7 +17448,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api updateClusterKubectlFirewall2"
         ],
@@ -16802,7 +17483,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters maintenance reschedule"
         ],
@@ -16835,7 +17516,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters node-access update"
         ],
@@ -16897,7 +17578,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters remediation-policy"
         ],
@@ -16928,7 +17609,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "clusters ssh-keys set"
         ],
@@ -16962,7 +17643,7 @@
         ],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "yield disable",
           "yield enable"
@@ -16994,7 +17675,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api updateGovernancePolicy"
         ],
@@ -17023,23 +17704,23 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api updateMarketplaceHostPricing"
         ],
         "typescriptSdk": false
       },
-      "inScope": false,
+      "inScope": true,
       "live": {
         "prod": "unprobed",
         "test": "unprobed"
       },
       "operationId": "updateMarketplaceHostPricing",
       "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-marketplace-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -17054,7 +17735,7 @@
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api updateRoutingPolicy"
         ],
@@ -17085,7 +17766,7 @@
         "pythonCommands": [],
         "pythonSdk": false,
         "rustCommands": [],
-        "rustSdk": false,
+        "rustSdk": true,
         "targetRustCommands": [
           "api upsertSecopsConnectorBinding"
         ],
@@ -17197,6 +17878,7 @@
       "actions": [
         "GET /v1/agents/runs",
         "GET /v1/agents/runs/{}",
+        "GET /v1/compute/pods/{}",
         "POST /v1/agents/delegate"
       ],
       "area": "Agents & templates",
@@ -17956,6 +18638,7 @@
     {
       "actions": [
         "GET /v1/batches/{}",
+        "GET /v1/compute/pods/{}",
         "POST /v1/batches"
       ],
       "area": "Files & batch",
@@ -18000,20 +18683,24 @@
     },
     {
       "actions": [
-        "GET /v1/access-control/entitlements/summary"
+        "GET /v1/access-control/entitlements/summary",
+        "GET /v1/compute/pods/{}"
       ],
       "area": "Workspace & audit",
       "callsMissingRoute": false,
       "command": "capabilities",
-      "inRustCli": false,
-      "optionsMissingInRust": [],
+      "inRustCli": true,
+      "optionsMissingInRust": [
+        "--offline",
+        "--scorecard"
+      ],
       "outcome": "planned",
       "pythonOptions": [
         "--offline",
         "--scorecard"
       ],
       "rustCommand": "capabilities",
-      "trackingWorkstream": "phase-c-workspace-cli"
+      "trackingWorkstream": "phase-c-existing-cli-options"
     },
     {
       "actions": [],
@@ -18269,14 +18956,16 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters addons list",
-      "inRustCli": false,
-      "optionsMissingInRust": [],
+      "inRustCli": true,
+      "optionsMissingInRust": [
+        "--cluster"
+      ],
       "outcome": "planned",
       "pythonOptions": [
         "--cluster"
       ],
       "rustCommand": "clusters addons list",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "trackingWorkstream": "phase-c-existing-cli-options"
     },
     {
       "actions": [],
@@ -18333,8 +19022,21 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters addons upgrade",
-      "inRustCli": false,
-      "optionsMissingInRust": [],
+      "inRustCli": true,
+      "optionsMissingInRust": [
+        "--active-dependent-cr-count",
+        "--allow-compatible-rollback",
+        "--cluster",
+        "--dry-run",
+        "--follow",
+        "--kubeconfig",
+        "--poll-interval",
+        "--set",
+        "--target-version",
+        "--timeout",
+        "--values",
+        "--version"
+      ],
       "outcome": "planned",
       "pythonOptions": [
         "--active-dependent-cr-count",
@@ -18351,7 +19053,7 @@
         "--version"
       ],
       "rustCommand": "clusters addons upgrade",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "trackingWorkstream": "phase-c-existing-cli-options"
     },
     {
       "actions": [
@@ -18436,7 +19138,8 @@
     },
     {
       "actions": [
-        "GET /v1/clusters/{}/audit-logs/oidc-identity"
+        "GET /v1/clusters/{}/audit-logs/oidc-identity",
+        "GET /v1/compute/pods/{}"
       ],
       "area": "Clusters",
       "callsMissingRoute": false,
@@ -18594,7 +19297,8 @@
     },
     {
       "actions": [
-        "GET /v1/clusters/{}/kubeconfig"
+        "GET /v1/clusters/{}/kubeconfig",
+        "GET /v1/compute/pods/{}"
       ],
       "area": "Clusters",
       "callsMissingRoute": false,
@@ -18650,6 +19354,7 @@
     {
       "actions": [
         "GET /v1/clusters/{}/action-requests/{}",
+        "GET /v1/compute/pods/{}",
         "POST /v1/clusters",
         "POST /v1/clusters/{}/action-requests",
         "POST /v1/clusters/{}/maintenance-windows"
@@ -18657,8 +19362,15 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters create",
-      "inRustCli": false,
-      "optionsMissingInRust": [],
+      "inRustCli": true,
+      "optionsMissingInRust": [
+        "--accelerator-type",
+        "--isolation-tier",
+        "--lustre-capacity-gib",
+        "--lustre-enabled",
+        "--spec-file",
+        "--xpu-count"
+      ],
       "outcome": "planned",
       "pythonOptions": [
         "--accelerator-type",
@@ -18675,7 +19387,7 @@
         "--xpu-count"
       ],
       "rustCommand": "clusters create",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "trackingWorkstream": "phase-c-existing-cli-options"
     },
     {
       "actions": [
@@ -18684,14 +19396,16 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters delete",
-      "inRustCli": false,
-      "optionsMissingInRust": [],
+      "inRustCli": true,
+      "optionsMissingInRust": [
+        "--confirm"
+      ],
       "outcome": "planned",
       "pythonOptions": [
         "--confirm"
       ],
       "rustCommand": "clusters delete",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "trackingWorkstream": "phase-c-existing-cli-options"
     },
     {
       "actions": [],
@@ -18713,7 +19427,8 @@
     {
       "actions": [
         "GET /v1/clusters/{}",
-        "GET /v1/clusters/{}/vcluster"
+        "GET /v1/clusters/{}/vcluster",
+        "GET /v1/compute/pods/{}"
       ],
       "area": "Clusters",
       "callsMissingRoute": false,
@@ -18816,12 +19531,11 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters grafana get",
-      "inRustCli": false,
+      "inRustCli": true,
       "optionsMissingInRust": [],
-      "outcome": "planned",
+      "outcome": "done",
       "pythonOptions": [],
-      "rustCommand": "clusters grafana get",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "rustCommand": "clusters grafana get"
     },
     {
       "actions": [
@@ -19000,7 +19714,8 @@
     },
     {
       "actions": [
-        "GET /v1/clusters/{}/kubeconfig"
+        "GET /v1/clusters/{}/kubeconfig",
+        "GET /v1/compute/pods/{}"
       ],
       "area": "Clusters",
       "callsMissingRoute": false,
@@ -19039,12 +19754,11 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters logs",
-      "inRustCli": false,
+      "inRustCli": true,
       "optionsMissingInRust": [],
-      "outcome": "planned",
+      "outcome": "done",
       "pythonOptions": [],
-      "rustCommand": "clusters logs",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "rustCommand": "clusters logs"
     },
     {
       "actions": [
@@ -19184,12 +19898,11 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters manifests",
-      "inRustCli": false,
+      "inRustCli": true,
       "optionsMissingInRust": [],
-      "outcome": "planned",
+      "outcome": "done",
       "pythonOptions": [],
-      "rustCommand": "clusters manifests",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "rustCommand": "clusters manifests"
     },
     {
       "actions": [
@@ -19236,8 +19949,14 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters private-links create",
-      "inRustCli": false,
-      "optionsMissingInRust": [],
+      "inRustCli": true,
+      "optionsMissingInRust": [
+        "--account-id",
+        "--principal",
+        "--region",
+        "--type",
+        "--vpc"
+      ],
       "outcome": "planned",
       "pythonOptions": [
         "--account-id",
@@ -19247,7 +19966,7 @@
         "--vpc"
       ],
       "rustCommand": "clusters private-links create",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "trackingWorkstream": "phase-c-existing-cli-options"
     },
     {
       "actions": [
@@ -19256,12 +19975,11 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters private-links delete",
-      "inRustCli": false,
+      "inRustCli": true,
       "optionsMissingInRust": [],
-      "outcome": "planned",
+      "outcome": "done",
       "pythonOptions": [],
-      "rustCommand": "clusters private-links delete",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "rustCommand": "clusters private-links delete"
     },
     {
       "actions": [
@@ -19270,12 +19988,11 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters private-links list",
-      "inRustCli": false,
+      "inRustCli": true,
       "optionsMissingInRust": [],
-      "outcome": "planned",
+      "outcome": "done",
       "pythonOptions": [],
-      "rustCommand": "clusters private-links list",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "rustCommand": "clusters private-links list"
     },
     {
       "actions": [
@@ -19284,12 +20001,11 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters private-links verify",
-      "inRustCli": false,
+      "inRustCli": true,
       "optionsMissingInRust": [],
-      "outcome": "planned",
+      "outcome": "done",
       "pythonOptions": [],
-      "rustCommand": "clusters private-links verify",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "rustCommand": "clusters private-links verify"
     },
     {
       "actions": [
@@ -19298,8 +20014,10 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters quote",
-      "inRustCli": false,
-      "optionsMissingInRust": [],
+      "inRustCli": true,
+      "optionsMissingInRust": [
+        "--isolation-tier"
+      ],
       "outcome": "planned",
       "pythonOptions": [
         "--gpu",
@@ -19309,7 +20027,7 @@
         "--term-months"
       ],
       "rustCommand": "clusters quote",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "trackingWorkstream": "phase-c-existing-cli-options"
     },
     {
       "actions": [
@@ -19643,15 +20361,18 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters storage lustre-resize",
-      "inRustCli": false,
-      "optionsMissingInRust": [],
+      "inRustCli": true,
+      "optionsMissingInRust": [
+        "--capacity-gib",
+        "--tier-mbps"
+      ],
       "outcome": "planned",
       "pythonOptions": [
         "--capacity-gib",
         "--tier-mbps"
       ],
       "rustCommand": "clusters storage lustre-resize",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "trackingWorkstream": "phase-c-existing-cli-options"
     },
     {
       "actions": [
@@ -19660,8 +20381,16 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters storage update",
-      "inRustCli": false,
-      "optionsMissingInRust": [],
+      "inRustCli": true,
+      "optionsMissingInRust": [
+        "--lustre-capacity-gib",
+        "--lustre-enabled",
+        "--lustre-tier-mbps",
+        "--object-storage-capacity-gib",
+        "--rapid-cache-enabled",
+        "--spec-file",
+        "--storage-tier"
+      ],
       "outcome": "planned",
       "pythonOptions": [
         "--lustre-capacity-gib",
@@ -19673,7 +20402,7 @@
         "--storage-tier"
       ],
       "rustCommand": "clusters storage update",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "trackingWorkstream": "phase-c-existing-cli-options"
     },
     {
       "actions": [
@@ -19767,15 +20496,18 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters upgrade paths",
-      "inRustCli": false,
-      "optionsMissingInRust": [],
+      "inRustCli": true,
+      "optionsMissingInRust": [
+        "--disruption-mode",
+        "--track"
+      ],
       "outcome": "planned",
       "pythonOptions": [
         "--disruption-mode",
         "--track"
       ],
       "rustCommand": "clusters upgrade paths",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "trackingWorkstream": "phase-c-existing-cli-options"
     },
     {
       "actions": [
@@ -19784,12 +20516,11 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters upgrade rollback",
-      "inRustCli": false,
+      "inRustCli": true,
       "optionsMissingInRust": [],
-      "outcome": "planned",
+      "outcome": "done",
       "pythonOptions": [],
-      "rustCommand": "clusters upgrade rollback",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "rustCommand": "clusters upgrade rollback"
     },
     {
       "actions": [
@@ -19798,12 +20529,11 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters upgrade status",
-      "inRustCli": false,
+      "inRustCli": true,
       "optionsMissingInRust": [],
-      "outcome": "planned",
+      "outcome": "done",
       "pythonOptions": [],
-      "rustCommand": "clusters upgrade status",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "rustCommand": "clusters upgrade status"
     },
     {
       "actions": [
@@ -19812,8 +20542,14 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters upgrade trigger",
-      "inRustCli": false,
-      "optionsMissingInRust": [],
+      "inRustCli": true,
+      "optionsMissingInRust": [
+        "--confirm",
+        "--disruption-mode",
+        "--target-k8s-version",
+        "--target-vcluster-version",
+        "--track"
+      ],
       "outcome": "planned",
       "pythonOptions": [
         "--confirm",
@@ -19823,7 +20559,7 @@
         "--track"
       ],
       "rustCommand": "clusters upgrade trigger",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "trackingWorkstream": "phase-c-existing-cli-options"
     },
     {
       "actions": [
@@ -19848,12 +20584,11 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters validation cancel",
-      "inRustCli": false,
+      "inRustCli": true,
       "optionsMissingInRust": [],
-      "outcome": "planned",
+      "outcome": "done",
       "pythonOptions": [],
-      "rustCommand": "clusters validation cancel",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "rustCommand": "clusters validation cancel"
     },
     {
       "actions": [
@@ -19880,15 +20615,18 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters validation customer-acceptance",
-      "inRustCli": false,
-      "optionsMissingInRust": [],
+      "inRustCli": true,
+      "optionsMissingInRust": [
+        "--artifact",
+        "--metadata-file"
+      ],
       "outcome": "planned",
       "pythonOptions": [
         "--artifact",
         "--metadata-file"
       ],
       "rustCommand": "clusters validation customer-acceptance",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "trackingWorkstream": "phase-c-existing-cli-options"
     },
     {
       "actions": [
@@ -19897,15 +20635,17 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters validation export",
-      "inRustCli": false,
-      "optionsMissingInRust": [],
+      "inRustCli": true,
+      "optionsMissingInRust": [
+        "--format"
+      ],
       "outcome": "planned",
       "pythonOptions": [
         "--format",
         "--out"
       ],
       "rustCommand": "clusters validation export",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "trackingWorkstream": "phase-c-existing-cli-options"
     },
     {
       "actions": [
@@ -19914,12 +20654,11 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters validation get",
-      "inRustCli": false,
+      "inRustCli": true,
       "optionsMissingInRust": [],
-      "outcome": "planned",
+      "outcome": "done",
       "pythonOptions": [],
-      "rustCommand": "clusters validation get",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "rustCommand": "clusters validation get"
     },
     {
       "actions": [
@@ -19928,27 +20667,28 @@
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters validation handoff",
-      "inRustCli": false,
-      "optionsMissingInRust": [],
+      "inRustCli": true,
+      "optionsMissingInRust": [
+        "--action"
+      ],
       "outcome": "planned",
       "pythonOptions": [
         "--action",
         "--package-sha256"
       ],
       "rustCommand": "clusters validation handoff",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "trackingWorkstream": "phase-c-existing-cli-options"
     },
     {
       "actions": [],
       "area": "Clusters",
       "callsMissingRoute": false,
       "command": "clusters validation list",
-      "inRustCli": false,
+      "inRustCli": true,
       "optionsMissingInRust": [],
-      "outcome": "planned",
+      "outcome": "done",
       "pythonOptions": [],
-      "rustCommand": "clusters validation list",
-      "trackingWorkstream": "phase-c-clusters-cli"
+      "rustCommand": "clusters validation list"
     },
     {
       "actions": [
@@ -19998,7 +20738,8 @@
     },
     {
       "actions": [
-        "GET /v1/clusters/on-demand"
+        "GET /v1/clusters/on-demand",
+        "GET /v1/compute/pods/{}"
       ],
       "area": "On-demand compute",
       "callsMissingRoute": false,
@@ -20013,6 +20754,158 @@
       ],
       "rustCommand": "compute list",
       "trackingWorkstream": "phase-c-existing-cli-options"
+    },
+    {
+      "actions": [],
+      "area": "On-demand compute",
+      "callsMissingRoute": false,
+      "command": "compute pods availability",
+      "inRustCli": false,
+      "optionsMissingInRust": [],
+      "outcome": "planned",
+      "pythonOptions": [
+        "--available-only",
+        "--capacity",
+        "--cloud",
+        "--kind",
+        "--residency",
+        "--sku"
+      ],
+      "rustCommand": "compute pods availability",
+      "trackingWorkstream": "phase-c-clusters-cli"
+    },
+    {
+      "actions": [],
+      "area": "On-demand compute",
+      "callsMissingRoute": false,
+      "command": "compute pods create",
+      "inRustCli": false,
+      "optionsMissingInRust": [],
+      "outcome": "planned",
+      "pythonOptions": [
+        "--allow-fallback-to-on-demand",
+        "--allow-my-ip",
+        "--arch",
+        "--arg",
+        "--capacity",
+        "--cloud",
+        "--command",
+        "--disk-gib",
+        "--env",
+        "--ephemeral-disk-gib",
+        "--gpu-count",
+        "--image",
+        "--image-pull-secret",
+        "--interruption-policy",
+        "--kind",
+        "--max-price",
+        "--memory-gib",
+        "--my-ip",
+        "--name",
+        "--port",
+        "--price-quote-token",
+        "--region",
+        "--residency",
+        "--secret-ref",
+        "--sku",
+        "--ssh",
+        "--ssh-allow-cidr",
+        "--ssh-key",
+        "--vcpus",
+        "--volume"
+      ],
+      "rustCommand": "compute pods create",
+      "trackingWorkstream": "phase-c-clusters-cli"
+    },
+    {
+      "actions": [],
+      "area": "On-demand compute",
+      "callsMissingRoute": false,
+      "command": "compute pods delete",
+      "inRustCli": false,
+      "optionsMissingInRust": [],
+      "outcome": "planned",
+      "pythonOptions": [],
+      "rustCommand": "compute pods delete",
+      "trackingWorkstream": "phase-c-clusters-cli"
+    },
+    {
+      "actions": [],
+      "area": "On-demand compute",
+      "callsMissingRoute": false,
+      "command": "compute pods exec",
+      "inRustCli": false,
+      "optionsMissingInRust": [],
+      "outcome": "planned",
+      "pythonOptions": [
+        "--env",
+        "--timeout",
+        "--workdir"
+      ],
+      "rustCommand": "compute pods exec",
+      "trackingWorkstream": "phase-c-clusters-cli"
+    },
+    {
+      "actions": [],
+      "area": "On-demand compute",
+      "callsMissingRoute": false,
+      "command": "compute pods get",
+      "inRustCli": false,
+      "optionsMissingInRust": [],
+      "outcome": "planned",
+      "pythonOptions": [],
+      "rustCommand": "compute pods get",
+      "trackingWorkstream": "phase-c-clusters-cli"
+    },
+    {
+      "actions": [],
+      "area": "On-demand compute",
+      "callsMissingRoute": false,
+      "command": "compute pods list",
+      "inRustCli": false,
+      "optionsMissingInRust": [],
+      "outcome": "planned",
+      "pythonOptions": [
+        "--capacity",
+        "--cloud",
+        "--kind",
+        "--limit",
+        "--region",
+        "--status"
+      ],
+      "rustCommand": "compute pods list",
+      "trackingWorkstream": "phase-c-clusters-cli"
+    },
+    {
+      "actions": [],
+      "area": "On-demand compute",
+      "callsMissingRoute": false,
+      "command": "compute pods ports",
+      "inRustCli": false,
+      "optionsMissingInRust": [],
+      "outcome": "planned",
+      "pythonOptions": [],
+      "rustCommand": "compute pods ports",
+      "trackingWorkstream": "phase-c-clusters-cli"
+    },
+    {
+      "actions": [],
+      "area": "On-demand compute",
+      "callsMissingRoute": false,
+      "command": "compute pods ssh",
+      "inRustCli": false,
+      "optionsMissingInRust": [],
+      "outcome": "planned",
+      "pythonOptions": [
+        "--allow-cidr",
+        "--allow-my-ip",
+        "--my-ip",
+        "--print-command",
+        "--ssh-key",
+        "--ttl"
+      ],
+      "rustCommand": "compute pods ssh",
+      "trackingWorkstream": "phase-c-clusters-cli"
     },
     {
       "actions": [
@@ -20041,7 +20934,9 @@
       "rustCommand": "compute terminate"
     },
     {
-      "actions": [],
+      "actions": [
+        "GET /v1/compute/pods/{}"
+      ],
       "area": "Local tools & diagnostics",
       "callsMissingRoute": false,
       "command": "context current",
@@ -20052,7 +20947,9 @@
       "rustCommand": "context current"
     },
     {
-      "actions": [],
+      "actions": [
+        "GET /v1/compute/pods/{}"
+      ],
       "area": "Local tools & diagnostics",
       "callsMissingRoute": false,
       "command": "context list",
@@ -20063,7 +20960,9 @@
       "rustCommand": "context list"
     },
     {
-      "actions": [],
+      "actions": [
+        "GET /v1/compute/pods/{}"
+      ],
       "area": "Local tools & diagnostics",
       "callsMissingRoute": false,
       "command": "context set",
@@ -20101,7 +21000,6 @@
         "--max-replicas",
         "--min-replicas",
         "--node-pool",
-        "--region",
         "--replicas"
       ],
       "outcome": "planned",
@@ -20187,6 +21085,7 @@
     },
     {
       "actions": [
+        "GET /v1/compute/pods/{}",
         "GET /v1/environments/{}"
       ],
       "area": "Workspace & audit",
@@ -20217,6 +21116,7 @@
     },
     {
       "actions": [
+        "GET /v1/compute/pods/{}",
         "POST /v1/environments"
       ],
       "area": "Workspace & audit",
@@ -20285,6 +21185,7 @@
     },
     {
       "actions": [
+        "GET /v1/compute/pods/{}",
         "POST /v1/evaluations/hosted"
       ],
       "area": "Workspace & audit",
@@ -20479,6 +21380,7 @@
     },
     {
       "actions": [
+        "GET /v1/compute/pods/{}",
         "POST /v1/keys"
       ],
       "area": "Workspace & audit",
@@ -20838,8 +21740,13 @@
       "area": "Service accounts & sign-in",
       "callsMissingRoute": false,
       "command": "login",
-      "inRustCli": false,
-      "optionsMissingInRust": [],
+      "inRustCli": true,
+      "optionsMissingInRust": [
+        "--grid-token",
+        "--grid-url",
+        "--org-id",
+        "--url"
+      ],
       "outcome": "planned",
       "pythonOptions": [
         "--grid-token",
@@ -20849,7 +21756,7 @@
         "--url"
       ],
       "rustCommand": "login",
-      "trackingWorkstream": "phase-c-service-accounts-contract"
+      "trackingWorkstream": "phase-c-existing-cli-options"
     },
     {
       "actions": [
@@ -21020,6 +21927,158 @@
       "actions": [],
       "area": "Workspace & audit",
       "callsMissingRoute": false,
+      "command": "pods availability",
+      "inRustCli": false,
+      "optionsMissingInRust": [],
+      "outcome": "planned",
+      "pythonOptions": [
+        "--available-only",
+        "--capacity",
+        "--cloud",
+        "--kind",
+        "--residency",
+        "--sku"
+      ],
+      "rustCommand": "pods availability",
+      "trackingWorkstream": "phase-c-workspace-cli"
+    },
+    {
+      "actions": [],
+      "area": "Workspace & audit",
+      "callsMissingRoute": false,
+      "command": "pods create",
+      "inRustCli": false,
+      "optionsMissingInRust": [],
+      "outcome": "planned",
+      "pythonOptions": [
+        "--allow-fallback-to-on-demand",
+        "--allow-my-ip",
+        "--arch",
+        "--arg",
+        "--capacity",
+        "--cloud",
+        "--command",
+        "--disk-gib",
+        "--env",
+        "--ephemeral-disk-gib",
+        "--gpu-count",
+        "--image",
+        "--image-pull-secret",
+        "--interruption-policy",
+        "--kind",
+        "--max-price",
+        "--memory-gib",
+        "--my-ip",
+        "--name",
+        "--port",
+        "--price-quote-token",
+        "--region",
+        "--residency",
+        "--secret-ref",
+        "--sku",
+        "--ssh",
+        "--ssh-allow-cidr",
+        "--ssh-key",
+        "--vcpus",
+        "--volume"
+      ],
+      "rustCommand": "pods create",
+      "trackingWorkstream": "phase-c-workspace-cli"
+    },
+    {
+      "actions": [],
+      "area": "Workspace & audit",
+      "callsMissingRoute": false,
+      "command": "pods delete",
+      "inRustCli": false,
+      "optionsMissingInRust": [],
+      "outcome": "planned",
+      "pythonOptions": [],
+      "rustCommand": "pods delete",
+      "trackingWorkstream": "phase-c-workspace-cli"
+    },
+    {
+      "actions": [],
+      "area": "Workspace & audit",
+      "callsMissingRoute": false,
+      "command": "pods exec",
+      "inRustCli": false,
+      "optionsMissingInRust": [],
+      "outcome": "planned",
+      "pythonOptions": [
+        "--env",
+        "--timeout",
+        "--workdir"
+      ],
+      "rustCommand": "pods exec",
+      "trackingWorkstream": "phase-c-workspace-cli"
+    },
+    {
+      "actions": [],
+      "area": "Workspace & audit",
+      "callsMissingRoute": false,
+      "command": "pods get",
+      "inRustCli": false,
+      "optionsMissingInRust": [],
+      "outcome": "planned",
+      "pythonOptions": [],
+      "rustCommand": "pods get",
+      "trackingWorkstream": "phase-c-workspace-cli"
+    },
+    {
+      "actions": [],
+      "area": "Workspace & audit",
+      "callsMissingRoute": false,
+      "command": "pods list",
+      "inRustCli": false,
+      "optionsMissingInRust": [],
+      "outcome": "planned",
+      "pythonOptions": [
+        "--capacity",
+        "--cloud",
+        "--kind",
+        "--limit",
+        "--region",
+        "--status"
+      ],
+      "rustCommand": "pods list",
+      "trackingWorkstream": "phase-c-workspace-cli"
+    },
+    {
+      "actions": [],
+      "area": "Workspace & audit",
+      "callsMissingRoute": false,
+      "command": "pods ports",
+      "inRustCli": false,
+      "optionsMissingInRust": [],
+      "outcome": "planned",
+      "pythonOptions": [],
+      "rustCommand": "pods ports",
+      "trackingWorkstream": "phase-c-workspace-cli"
+    },
+    {
+      "actions": [],
+      "area": "Workspace & audit",
+      "callsMissingRoute": false,
+      "command": "pods ssh",
+      "inRustCli": false,
+      "optionsMissingInRust": [],
+      "outcome": "planned",
+      "pythonOptions": [
+        "--allow-cidr",
+        "--allow-my-ip",
+        "--my-ip",
+        "--print-command",
+        "--ssh-key",
+        "--ttl"
+      ],
+      "rustCommand": "pods ssh",
+      "trackingWorkstream": "phase-c-workspace-cli"
+    },
+    {
+      "actions": [],
+      "area": "Workspace & audit",
+      "callsMissingRoute": false,
       "command": "policy governance diff",
       "inRustCli": false,
       "optionsMissingInRust": [],
@@ -21113,7 +22172,9 @@
       "trackingWorkstream": "phase-c-workspace-cli"
     },
     {
-      "actions": [],
+      "actions": [
+        "GET /v1/compute/pods/{}"
+      ],
       "area": "Workspace & audit",
       "callsMissingRoute": false,
       "command": "qualify scorecard",
@@ -21194,6 +22255,7 @@
     },
     {
       "actions": [
+        "GET /v1/compute/pods/{}",
         "POST /v1/fde/reimaginer/engagements/{}/shadow-calibration"
       ],
       "area": "Agents & templates",
@@ -21261,6 +22323,7 @@
     },
     {
       "actions": [
+        "GET /v1/compute/pods/{}",
         "POST /v1/reseller/sub-organizations/{}/allocations"
       ],
       "area": "Marketplace, yield & reseller",
@@ -21579,10 +22642,7 @@
       "rustCommand": "sandbox snapshot"
     },
     {
-      "actions": [
-        "GET /v1/sandboxes/{}",
-        "POST /v1/sandboxes/{}/exec"
-      ],
+      "actions": [],
       "area": "Workspace & audit",
       "callsMissingRoute": false,
       "command": "sandbox ssh",
@@ -21590,7 +22650,13 @@
       "optionsMissingInRust": [],
       "outcome": "planned",
       "pythonOptions": [
-        "--cmd"
+        "--allow-cidr",
+        "--allow-my-ip",
+        "--cmd",
+        "--my-ip",
+        "--print-command",
+        "--ssh-key",
+        "--ttl"
       ],
       "rustCommand": "sandbox ssh",
       "trackingWorkstream": "phase-c-workspace-cli"
@@ -21657,6 +22723,7 @@
     },
     {
       "actions": [
+        "GET /v1/compute/pods/{}",
         "POST /v1/secops/ingest/ocsf"
       ],
       "area": "SecOps",
@@ -21806,6 +22873,8 @@
     },
     {
       "actions": [
+        "GET /v1/compute/pods/{}",
+        "POST /v1/compute/pods",
         "POST /v1/organizations/{}/service-accounts"
       ],
       "area": "Service accounts & sign-in",
@@ -21827,6 +22896,7 @@
     },
     {
       "actions": [
+        "GET /v1/compute/pods/{}",
         "POST /v1/organizations/{}/service-accounts/{}/credentials"
       ],
       "area": "Service accounts & sign-in",
@@ -21858,6 +22928,7 @@
     },
     {
       "actions": [
+        "DELETE /v1/compute/pods/{}",
         "DELETE /v1/organizations/{}/service-accounts/{}"
       ],
       "area": "Service accounts & sign-in",
@@ -21940,6 +23011,7 @@
     },
     {
       "actions": [
+        "GET /v1/compute/pods/{}",
         "GET /v1/organizations/{}/service-accounts/{}"
       ],
       "area": "Service accounts & sign-in",
@@ -21953,6 +23025,7 @@
     },
     {
       "actions": [
+        "GET /v1/compute/pods",
         "GET /v1/organizations/{}/service-accounts"
       ],
       "area": "Service accounts & sign-in",
@@ -22019,12 +23092,11 @@
       "area": "Workspace & audit",
       "callsMissingRoute": false,
       "command": "status",
-      "inRustCli": false,
+      "inRustCli": true,
       "optionsMissingInRust": [],
-      "outcome": "planned",
+      "outcome": "done",
       "pythonOptions": [],
-      "rustCommand": "status",
-      "trackingWorkstream": "phase-c-workspace-cli"
+      "rustCommand": "status"
     },
     {
       "actions": [
@@ -22172,6 +23244,7 @@
     },
     {
       "actions": [
+        "GET /v1/compute/pods/{}",
         "PUT /v1/agents/studio/guardrails/policy"
       ],
       "area": "Agents & templates",
@@ -22273,6 +23346,7 @@
     },
     {
       "actions": [
+        "GET /v1/compute/pods/{}",
         "GET /v1/status/public",
         "POST /v1/support/requests"
       ],
@@ -22621,6 +23695,7 @@
     },
     {
       "actions": [
+        "GET /v1/compute/pods/{}",
         "GET /v1/traces"
       ],
       "area": "Model Factory",
@@ -22684,6 +23759,7 @@
     },
     {
       "actions": [
+        "GET /v1/compute/pods/{}",
         "GET /v1/traces"
       ],
       "area": "Model Factory",
@@ -23953,6 +25029,7 @@
     },
     {
       "actions": [
+        "GET /v1/compute/pods/{}",
         "GET /v1/exchange/partner-nodes"
       ],
       "area": "Marketplace, yield & reseller",
@@ -23970,6 +25047,7 @@
     {
       "actions": [
         "GET /v1/clusters/{}",
+        "GET /v1/compute/pods/{}",
         "GET /v1/exchange/elastic-yield/clusters/{}"
       ],
       "area": "Marketplace, yield & reseller",
@@ -24144,47 +25222,35 @@
   "schemaVersion": 1,
   "summary": {
     "actionsByOutcome": {
-      "done": 82,
+      "done": 119,
       "dropped": 0,
-      "exempt": 95,
-      "planned": 361
+      "exempt": 71,
+      "planned": 368
     },
     "byArea": {
       "Agents & templates": {
         "console": 91,
         "done": 14,
         "dropped": 0,
-        "exempt": 10,
-        "inScope": 108,
-        "planned": 94,
+        "exempt": 9,
+        "inScope": 109,
+        "planned": 95,
         "python": 89,
-        "rust": 14,
+        "rust": 54,
         "totalActions": 118,
         "typescript": 16
       },
       "Clusters": {
-        "console": 69,
-        "done": 12,
+        "console": 70,
+        "done": 36,
         "dropped": 0,
-        "exempt": 15,
-        "inScope": 100,
-        "planned": 88,
-        "python": 92,
-        "rust": 15,
-        "totalActions": 115,
-        "typescript": 25
-      },
-      "Compute": {
-        "console": 0,
-        "done": 0,
-        "dropped": 0,
-        "exempt": 0,
-        "inScope": 0,
-        "planned": 3,
-        "python": 0,
-        "rust": 0,
-        "totalActions": 3,
-        "typescript": 0
+        "exempt": 9,
+        "inScope": 119,
+        "planned": 83,
+        "python": 109,
+        "rust": 94,
+        "totalActions": 128,
+        "typescript": 42
       },
       "Deployments": {
         "console": 6,
@@ -24226,11 +25292,11 @@
         "console": 28,
         "done": 0,
         "dropped": 0,
-        "exempt": 11,
-        "inScope": 34,
-        "planned": 34,
+        "exempt": 6,
+        "inScope": 39,
+        "planned": 39,
         "python": 25,
-        "rust": 0,
+        "rust": 30,
         "totalActions": 45,
         "typescript": 0
       },
@@ -24238,12 +25304,12 @@
         "console": 67,
         "done": 13,
         "dropped": 0,
-        "exempt": 24,
-        "inScope": 93,
-        "planned": 82,
-        "python": 85,
-        "rust": 15,
-        "totalActions": 119,
+        "exempt": 17,
+        "inScope": 101,
+        "planned": 88,
+        "python": 89,
+        "rust": 32,
+        "totalActions": 118,
         "typescript": 24
       },
       "On-demand compute": {
@@ -24260,25 +25326,25 @@
       },
       "Sandboxes & tunnels": {
         "console": 15,
-        "done": 5,
+        "done": 6,
         "dropped": 0,
-        "exempt": 1,
-        "inScope": 15,
-        "planned": 10,
-        "python": 15,
-        "rust": 7,
-        "totalActions": 16,
+        "exempt": 0,
+        "inScope": 17,
+        "planned": 11,
+        "python": 16,
+        "rust": 10,
+        "totalActions": 17,
         "typescript": 7
       },
       "SecOps": {
         "console": 13,
         "done": 0,
         "dropped": 0,
-        "exempt": 6,
-        "inScope": 15,
-        "planned": 15,
+        "exempt": 3,
+        "inScope": 18,
+        "planned": 18,
         "python": 4,
-        "rust": 0,
+        "rust": 15,
         "totalActions": 21,
         "typescript": 0
       },
@@ -24296,46 +25362,46 @@
       },
       "Workspace & audit": {
         "console": 27,
-        "done": 8,
+        "done": 20,
         "dropped": 0,
-        "exempt": 14,
-        "inScope": 33,
-        "planned": 25,
-        "python": 32,
-        "rust": 9,
-        "totalActions": 47,
-        "typescript": 12
+        "exempt": 13,
+        "inScope": 44,
+        "planned": 24,
+        "python": 42,
+        "rust": 34,
+        "totalActions": 57,
+        "typescript": 22
       }
     },
-    "inScopeActions": 438,
+    "inScopeActions": 487,
     "inScopeCoverage": {
-      "allThreeSdks": 89,
-      "console": 334,
-      "python": 376,
-      "rust": 92,
-      "typescript": 121
+      "allThreeSdks": 129,
+      "console": 335,
+      "python": 408,
+      "rust": 301,
+      "typescript": 148
     },
     "liveReachability": {
       "prodAnswers": 0,
       "prodMissing": 0,
       "prodRegional": 17,
-      "prodUnprobed": 521,
+      "prodUnprobed": 541,
       "testAnswers": 0,
       "testMissing": 0,
       "testRegional": 17,
-      "testUnprobed": 521
+      "testUnprobed": 541
     },
     "pythonCommands": {
-      "done": 83,
+      "done": 95,
       "dropped": 0,
       "exempt": 17,
-      "inRustCli": 99,
-      "planned": 326,
-      "rustParityPct": 23.2,
-      "total": 426
+      "inRustCli": 126,
+      "planned": 330,
+      "rustParityPct": 28.5,
+      "total": 442
     },
-    "totalCanonicalActions": 538,
-    "unmappedClientCalls": 17
+    "totalCanonicalActions": 558,
+    "unmappedClientCalls": 19
   },
   "unmappedClientCalls": [
     {
@@ -24450,6 +25516,14 @@
     },
     {
       "callers": [
+        "rust"
+      ],
+      "note": "Rust fwdi-client parameterized addon mutation helper invoking :enable/:disable/:upgrade/:rollback/:preview.",
+      "route": "POST /v1/clusters/{}/addons/{}:{}",
+      "workstream": "phase-c-scanner-refinement"
+    },
+    {
+      "callers": [
         "console"
       ],
       "note": "Operator-only billing toleration route reserved for private operator contract.",
@@ -24479,6 +25553,14 @@
       "note": "Operator-only prepayment settlement route reserved for private operator contract.",
       "route": "POST /v1/clusters/{}/settle-prepayment",
       "workstream": "private-operator-contract"
+    },
+    {
+      "callers": [
+        "rust"
+      ],
+      "note": "AWS Marketplace entitlement verification route excluded from public OpenAPI surface.",
+      "route": "POST /v1/marketplace/aws/entitlement",
+      "workstream": "inbound-surface"
     }
   ]
 }
