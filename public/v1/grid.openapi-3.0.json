@@ -3061,7 +3061,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -7325,6 +7324,47 @@
         "title": "ComputePodListResponse",
         "type": "object"
       },
+      "ComputePodLogsResponse": {
+        "description": "Container logs fetched from a Launchpad Compute Pod (`CPOD-41`).",
+        "properties": {
+          "container": {
+            "default": "workload",
+            "title": "Container",
+            "type": "string"
+          },
+          "fetchedAt": {
+            "title": "Fetchedat",
+            "type": "string"
+          },
+          "logs": {
+            "default": "",
+            "title": "Logs",
+            "type": "string"
+          },
+          "podId": {
+            "title": "Podid",
+            "type": "string"
+          },
+          "tailLines": {
+            "default": 200,
+            "maximum": 5000,
+            "minimum": 1,
+            "title": "Taillines",
+            "type": "integer"
+          },
+          "truncated": {
+            "default": false,
+            "title": "Truncated",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "podId",
+          "fetchedAt"
+        ],
+        "title": "ComputePodLogsResponse",
+        "type": "object"
+      },
       "ComputePodPortEndpoint": {
         "description": "Resolved customer-facing endpoint for an exposed SSH, HTTP(S), or raw TCP port on a Compute Pod.",
         "properties": {
@@ -7621,6 +7661,12 @@
             "title": "Lastcheckpointuri",
             "type": "string"
           },
+          "lastMeteredAt": {
+            "default": null,
+            "nullable": true,
+            "title": "Lastmeteredat",
+            "type": "string"
+          },
           "lockedHourlyRateUsd": {
             "default": null,
             "nullable": true,
@@ -7824,6 +7870,12 @@
               "preempted"
             ],
             "title": "Status",
+            "type": "string"
+          },
+          "stopReason": {
+            "default": null,
+            "nullable": true,
+            "title": "Stopreason",
             "type": "string"
           },
           "tcpRoutes": {
@@ -15676,7 +15728,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -15689,7 +15740,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -15708,7 +15758,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -15721,7 +15770,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -20427,6 +20475,68 @@
           "events"
         ],
         "title": "OcsfIngestBatchRequest",
+        "type": "object"
+      },
+      "OmniRuntimeStatusResponse": {
+        "additionalProperties": true,
+        "description": "Caller-safe OmniScheduler / OmniRouter live operational runtime status.",
+        "properties": {
+          "cas_store_backend": {
+            "default": null,
+            "nullable": true,
+            "title": "Cas Store Backend",
+            "type": "string"
+          },
+          "last_replicas_epoch_id": {
+            "default": null,
+            "nullable": true,
+            "title": "Last Replicas Epoch Id",
+            "type": "string"
+          },
+          "live_supply_sources": {
+            "additionalProperties": true,
+            "default": null,
+            "nullable": true,
+            "title": "Live Supply Sources",
+            "type": "object"
+          },
+          "mode": {
+            "default": "shadow",
+            "title": "Mode",
+            "type": "string"
+          },
+          "offers_count": {
+            "default": null,
+            "nullable": true,
+            "title": "Offers Count",
+            "type": "integer"
+          },
+          "shadow_decisions": {
+            "default": null,
+            "nullable": true,
+            "title": "Shadow Decisions",
+            "type": "integer"
+          },
+          "stuck_releasing_leases": {
+            "default": null,
+            "nullable": true,
+            "title": "Stuck Releasing Leases",
+            "type": "integer"
+          },
+          "supply_epoch_id": {
+            "default": null,
+            "nullable": true,
+            "title": "Supply Epoch Id",
+            "type": "string"
+          },
+          "verified_snapshot_present": {
+            "default": null,
+            "nullable": true,
+            "title": "Verified Snapshot Present",
+            "type": "boolean"
+          }
+        },
+        "title": "OmniRuntimeStatusResponse",
         "type": "object"
       },
       "OnDemandAllocationsListResponse": {
@@ -26807,7 +26917,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -26821,7 +26930,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -26835,7 +26943,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -26859,7 +26966,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -27070,7 +27176,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -27084,7 +27189,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -27098,7 +27202,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -27111,7 +27214,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -27125,7 +27227,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -27222,7 +27323,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -27236,7 +27336,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -27250,7 +27349,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -27263,7 +27361,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -27277,7 +27374,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -31196,7 +31292,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -31210,7 +31305,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -31225,7 +31319,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -31240,7 +31333,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -31279,7 +31371,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -31293,7 +31384,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -31307,7 +31397,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -31321,7 +31410,6 @@
                 "type": "number"
               },
               {
-                "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
                 "type": "string"
               }
             ],
@@ -70298,6 +70386,178 @@
         "x-fwdi-stability": "preview"
       }
     },
+    "/v1/compute/pods/{pod_id}/logs": {
+      "get": {
+        "description": "Fetch bounded container logs for a Launchpad Compute Pod (`CPOD-41`).",
+        "operationId": "getComputePodLogs",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "pod_id",
+            "required": true,
+            "schema": {
+              "title": "Pod Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "tailLines",
+            "required": false,
+            "schema": {
+              "default": 200,
+              "maximum": 5000,
+              "minimum": 1,
+              "title": "Taillines",
+              "type": "integer"
+            }
+          },
+          {
+            "in": "query",
+            "name": "sinceSeconds",
+            "required": false,
+            "schema": {
+              "maximum": 604800,
+              "minimum": 1,
+              "nullable": true,
+              "title": "Sinceseconds",
+              "type": "integer"
+            }
+          },
+          {
+            "in": "query",
+            "name": "timestamps",
+            "required": false,
+            "schema": {
+              "default": false,
+              "title": "Timestamps",
+              "type": "boolean"
+            }
+          },
+          {
+            "in": "query",
+            "name": "container",
+            "required": false,
+            "schema": {
+              "default": "workload",
+              "maxLength": 64,
+              "minLength": 1,
+              "title": "Container",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComputePodLogsResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Get Compute Pod Logs",
+        "tags": [
+          "compute-pods"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-pagination-mode": "singleton",
+        "x-fwdi-scopes": [
+          "compute_pods:read"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
     "/v1/compute/pods/{pod_id}/ports": {
       "get": {
         "description": "List exposed SSH, HTTPS tunnel, and raw TCP port endpoints for a Launchpad Compute Pod.",
@@ -83894,6 +84154,111 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotency-mode": "naturally-idempotent",
         "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [
+          "clusters:read"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/scheduler/runtime-status": {
+      "get": {
+        "description": "Return strictly caller-safe OmniScheduler live operational telemetry (zero internal contract rates/secrets).",
+        "operationId": "getOmniSchedulerRuntimeStatus",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OmniRuntimeStatusResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Get Omni Scheduler Runtime Status",
+        "tags": [
+          "scheduler"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-pagination-mode": "singleton",
         "x-fwdi-scopes": [
           "clusters:read"
         ],
