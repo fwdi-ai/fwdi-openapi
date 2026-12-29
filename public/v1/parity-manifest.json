@@ -9001,6 +9001,35 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "POST /v1/agents/architect/deploy",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api deployConsoleArchitectApp"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "deployConsoleArchitectApp",
+      "otherAddresses": [],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "POST /v1/agents/architect/plan",
       "area": "Agents & templates",
       "audience": "public",
@@ -25224,7 +25253,7 @@
     "actionsByOutcome": {
       "done": 119,
       "dropped": 0,
-      "exempt": 71,
+      "exempt": 72,
       "planned": 368
     },
     "byArea": {
@@ -25232,12 +25261,12 @@
         "console": 91,
         "done": 14,
         "dropped": 0,
-        "exempt": 9,
+        "exempt": 10,
         "inScope": 109,
         "planned": 95,
         "python": 89,
         "rust": 54,
-        "totalActions": 118,
+        "totalActions": 119,
         "typescript": 16
       },
       "Clusters": {
@@ -25385,11 +25414,11 @@
       "prodAnswers": 0,
       "prodMissing": 0,
       "prodRegional": 17,
-      "prodUnprobed": 541,
+      "prodUnprobed": 542,
       "testAnswers": 0,
       "testMissing": 0,
       "testRegional": 17,
-      "testUnprobed": 541
+      "testUnprobed": 542
     },
     "pythonCommands": {
       "done": 95,
@@ -25400,7 +25429,7 @@
       "rustParityPct": 28.5,
       "total": 442
     },
-    "totalCanonicalActions": 558,
+    "totalCanonicalActions": 559,
     "unmappedClientCalls": 19
   },
   "unmappedClientCalls": [
