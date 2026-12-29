@@ -1,18 +1,6 @@
 {
   "contractVersion": "1.0.0-alpha.1",
   "files": {
-    "partner/v1/partner.openapi-3.0.json": {
-      "bytes": 134596,
-      "operations": 20,
-      "sha256": "4e77b60896aa9363dd22c995df15c8b11755474a629705f1385df9656f67226b",
-      "stableOperations": 0
-    },
-    "partner/v1/partner.openapi.json": {
-      "bytes": 140561,
-      "operations": 20,
-      "sha256": "e668914d761d1b35ec4e064387f34bc6a3bc8368a96d6d2197818d05df023015",
-      "stableOperations": 0
-    },
     "public/v1/agent.openapi.json": {
       "bytes": 3741,
       "operations": 0,
@@ -20,15 +8,15 @@
       "stableOperations": 0
     },
     "public/v1/grid.openapi-3.0.json": {
-      "bytes": 3042258,
-      "operations": 502,
-      "sha256": "d8af87bb0e83b8562d4ede8231e8131300ffc02ab93fc9d8eb63cf37ce25c45f",
+      "bytes": 3052003,
+      "operations": 504,
+      "sha256": "4ff3456224599fe0214a4d83dece723e2e63923b5e2f12515739c2e2ca40e45e",
       "stableOperations": 45
     },
     "public/v1/grid.openapi.json": {
-      "bytes": 3275537,
-      "operations": 502,
-      "sha256": "998e65e478ffdc116bc71b252759e070c177f84fc4d3c5aa3eb8429b467d3841",
+      "bytes": 3286573,
+      "operations": 504,
+      "sha256": "c15ffff771be9b21539eedc6952717c6e0ba44fdf278d29318b23185ef7eb7f5",
       "stableOperations": 45
     },
     "public/v1/identity.openapi-3.0.json": {
@@ -44,15 +32,15 @@
       "stableOperations": 19
     },
     "public/v1/inference.openapi-3.0.json": {
-      "bytes": 521217,
-      "operations": 75,
-      "sha256": "5645bd18f80c143589df28ab610e18e7530018d7748054223bfed9e2f9882f87",
+      "bytes": 535882,
+      "operations": 77,
+      "sha256": "31d3c5b8ed704fbf6aa3433882af19f59a1eedcae600bd7021043d704ff6bdd6",
       "stableOperations": 17
     },
     "public/v1/inference.openapi.json": {
-      "bytes": 585160,
-      "operations": 75,
-      "sha256": "3d6bba707d3066eadf0b008476eb0294e576b3eb4f82330870341e0f446b0ca0",
+      "bytes": 602607,
+      "operations": 77,
+      "sha256": "d8bc39bc731506980679f08334489216f8f0f64f19c63c0ab9c96a80b48f0587",
       "stableOperations": 17
     }
   },

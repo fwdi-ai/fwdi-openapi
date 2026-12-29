@@ -77,6 +77,114 @@
         "title": "AdapterSlotAllocation",
         "type": "object"
       },
+      "AnthropicMessageContentBlock": {
+        "additionalProperties": true,
+        "description": "Single Anthropic Messages API content block (`text` or `tool_use`).",
+        "properties": {
+          "id": {
+            "default": null,
+            "nullable": true,
+            "title": "Id",
+            "type": "string"
+          },
+          "input": {
+            "additionalProperties": true,
+            "default": null,
+            "nullable": true,
+            "title": "Input",
+            "type": "object"
+          },
+          "name": {
+            "default": null,
+            "nullable": true,
+            "title": "Name",
+            "type": "string"
+          },
+          "text": {
+            "default": null,
+            "nullable": true,
+            "title": "Text",
+            "type": "string"
+          },
+          "type": {
+            "default": "text",
+            "title": "Type",
+            "type": "string"
+          }
+        },
+        "title": "AnthropicMessageContentBlock",
+        "type": "object"
+      },
+      "AnthropicMessageResponse": {
+        "additionalProperties": true,
+        "description": "Anthropic Messages API compatible response (`POST /v1/messages`).",
+        "properties": {
+          "content": {
+            "items": {
+              "$ref": "#/components/schemas/AnthropicMessageContentBlock"
+            },
+            "title": "Content",
+            "type": "array"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "model": {
+            "title": "Model",
+            "type": "string"
+          },
+          "role": {
+            "default": "assistant",
+            "title": "Role",
+            "type": "string"
+          },
+          "stop_reason": {
+            "default": "end_turn",
+            "nullable": true,
+            "title": "Stop Reason",
+            "type": "string"
+          },
+          "stop_sequence": {
+            "default": null,
+            "nullable": true,
+            "title": "Stop Sequence",
+            "type": "string"
+          },
+          "type": {
+            "default": "message",
+            "title": "Type",
+            "type": "string"
+          },
+          "usage": {
+            "$ref": "#/components/schemas/AnthropicMessageUsage"
+          }
+        },
+        "required": [
+          "id",
+          "model"
+        ],
+        "title": "AnthropicMessageResponse",
+        "type": "object"
+      },
+      "AnthropicMessageUsage": {
+        "additionalProperties": true,
+        "description": "Anthropic Messages API token usage block.",
+        "properties": {
+          "input_tokens": {
+            "default": 0,
+            "title": "Input Tokens",
+            "type": "integer"
+          },
+          "output_tokens": {
+            "default": 0,
+            "title": "Output Tokens",
+            "type": "integer"
+          }
+        },
+        "title": "AnthropicMessageUsage",
+        "type": "object"
+      },
       "BackendCapabilities": {
         "description": "Advertised capability envelope for one pluggable ``TrainingPrimitiveBackend``.",
         "properties": {
@@ -1185,6 +1293,68 @@
           "chunks"
         ],
         "title": "ModelInput",
+        "type": "object"
+      },
+      "OmniRuntimeStatusResponse": {
+        "additionalProperties": true,
+        "description": "Caller-safe OmniScheduler / OmniRouter live operational runtime status.",
+        "properties": {
+          "cas_store_backend": {
+            "default": null,
+            "nullable": true,
+            "title": "Cas Store Backend",
+            "type": "string"
+          },
+          "last_replicas_epoch_id": {
+            "default": null,
+            "nullable": true,
+            "title": "Last Replicas Epoch Id",
+            "type": "string"
+          },
+          "live_supply_sources": {
+            "additionalProperties": true,
+            "default": null,
+            "nullable": true,
+            "title": "Live Supply Sources",
+            "type": "object"
+          },
+          "mode": {
+            "default": "shadow",
+            "title": "Mode",
+            "type": "string"
+          },
+          "offers_count": {
+            "default": null,
+            "nullable": true,
+            "title": "Offers Count",
+            "type": "integer"
+          },
+          "shadow_decisions": {
+            "default": null,
+            "nullable": true,
+            "title": "Shadow Decisions",
+            "type": "integer"
+          },
+          "stuck_releasing_leases": {
+            "default": null,
+            "nullable": true,
+            "title": "Stuck Releasing Leases",
+            "type": "integer"
+          },
+          "supply_epoch_id": {
+            "default": null,
+            "nullable": true,
+            "title": "Supply Epoch Id",
+            "type": "string"
+          },
+          "verified_snapshot_present": {
+            "default": null,
+            "nullable": true,
+            "title": "Verified Snapshot Present",
+            "type": "boolean"
+          }
+        },
+        "title": "OmniRuntimeStatusResponse",
         "type": "object"
       },
       "OpenAIBatchListResponse": {
@@ -6136,6 +6306,170 @@
         "x-fwdi-stability": "stable"
       }
     },
+    "/v1/messages": {
+      "post": {
+        "description": "Anthropic Messages API compatible endpoint (supports Claude Code & Anthropic SDKs, ``).",
+        "operationId": "createAnthropicMessage",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "host",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "Host",
+              "type": "string"
+            }
+          },
+          {
+            "in": "header",
+            "name": "x-amzn-mtls-clientcert-subject",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "X-Amzn-Mtls-Clientcert-Subject",
+              "type": "string"
+            }
+          },
+          {
+            "in": "header",
+            "name": "x-client-cert-present",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "X-Client-Cert-Present",
+              "type": "string"
+            }
+          },
+          {
+            "in": "header",
+            "name": "x-client-cert-chain-verified",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "X-Client-Cert-Chain-Verified",
+              "type": "string"
+            }
+          },
+          {
+            "in": "header",
+            "name": "x-client-cert-sha256-fingerprint",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "X-Client-Cert-Sha256-Fingerprint",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AnthropicMessageResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Anthropic Messages",
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
+        "x-fwdi-idempotency-mode": "not-idempotent",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-scopes": [
+          "inference:invoke"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
     "/v1/models": {
       "get": {
         "operationId": "listModels2",
@@ -7840,6 +8174,170 @@
         "x-fwdi-pagination-mode": "singleton",
         "x-fwdi-scopes": [
           "training:read"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/router/runtime-status": {
+      "get": {
+        "description": "Return strictly caller-safe OmniRouter runtime operational status (zero secrets or internal rates).",
+        "operationId": "getOmniRouterRuntimeStatus",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "host",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "Host",
+              "type": "string"
+            }
+          },
+          {
+            "in": "header",
+            "name": "x-amzn-mtls-clientcert-subject",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "X-Amzn-Mtls-Clientcert-Subject",
+              "type": "string"
+            }
+          },
+          {
+            "in": "header",
+            "name": "x-client-cert-present",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "X-Client-Cert-Present",
+              "type": "string"
+            }
+          },
+          {
+            "in": "header",
+            "name": "x-client-cert-chain-verified",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "X-Client-Cert-Chain-Verified",
+              "type": "string"
+            }
+          },
+          {
+            "in": "header",
+            "name": "x-client-cert-sha256-fingerprint",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "X-Client-Cert-Sha256-Fingerprint",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OmniRuntimeStatusResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Get Omni Router Runtime Status",
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "api.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-pagination-mode": "singleton",
+        "x-fwdi-scopes": [
+          "usage:read"
         ],
         "x-fwdi-stability": "preview"
       }
