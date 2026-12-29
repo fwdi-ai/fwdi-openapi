@@ -16241,6 +16241,11 @@
             "title": "Requirehitlforwrites",
             "type": "boolean"
           },
+          "requireKnownRequesterForApprovals": {
+            "default": false,
+            "title": "Requireknownrequesterforapprovals",
+            "type": "boolean"
+          },
           "screens": {
             "items": {
               "additionalProperties": true,
@@ -16283,6 +16288,75 @@
           "paused"
         ],
         "title": "GridCronToggleBody",
+        "type": "object"
+      },
+      "GridDeleteHostedAppRunResponse": {
+        "description": "Typed deletion receipt returned by `DELETE /v1/agents/apps/{slug}/runs/{run_id}` (``).",
+        "properties": {
+          "channel_events_deleted": {
+            "title": "Channel Events Deleted",
+            "type": "integer"
+          },
+          "deleted": {
+            "title": "Deleted",
+            "type": "boolean"
+          },
+          "deleted_at": {
+            "title": "Deleted At",
+            "type": "string"
+          },
+          "guest_hitl_links_deleted": {
+            "title": "Guest Hitl Links Deleted",
+            "type": "integer"
+          },
+          "hosted_app_approvals_deleted": {
+            "title": "Hosted App Approvals Deleted",
+            "type": "integer"
+          },
+          "hosted_app_runs_deleted": {
+            "title": "Hosted App Runs Deleted",
+            "type": "integer"
+          },
+          "post_purge_remaining_count": {
+            "title": "Post Purge Remaining Count",
+            "type": "integer"
+          },
+          "receipt_sha256": {
+            "title": "Receipt Sha256",
+            "type": "string"
+          },
+          "run_id": {
+            "title": "Run Id",
+            "type": "string"
+          },
+          "slug": {
+            "title": "Slug",
+            "type": "string"
+          },
+          "tenant_id": {
+            "title": "Tenant Id",
+            "type": "string"
+          },
+          "traces_deleted": {
+            "default": 0,
+            "title": "Traces Deleted",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "deleted",
+          "tenant_id",
+          "slug",
+          "run_id",
+          "hosted_app_runs_deleted",
+          "hosted_app_approvals_deleted",
+          "guest_hitl_links_deleted",
+          "channel_events_deleted",
+          "post_purge_remaining_count",
+          "deleted_at",
+          "receipt_sha256"
+        ],
+        "title": "GridDeleteHostedAppRunResponse",
         "type": "object"
       },
       "GridMintGuestHitlLinkBody": {
@@ -28012,6 +28086,34 @@
             "title": "Hostedappslug",
             "type": "string"
           },
+          "hostedAppSyncAttempts": {
+            "default": null,
+            "nullable": true,
+            "title": "Hostedappsyncattempts",
+            "type": "integer"
+          },
+          "hostedAppSyncError": {
+            "default": null,
+            "nullable": true,
+            "title": "Hostedappsyncerror",
+            "type": "string"
+          },
+          "hostedAppSyncStatus": {
+            "default": null,
+            "enum": [
+              "synced",
+              "pending_retry"
+            ],
+            "nullable": true,
+            "title": "Hostedappsyncstatus",
+            "type": "string"
+          },
+          "hostedAppSyncUpdatedAt": {
+            "default": null,
+            "nullable": true,
+            "title": "Hostedappsyncupdatedat",
+            "type": "string"
+          },
           "installationId": {
             "title": "Installationid",
             "type": "string"
@@ -34410,6 +34512,145 @@
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotency-mode": "idempotency-key",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [
+          "agent:run"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/agents/apps/{slug}/runs/{run_id}": {
+      "delete": {
+        "description": "Hard-delete a tenant-owned hosted-app run and linked traces, approvals, guest links, and events (``).",
+        "operationId": "deleteGridHostedAppRun",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "slug",
+            "required": true,
+            "schema": {
+              "maxLength": 63,
+              "minLength": 3,
+              "title": "Slug",
+              "type": "string"
+            }
+          },
+          {
+            "in": "path",
+            "name": "run_id",
+            "required": true,
+            "schema": {
+              "maxLength": 128,
+              "minLength": 2,
+              "title": "Run Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GridDeleteHostedAppRunResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Delete Grid Hosted App Run",
+        "tags": [
+          "agents"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotency-mode": "naturally-idempotent",
         "x-fwdi-idempotent": true,
         "x-fwdi-scopes": [
           "agent:run"
