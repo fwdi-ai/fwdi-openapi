@@ -54,9 +54,16 @@ def main() -> int:
         doc = json.loads(raw.decode("utf-8"))
         if not isinstance(doc, dict) or "paths" not in doc or "openapi" not in doc:
             errors.append(f"Invalid OpenAPI structure in {rel_path}")
+        if rel_path.endswith("-3.0.json") and not str(doc.get("openapi", "")).startswith("3.0."):
+            errors.append(f"Expected OpenAPI 3.0.x in {rel_path}, got {doc.get('openapi')!r}")
 
-    # Scan all public OpenAPI & README files for leaks (conformance suite intentionally contains synthetic redaction test inputs).
-    for candidate in [*sorted((ROOT / "public").rglob("*.json")), ROOT / "README.md"]:
+    # Scan all public & partner OpenAPI and README files for leaks (conformance suite intentionally contains synthetic redaction test inputs).
+    candidates = [
+        *sorted((ROOT / "public").rglob("*.json")),
+        *(sorted((ROOT / "partner").rglob("*.json")) if (ROOT / "partner").is_dir() else []),
+        ROOT / "README.md",
+    ]
+    for candidate in candidates:
         text = candidate.read_text(encoding="utf-8")
         for rule, pat in FORBIDDEN_PATTERNS:
             hits = sorted(set(pat.findall(text)))
@@ -70,8 +77,8 @@ def main() -> int:
                 )
 
     suite = json.loads((ROOT / "conformance/v1/suite.json").read_text(encoding="utf-8"))
-    if not isinstance(suite.get("vectors"), list) or len(suite["vectors"]) < 10:
-        errors.append("conformance/v1/suite.json must define at least 10 vectors")
+    if not isinstance(suite.get("vectors"), list) or len(suite["vectors"]) < 20:
+        errors.append("conformance/v1/suite.json must define at least 20 vectors")
 
     if errors:
         print("Contract verification FAILED:\n  " + "\n  ".join(errors), file=sys.stderr)
