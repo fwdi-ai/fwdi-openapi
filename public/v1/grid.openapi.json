@@ -91077,7 +91077,7 @@
         "security": [
           {
             "ServiceAccountBearer": [
-              "usage:read"
+              "clusters:read"
             ]
           }
         ],
@@ -91090,7 +91090,7 @@
         "x-fwdi-idempotent": false,
         "x-fwdi-pagination-mode": "singleton",
         "x-fwdi-scopes": [
-          "usage:read"
+          "clusters:read"
         ],
         "x-fwdi-stability": "preview"
       }
@@ -91205,7 +91205,7 @@
         "security": [
           {
             "ServiceAccountBearer": [
-              "usage:read"
+              "clusters:read"
             ]
           }
         ],
@@ -91217,7 +91217,7 @@
         "x-fwdi-canonical-host": "bff.fwdi.ai",
         "x-fwdi-idempotent": false,
         "x-fwdi-scopes": [
-          "usage:read"
+          "clusters:read"
         ],
         "x-fwdi-stability": "preview"
       }
@@ -91233,17 +91233,6 @@
             "required": true,
             "schema": {
               "title": "Reservation Id",
-              "type": "string"
-            }
-          },
-          {
-            "description": "Optional client-generated idempotency key (24h deduplication window; payload mismatch returns 409 IDEMPOTENCY_CONFLICT).",
-            "in": "header",
-            "name": "Idempotency-Key",
-            "required": false,
-            "schema": {
-              "maxLength": 256,
-              "minLength": 1,
               "type": "string"
             }
           }
@@ -91353,7 +91342,7 @@
         "security": [
           {
             "ServiceAccountBearer": [
-              "policies:write"
+              "clusters:read"
             ]
           }
         ],
@@ -91363,10 +91352,10 @@
         ],
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
-        "x-fwdi-idempotency-mode": "idempotency-key",
+        "x-fwdi-idempotency-mode": "naturally-idempotent",
         "x-fwdi-idempotent": true,
         "x-fwdi-scopes": [
-          "policies:write"
+          "clusters:read"
         ],
         "x-fwdi-stability": "preview"
       }
