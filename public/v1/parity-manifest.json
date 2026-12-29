@@ -1,1111 +1,6 @@
 {
   "actions": [
     {
-      "action": "DELETE /v1/files/{}",
-      "area": "Files & batch",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [
-          "files delete"
-        ],
-        "pythonSdk": true,
-        "rustCommands": [
-          "files delete"
-        ],
-        "rustSdk": true,
-        "targetRustCommands": [
-          "files delete"
-        ],
-        "typescriptSdk": true
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "removeFile",
-      "otherAddresses": [],
-      "outcome": "done",
-      "regionalOnly": false,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "DELETE /v1/training/sessions/{}",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api deleteTrainingSession"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": true,
-      "live": {
-        "prod": "regional",
-        "test": "regional"
-      },
-      "operationId": "deleteTrainingSession",
-      "otherAddresses": [
-        "DELETE /v1/tinker/clients/{}",
-        "DELETE /v1/training/clients/{}"
-      ],
-      "outcome": "planned",
-      "regionalOnly": true,
-      "service": "gateway-api",
-      "trackingWorkstream": "phase-c-model-factory-cli",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "GET /ready",
-      "area": "Workspace & audit",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api ready"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "ready",
-      "otherAddresses": [
-        "GET /health/ready",
-        "GET /readyz"
-      ],
-      "outcome": "exempt",
-      "reason": "Unauthenticated readiness probe; surfaced through doctor and health checks rather than a resource subcommand.",
-      "regionalOnly": false,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "GET /v1/files",
-      "area": "Files & batch",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [
-          "files list"
-        ],
-        "pythonSdk": true,
-        "rustCommands": [
-          "files list"
-        ],
-        "rustSdk": true,
-        "targetRustCommands": [
-          "files list"
-        ],
-        "typescriptSdk": true
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "listTenantFiles",
-      "otherAddresses": [],
-      "outcome": "done",
-      "regionalOnly": false,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "GET /v1/files/{}",
-      "area": "Files & batch",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [
-          "files get"
-        ],
-        "pythonSdk": true,
-        "rustCommands": [
-          "files get"
-        ],
-        "rustSdk": true,
-        "targetRustCommands": [
-          "files get"
-        ],
-        "typescriptSdk": true
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "retrieveFile",
-      "otherAddresses": [],
-      "outcome": "done",
-      "regionalOnly": false,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "GET /v1/files/{}/content",
-      "area": "Files & batch",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [
-          "files download"
-        ],
-        "pythonSdk": true,
-        "rustCommands": [
-          "files download"
-        ],
-        "rustSdk": true,
-        "targetRustCommands": [
-          "files download"
-        ],
-        "typescriptSdk": true
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "retrieveFileContent",
-      "otherAddresses": [],
-      "outcome": "done",
-      "regionalOnly": false,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "GET /v1/models/{}",
-      "area": "Inference",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api retrieveModel"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "retrieveModel",
-      "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": false,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "GET /v1/openrouter/provider/models",
-      "area": "Inference",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api listProviderModels"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "listProviderModels",
-      "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": false,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "GET /v1/openrouter/provider/regions/{}/models",
-      "area": "Inference",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api listRegionalProviderModels"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "listRegionalProviderModels",
-      "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": false,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "GET /v1/rl/rollouts/pool",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api getRolloutPoolStatus"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "getRolloutPoolStatus",
-      "otherAddresses": [],
-      "outcome": "planned",
-      "regionalOnly": false,
-      "service": "gateway-api",
-      "trackingWorkstream": "phase-c-model-factory-cli",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "GET /v1/rl/rollouts/{}/receipt",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api getRolloutBatchReceipt"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "getRolloutBatchReceipt",
-      "otherAddresses": [],
-      "outcome": "planned",
-      "regionalOnly": false,
-      "service": "gateway-api",
-      "trackingWorkstream": "phase-c-model-factory-cli",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "GET /v1/training/capabilities",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api getTrainingCapabilities"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": true,
-      "live": {
-        "prod": "regional",
-        "test": "regional"
-      },
-      "operationId": "getTrainingCapabilities",
-      "otherAddresses": [
-        "GET /v1/tinker/capabilities"
-      ],
-      "outcome": "planned",
-      "regionalOnly": true,
-      "service": "gateway-api",
-      "trackingWorkstream": "phase-c-model-factory-cli",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "GET /v1/training/futures/{}",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api getTrainingFuture"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": true,
-      "live": {
-        "prod": "regional",
-        "test": "regional"
-      },
-      "operationId": "getTrainingFuture",
-      "otherAddresses": [
-        "GET /v1/tinker/futures/{}"
-      ],
-      "outcome": "planned",
-      "regionalOnly": true,
-      "service": "gateway-api",
-      "trackingWorkstream": "phase-c-model-factory-cli",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "GET /v1/training/sessions",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api listTrainingSessions"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": true,
-      "live": {
-        "prod": "regional",
-        "test": "regional"
-      },
-      "operationId": "listTrainingSessions",
-      "otherAddresses": [
-        "GET /v1/tinker/clients",
-        "GET /v1/training/clients"
-      ],
-      "outcome": "planned",
-      "regionalOnly": true,
-      "service": "gateway-api",
-      "trackingWorkstream": "phase-c-model-factory-cli",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "GET /v1/training/sessions/{}",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api getTrainingSession"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": true,
-      "live": {
-        "prod": "regional",
-        "test": "regional"
-      },
-      "operationId": "getTrainingSession",
-      "otherAddresses": [
-        "GET /v1/tinker/clients/{}",
-        "GET /v1/training/clients/{}"
-      ],
-      "outcome": "planned",
-      "regionalOnly": true,
-      "service": "gateway-api",
-      "trackingWorkstream": "phase-c-model-factory-cli",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "GET /v1/training/sessions/{}/checkpoints",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api listTrainingSessionCheckpoints"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": true,
-      "live": {
-        "prod": "regional",
-        "test": "regional"
-      },
-      "operationId": "listTrainingSessionCheckpoints",
-      "otherAddresses": [
-        "GET /v1/tinker/clients/{}/checkpoints",
-        "GET /v1/training/clients/{}/checkpoints"
-      ],
-      "outcome": "planned",
-      "regionalOnly": true,
-      "service": "gateway-api",
-      "trackingWorkstream": "phase-c-model-factory-cli",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "GET /v1/training/sessions/{}/futures",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api listTrainingSessionFutures"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "regional",
-        "test": "regional"
-      },
-      "operationId": "listTrainingSessionFutures",
-      "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": true,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/chat/completions",
-      "area": "Inference",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": true,
-        "targetRustCommands": [
-          "api chatCompletions"
-        ],
-        "typescriptSdk": true
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "chatCompletions",
-      "otherAddresses": [],
-      "outcome": "done",
-      "regionalOnly": false,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/completions",
-      "area": "Inference",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api createCompletion"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "createCompletion",
-      "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": false,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/embeddings",
-      "area": "Inference",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api createEmbedding"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "createEmbedding",
-      "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": false,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/files",
-      "area": "Files & batch",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [
-          "files upload"
-        ],
-        "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "files upload"
-        ],
-        "typescriptSdk": true
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "uploadFile2",
-      "otherAddresses": [],
-      "outcome": "planned",
-      "regionalOnly": false,
-      "service": "gateway-api",
-      "trackingWorkstream": "phase-c-existing-cli-options",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/openrouter/provider/chat/completions",
-      "area": "Inference",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api providerChatCompletions"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "providerChatCompletions",
-      "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": false,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/openrouter/provider/regions/{}/chat/completions",
-      "area": "Inference",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api regionalProviderChatCompletions"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "regionalProviderChatCompletions",
-      "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": false,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/rerank",
-      "area": "Inference",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api rerankDocuments"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "rerankDocuments",
-      "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": false,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/rl/policy-revisions/{}/sync",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api syncPolicyRevisionToRolloutPool"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "syncPolicyRevisionToRolloutPool",
-      "otherAddresses": [],
-      "outcome": "planned",
-      "regionalOnly": false,
-      "service": "gateway-api",
-      "trackingWorkstream": "phase-c-model-factory-cli",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/rl/rollouts",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api executePinnedRollouts"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "executePinnedRollouts",
-      "otherAddresses": [],
-      "outcome": "planned",
-      "regionalOnly": false,
-      "service": "gateway-api",
-      "trackingWorkstream": "phase-c-model-factory-cli",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/training/futures/{}/cancel",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api cancelTrainingFuture"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": true,
-      "live": {
-        "prod": "regional",
-        "test": "regional"
-      },
-      "operationId": "cancelTrainingFuture",
-      "otherAddresses": [
-        "POST /v1/tinker/futures/{}/cancel"
-      ],
-      "outcome": "planned",
-      "regionalOnly": true,
-      "service": "gateway-api",
-      "trackingWorkstream": "phase-c-model-factory-cli",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/training/sessions",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api createTrainingSession"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": true,
-      "live": {
-        "prod": "regional",
-        "test": "regional"
-      },
-      "operationId": "createTrainingSession",
-      "otherAddresses": [
-        "POST /v1/tinker/clients",
-        "POST /v1/training/clients"
-      ],
-      "outcome": "planned",
-      "regionalOnly": true,
-      "service": "gateway-api",
-      "trackingWorkstream": "phase-c-model-factory-cli",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/training/sessions/{}/forward_backward",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api sessionForwardBackward"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "regional",
-        "test": "regional"
-      },
-      "operationId": "sessionForwardBackward",
-      "otherAddresses": [
-        "POST /v1/tinker/clients/{}/forward_backward",
-        "POST /v1/training/clients/{}/forward_backward"
-      ],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": true,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/training/sessions/{}/load_state",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api sessionLoadState"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "regional",
-        "test": "regional"
-      },
-      "operationId": "sessionLoadState",
-      "otherAddresses": [
-        "POST /v1/tinker/clients/{}/load_state",
-        "POST /v1/training/clients/{}/load_state"
-      ],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": true,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/training/sessions/{}/optim_step",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api sessionOptimStep"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "regional",
-        "test": "regional"
-      },
-      "operationId": "sessionOptimStep",
-      "otherAddresses": [
-        "POST /v1/tinker/clients/{}/optim_step",
-        "POST /v1/training/clients/{}/optim_step"
-      ],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": true,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/training/sessions/{}/park",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api parkTrainingSession"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "regional",
-        "test": "regional"
-      },
-      "operationId": "parkTrainingSession",
-      "otherAddresses": [
-        "POST /v1/tinker/clients/{}/park",
-        "POST /v1/training/clients/{}/park"
-      ],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": true,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/training/sessions/{}/resume",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api resumeTrainingSession"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "regional",
-        "test": "regional"
-      },
-      "operationId": "resumeTrainingSession",
-      "otherAddresses": [
-        "POST /v1/tinker/clients/{}/resume",
-        "POST /v1/training/clients/{}/resume"
-      ],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": true,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/training/sessions/{}/sample",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api sessionSample"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "regional",
-        "test": "regional"
-      },
-      "operationId": "sessionSample",
-      "otherAddresses": [
-        "POST /v1/tinker/clients/{}/sample",
-        "POST /v1/training/clients/{}/sample"
-      ],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": true,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/training/sessions/{}/save_state",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api sessionSaveState"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "regional",
-        "test": "regional"
-      },
-      "operationId": "sessionSaveState",
-      "otherAddresses": [
-        "POST /v1/tinker/clients/{}/save_state",
-        "POST /v1/training/clients/{}/save_state"
-      ],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": true,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/training/sessions/{}/save_weights_for_sampler",
-      "area": "Model Factory",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api sessionSaveWeightsForSampler"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "regional",
-        "test": "regional"
-      },
-      "operationId": "sessionSaveWeightsForSampler",
-      "otherAddresses": [
-        "POST /v1/tinker/clients/{}/save_weights_for_sampler",
-        "POST /v1/training/clients/{}/save_weights_for_sampler"
-      ],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": true,
-      "service": "gateway-api",
-      "whoMayUse": "anyone"
-    },
-    {
       "action": "DELETE /v1/agents/apps/{}/channels/{}",
       "area": "Agents & templates",
       "audience": "public",
@@ -1136,6 +31,35 @@
       "regionalOnly": false,
       "service": "grid-api",
       "trackingWorkstream": "phase-c-agents-cli",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "DELETE /v1/agents/apps/{}/runs/{}",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api deleteGridHostedAppRun"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "deleteGridHostedAppRun",
+      "otherAddresses": [],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": false,
+      "service": "grid-api",
       "whoMayUse": "anyone"
     },
     {
@@ -1768,6 +692,38 @@
       "whoMayUse": "partner"
     },
     {
+      "action": "DELETE /v1/files/{}",
+      "area": "Files & batch",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [
+          "files delete"
+        ],
+        "pythonSdk": true,
+        "rustCommands": [
+          "files delete"
+        ],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "files delete"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "removeFile",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "DELETE /v1/keys/{}",
       "area": "Workspace & audit",
       "audience": "human-only",
@@ -1800,6 +756,104 @@
       "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "DELETE /v1/organizations/{}/service-accounts/{}",
+      "area": "Service accounts & sign-in",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [
+          "pages/service-accounts.vue"
+        ],
+        "pythonCommands": [
+          "service-accounts delete"
+        ],
+        "pythonSdk": true,
+        "rustCommands": [
+          "service-accounts delete"
+        ],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "service-accounts delete"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "deleteServiceAccount",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "identity-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "DELETE /v1/organizations/{}/service-accounts/{}/credentials/{}",
+      "area": "Service accounts & sign-in",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [
+          "pages/service-accounts.vue"
+        ],
+        "pythonCommands": [
+          "service-accounts credentials revoke"
+        ],
+        "pythonSdk": true,
+        "rustCommands": [
+          "service-accounts credentials revoke"
+        ],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "service-accounts credentials revoke"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "revokeServiceAccountCredential",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "identity-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "DELETE /v1/organizations/{}/service-accounts/{}/federation-rules/{}",
+      "area": "Service accounts & sign-in",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [
+          "pages/service-accounts.vue"
+        ],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api deleteServiceAccountFederationRule"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "deleteServiceAccountFederationRule",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "identity-api",
       "whoMayUse": "signed-in-human"
     },
     {
@@ -1989,6 +1043,38 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "DELETE /v1/training/sessions/{}",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api deleteTrainingSession"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": true,
+      "live": {
+        "prod": "regional",
+        "test": "regional"
+      },
+      "operationId": "deleteTrainingSession",
+      "otherAddresses": [
+        "DELETE /v1/tinker/clients/{}",
+        "DELETE /v1/training/clients/{}"
+      ],
+      "outcome": "planned",
+      "regionalOnly": true,
+      "service": "gateway-api",
+      "trackingWorkstream": "phase-c-model-factory-cli",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "DELETE /v1/volumes/{}",
       "area": "Model Factory",
       "audience": "public",
@@ -2020,6 +1106,122 @@
       "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /.well-known/jwks.json",
+      "area": "Service accounts & sign-in",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api getJwks"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getJwks",
+      "otherAddresses": [],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": false,
+      "service": "identity-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /.well-known/oauth-authorization-server",
+      "area": "Service accounts & sign-in",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api getOAuthAuthorizationServerMetadata"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getOAuthAuthorizationServerMetadata",
+      "otherAddresses": [],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": false,
+      "service": "identity-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /.well-known/openid-configuration",
+      "area": "Service accounts & sign-in",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api getOpenIdConfiguration"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getOpenIdConfiguration",
+      "otherAddresses": [],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": false,
+      "service": "identity-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /.well-known/revocations",
+      "area": "Service accounts & sign-in",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api getTokenRevocations"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getTokenRevocations",
+      "otherAddresses": [],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": false,
+      "service": "identity-api",
       "whoMayUse": "anyone"
     },
     {
@@ -2055,6 +1257,38 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "GET /ready",
+      "area": "Workspace & audit",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api ready"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "ready",
+      "otherAddresses": [
+        "GET /health/ready",
+        "GET /readyz"
+      ],
+      "outcome": "exempt",
+      "reason": "Unauthenticated readiness probe; surfaced through doctor and health checks rather than a resource subcommand.",
+      "regionalOnly": false,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "GET /v1/access-control/entitlements/summary",
       "area": "Workspace & audit",
       "audience": "public",
@@ -2085,6 +1319,35 @@
       "regionalOnly": false,
       "service": "grid-api",
       "trackingWorkstream": "phase-c-workspace-cli",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/agents/approvals",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api listGridApprovalInbox"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "listGridApprovalInbox",
+      "otherAddresses": [],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": false,
+      "service": "grid-api",
       "whoMayUse": "anyone"
     },
     {
@@ -6003,6 +5266,102 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "GET /v1/files",
+      "area": "Files & batch",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [
+          "files list"
+        ],
+        "pythonSdk": true,
+        "rustCommands": [
+          "files list"
+        ],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "files list"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "listTenantFiles",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/files/{}",
+      "area": "Files & batch",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [
+          "files get"
+        ],
+        "pythonSdk": true,
+        "rustCommands": [
+          "files get"
+        ],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "files get"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "retrieveFile",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/files/{}/content",
+      "area": "Files & batch",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [
+          "files download"
+        ],
+        "pythonSdk": true,
+        "rustCommands": [
+          "files download"
+        ],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "files download"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "retrieveFileContent",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "GET /v1/governance/policy",
       "area": "Workspace & audit",
       "audience": "public",
@@ -6171,6 +5530,35 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "GET /v1/models/{}",
+      "area": "Inference",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api retrieveModel"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "retrieveModel",
+      "otherAddresses": [],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": false,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "GET /v1/onboarding/status",
       "area": "Workspace & audit",
       "audience": "human-only",
@@ -6202,6 +5590,162 @@
       "regionalOnly": false,
       "service": "grid-api",
       "trackingWorkstream": "phase-c-workspace-cli",
+      "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "GET /v1/openrouter/provider/models",
+      "area": "Inference",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api listProviderModels"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "listProviderModels",
+      "otherAddresses": [],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": false,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/openrouter/provider/regions/{}/models",
+      "area": "Inference",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api listRegionalProviderModels"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "listRegionalProviderModels",
+      "otherAddresses": [],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": false,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/organizations/{}/service-accounts",
+      "area": "Service accounts & sign-in",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [
+          "pages/service-accounts.vue"
+        ],
+        "pythonCommands": [
+          "service-accounts list"
+        ],
+        "pythonSdk": true,
+        "rustCommands": [
+          "service-accounts list"
+        ],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "service-accounts list"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "listServiceAccounts",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "identity-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "GET /v1/organizations/{}/service-accounts/{}",
+      "area": "Service accounts & sign-in",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [
+          "service-accounts get"
+        ],
+        "pythonSdk": true,
+        "rustCommands": [
+          "service-accounts get"
+        ],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "service-accounts get"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getServiceAccount",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "identity-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "GET /v1/organizations/{}/service-accounts/{}/federation-rules",
+      "area": "Service accounts & sign-in",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [
+          "service-accounts federation list"
+        ],
+        "pythonSdk": true,
+        "rustCommands": [
+          "service-accounts federation list"
+        ],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "service-accounts federation list"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "listServiceAccountFederationRules",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "identity-api",
       "whoMayUse": "signed-in-human"
     },
     {
@@ -6419,6 +5963,64 @@
       "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/rl/rollouts/pool",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api getRolloutPoolStatus"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getRolloutPoolStatus",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "gateway-api",
+      "trackingWorkstream": "phase-c-model-factory-cli",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/rl/rollouts/{}/receipt",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api getRolloutBatchReceipt"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getRolloutBatchReceipt",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "gateway-api",
+      "trackingWorkstream": "phase-c-model-factory-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -6783,6 +6385,35 @@
       "regionalOnly": false,
       "service": "grid-api",
       "trackingWorkstream": "phase-c-secops-cli",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/service-accounts/scopes",
+      "area": "Service accounts & sign-in",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api listServiceAccountScopes"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "listServiceAccountScopes",
+      "otherAddresses": [],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": false,
+      "service": "identity-api",
       "whoMayUse": "anyone"
     },
     {
@@ -7619,6 +7250,37 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "GET /v1/training/capabilities",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api getTrainingCapabilities"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": true,
+      "live": {
+        "prod": "regional",
+        "test": "regional"
+      },
+      "operationId": "getTrainingCapabilities",
+      "otherAddresses": [
+        "GET /v1/tinker/capabilities"
+      ],
+      "outcome": "planned",
+      "regionalOnly": true,
+      "service": "gateway-api",
+      "trackingWorkstream": "phase-c-model-factory-cli",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "GET /v1/training/dataset-generations/{}",
       "area": "Model Factory",
       "audience": "public",
@@ -7908,6 +7570,37 @@
       "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
+      "trackingWorkstream": "phase-c-model-factory-cli",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/training/futures/{}",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api getTrainingFuture"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": true,
+      "live": {
+        "prod": "regional",
+        "test": "regional"
+      },
+      "operationId": "getTrainingFuture",
+      "otherAddresses": [
+        "GET /v1/tinker/futures/{}"
+      ],
+      "outcome": "planned",
+      "regionalOnly": true,
+      "service": "gateway-api",
       "trackingWorkstream": "phase-c-model-factory-cli",
       "whoMayUse": "anyone"
     },
@@ -8400,6 +8093,131 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "GET /v1/training/sessions",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api listTrainingSessions"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": true,
+      "live": {
+        "prod": "regional",
+        "test": "regional"
+      },
+      "operationId": "listTrainingSessions",
+      "otherAddresses": [
+        "GET /v1/tinker/clients",
+        "GET /v1/training/clients"
+      ],
+      "outcome": "planned",
+      "regionalOnly": true,
+      "service": "gateway-api",
+      "trackingWorkstream": "phase-c-model-factory-cli",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/training/sessions/{}",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api getTrainingSession"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": true,
+      "live": {
+        "prod": "regional",
+        "test": "regional"
+      },
+      "operationId": "getTrainingSession",
+      "otherAddresses": [
+        "GET /v1/tinker/clients/{}",
+        "GET /v1/training/clients/{}"
+      ],
+      "outcome": "planned",
+      "regionalOnly": true,
+      "service": "gateway-api",
+      "trackingWorkstream": "phase-c-model-factory-cli",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/training/sessions/{}/checkpoints",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api listTrainingSessionCheckpoints"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": true,
+      "live": {
+        "prod": "regional",
+        "test": "regional"
+      },
+      "operationId": "listTrainingSessionCheckpoints",
+      "otherAddresses": [
+        "GET /v1/tinker/clients/{}/checkpoints",
+        "GET /v1/training/clients/{}/checkpoints"
+      ],
+      "outcome": "planned",
+      "regionalOnly": true,
+      "service": "gateway-api",
+      "trackingWorkstream": "phase-c-model-factory-cli",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/training/sessions/{}/futures",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api listTrainingSessionFutures"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "regional",
+        "test": "regional"
+      },
+      "operationId": "listTrainingSessionFutures",
+      "otherAddresses": [],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": true,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "GET /v1/usage",
       "area": "Workspace & audit",
       "audience": "public",
@@ -8859,6 +8677,38 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "PATCH /v1/organizations/{}/service-accounts/{}",
+      "area": "Service accounts & sign-in",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [
+          "service-accounts update"
+        ],
+        "pythonSdk": true,
+        "rustCommands": [
+          "service-accounts update"
+        ],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "service-accounts update"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "updateServiceAccount",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "identity-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
       "action": "PATCH /v1/settings/organization",
       "area": "Workspace & audit",
       "audience": "public",
@@ -8919,6 +8769,35 @@
       "service": "grid-api",
       "trackingWorkstream": "phase-c-model-factory-cli",
       "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/agents/approvals/{}/decide",
+      "area": "Agents & templates",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api decideGridApprovalInboxItem"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "decideGridApprovalInboxItem",
+      "otherAddresses": [],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "signed-in-human"
     },
     {
       "action": "POST /v1/agents/apps",
@@ -10497,6 +10376,35 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "POST /v1/auth/oauth/register",
+      "area": "Service accounts & sign-in",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api registerOAuthClient"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "registerOAuthClient",
+      "otherAddresses": [],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": false,
+      "service": "identity-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "POST /v1/aws-connections/grants",
       "area": "Clusters",
       "audience": "public",
@@ -10764,6 +10672,34 @@
       "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/chat/completions",
+      "area": "Inference",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api chatCompletions"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "chatCompletions",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "gateway-api",
       "whoMayUse": "anyone"
     },
     {
@@ -12258,6 +12194,35 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "POST /v1/completions",
+      "area": "Inference",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api createCompletion"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "createCompletion",
+      "otherAddresses": [],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": false,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "POST /v1/compute/pods",
       "area": "Clusters",
       "audience": "public",
@@ -12472,6 +12437,35 @@
       "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/embeddings",
+      "area": "Inference",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api createEmbedding"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "createEmbedding",
+      "otherAddresses": [],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": false,
+      "service": "gateway-api",
       "whoMayUse": "anyone"
     },
     {
@@ -13200,6 +13194,37 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "POST /v1/files",
+      "area": "Files & batch",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [
+          "files upload"
+        ],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "files upload"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "uploadFile2",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "gateway-api",
+      "trackingWorkstream": "phase-c-existing-cli-options",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "POST /v1/hostd/cert/recover",
       "area": "Workspace & audit",
       "audience": "public",
@@ -13591,6 +13616,35 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "POST /v1/oauth/token",
+      "area": "Service accounts & sign-in",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api exchangeOAuthToken"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "exchangeOAuthToken",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "identity-api",
+      "trackingWorkstream": "phase-c-service-accounts-contract",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "POST /v1/onboarding/complete",
       "area": "Workspace & audit",
       "audience": "human-only",
@@ -13622,6 +13676,263 @@
       "service": "grid-api",
       "trackingWorkstream": "phase-c-workspace-cli",
       "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "POST /v1/openrouter/provider/chat/completions",
+      "area": "Inference",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api providerChatCompletions"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "providerChatCompletions",
+      "otherAddresses": [],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": false,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/openrouter/provider/regions/{}/chat/completions",
+      "area": "Inference",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api regionalProviderChatCompletions"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "regionalProviderChatCompletions",
+      "otherAddresses": [],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": false,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/organizations/{}/service-accounts",
+      "area": "Service accounts & sign-in",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [
+          "pages/service-accounts.vue"
+        ],
+        "pythonCommands": [
+          "service-accounts create"
+        ],
+        "pythonSdk": true,
+        "rustCommands": [
+          "service-accounts create"
+        ],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "service-accounts create"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "createServiceAccount",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "identity-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "POST /v1/organizations/{}/service-accounts/{}/credentials",
+      "area": "Service accounts & sign-in",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [
+          "pages/service-accounts.vue"
+        ],
+        "pythonCommands": [
+          "service-accounts credentials create"
+        ],
+        "pythonSdk": true,
+        "rustCommands": [
+          "service-accounts credentials create"
+        ],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "service-accounts credentials create"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "createServiceAccountCredential",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "identity-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "POST /v1/organizations/{}/service-accounts/{}/disable",
+      "area": "Service accounts & sign-in",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [
+          "pages/service-accounts.vue"
+        ],
+        "pythonCommands": [
+          "service-accounts disable"
+        ],
+        "pythonSdk": true,
+        "rustCommands": [
+          "service-accounts disable"
+        ],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "service-accounts disable"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "disableServiceAccount",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "identity-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "POST /v1/organizations/{}/service-accounts/{}/enable",
+      "area": "Service accounts & sign-in",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [
+          "pages/service-accounts.vue"
+        ],
+        "pythonCommands": [
+          "service-accounts enable"
+        ],
+        "pythonSdk": true,
+        "rustCommands": [
+          "service-accounts enable"
+        ],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "service-accounts enable"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "enableServiceAccount",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "identity-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "POST /v1/organizations/{}/service-accounts/{}/federation-rules",
+      "area": "Service accounts & sign-in",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [
+          "pages/service-accounts.vue"
+        ],
+        "pythonCommands": [
+          "service-accounts federation add"
+        ],
+        "pythonSdk": true,
+        "rustCommands": [
+          "service-accounts federation add"
+        ],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "service-accounts federation add"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "createServiceAccountFederationRule",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "identity-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "POST /v1/rerank",
+      "area": "Inference",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api rerankDocuments"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "rerankDocuments",
+      "otherAddresses": [],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": false,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
     },
     {
       "action": "POST /v1/reseller/allocations",
@@ -13831,6 +14142,64 @@
       "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/rl/policy-revisions/{}/sync",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api syncPolicyRevisionToRolloutPool"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "syncPolicyRevisionToRolloutPool",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "gateway-api",
+      "trackingWorkstream": "phase-c-model-factory-cli",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/rl/rollouts",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api executePinnedRollouts"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "executePinnedRollouts",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "gateway-api",
+      "trackingWorkstream": "phase-c-model-factory-cli",
       "whoMayUse": "anyone"
     },
     {
@@ -15935,6 +16304,37 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "POST /v1/training/futures/{}/cancel",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api cancelTrainingFuture"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": true,
+      "live": {
+        "prod": "regional",
+        "test": "regional"
+      },
+      "operationId": "cancelTrainingFuture",
+      "otherAddresses": [
+        "POST /v1/tinker/futures/{}/cancel"
+      ],
+      "outcome": "planned",
+      "regionalOnly": true,
+      "service": "gateway-api",
+      "trackingWorkstream": "phase-c-model-factory-cli",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "POST /v1/training/generation-runs",
       "area": "Model Factory",
       "audience": "public",
@@ -16535,6 +16935,294 @@
       "regionalOnly": false,
       "service": "grid-api",
       "trackingWorkstream": "phase-c-model-factory-cli",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/training/sessions",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api createTrainingSession"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": true,
+      "live": {
+        "prod": "regional",
+        "test": "regional"
+      },
+      "operationId": "createTrainingSession",
+      "otherAddresses": [
+        "POST /v1/tinker/clients",
+        "POST /v1/training/clients"
+      ],
+      "outcome": "planned",
+      "regionalOnly": true,
+      "service": "gateway-api",
+      "trackingWorkstream": "phase-c-model-factory-cli",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/training/sessions/{}/forward_backward",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api sessionForwardBackward"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "regional",
+        "test": "regional"
+      },
+      "operationId": "sessionForwardBackward",
+      "otherAddresses": [
+        "POST /v1/tinker/clients/{}/forward_backward",
+        "POST /v1/training/clients/{}/forward_backward"
+      ],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": true,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/training/sessions/{}/load_state",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api sessionLoadState"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "regional",
+        "test": "regional"
+      },
+      "operationId": "sessionLoadState",
+      "otherAddresses": [
+        "POST /v1/tinker/clients/{}/load_state",
+        "POST /v1/training/clients/{}/load_state"
+      ],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": true,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/training/sessions/{}/optim_step",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api sessionOptimStep"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "regional",
+        "test": "regional"
+      },
+      "operationId": "sessionOptimStep",
+      "otherAddresses": [
+        "POST /v1/tinker/clients/{}/optim_step",
+        "POST /v1/training/clients/{}/optim_step"
+      ],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": true,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/training/sessions/{}/park",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api parkTrainingSession"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "regional",
+        "test": "regional"
+      },
+      "operationId": "parkTrainingSession",
+      "otherAddresses": [
+        "POST /v1/tinker/clients/{}/park",
+        "POST /v1/training/clients/{}/park"
+      ],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": true,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/training/sessions/{}/resume",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api resumeTrainingSession"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "regional",
+        "test": "regional"
+      },
+      "operationId": "resumeTrainingSession",
+      "otherAddresses": [
+        "POST /v1/tinker/clients/{}/resume",
+        "POST /v1/training/clients/{}/resume"
+      ],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": true,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/training/sessions/{}/sample",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api sessionSample"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "regional",
+        "test": "regional"
+      },
+      "operationId": "sessionSample",
+      "otherAddresses": [
+        "POST /v1/tinker/clients/{}/sample",
+        "POST /v1/training/clients/{}/sample"
+      ],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": true,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/training/sessions/{}/save_state",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api sessionSaveState"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "regional",
+        "test": "regional"
+      },
+      "operationId": "sessionSaveState",
+      "otherAddresses": [
+        "POST /v1/tinker/clients/{}/save_state",
+        "POST /v1/training/clients/{}/save_state"
+      ],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": true,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/training/sessions/{}/save_weights_for_sampler",
+      "area": "Model Factory",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api sessionSaveWeightsForSampler"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "regional",
+        "test": "regional"
+      },
+      "operationId": "sessionSaveWeightsForSampler",
+      "otherAddresses": [
+        "POST /v1/tinker/clients/{}/save_weights_for_sampler",
+        "POST /v1/training/clients/{}/save_weights_for_sampler"
+      ],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
+      "regionalOnly": true,
+      "service": "gateway-api",
       "whoMayUse": "anyone"
     },
     {
@@ -17212,636 +17900,6 @@
       "service": "grid-api",
       "trackingWorkstream": "phase-c-secops-cli",
       "whoMayUse": "anyone"
-    },
-    {
-      "action": "DELETE /v1/agents/apps/{}/runs/{}",
-      "area": "Agents & templates",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api deleteGridHostedAppRun"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "deleteGridHostedAppRun",
-      "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": false,
-      "service": "grid-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "DELETE /v1/organizations/{}/service-accounts/{}",
-      "area": "Service accounts & sign-in",
-      "audience": "human-only",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [
-          "pages/service-accounts.vue"
-        ],
-        "pythonCommands": [
-          "service-accounts delete"
-        ],
-        "pythonSdk": true,
-        "rustCommands": [
-          "service-accounts delete"
-        ],
-        "rustSdk": true,
-        "targetRustCommands": [
-          "service-accounts delete"
-        ],
-        "typescriptSdk": true
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "deleteServiceAccount",
-      "otherAddresses": [],
-      "outcome": "done",
-      "regionalOnly": false,
-      "service": "identity-api",
-      "whoMayUse": "signed-in-human"
-    },
-    {
-      "action": "DELETE /v1/organizations/{}/service-accounts/{}/credentials/{}",
-      "area": "Service accounts & sign-in",
-      "audience": "human-only",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [
-          "pages/service-accounts.vue"
-        ],
-        "pythonCommands": [
-          "service-accounts credentials revoke"
-        ],
-        "pythonSdk": true,
-        "rustCommands": [
-          "service-accounts credentials revoke"
-        ],
-        "rustSdk": true,
-        "targetRustCommands": [
-          "service-accounts credentials revoke"
-        ],
-        "typescriptSdk": true
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "revokeServiceAccountCredential",
-      "otherAddresses": [],
-      "outcome": "done",
-      "regionalOnly": false,
-      "service": "identity-api",
-      "whoMayUse": "signed-in-human"
-    },
-    {
-      "action": "DELETE /v1/organizations/{}/service-accounts/{}/federation-rules/{}",
-      "area": "Service accounts & sign-in",
-      "audience": "human-only",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [
-          "pages/service-accounts.vue"
-        ],
-        "pythonCommands": [],
-        "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": true,
-        "targetRustCommands": [
-          "api deleteServiceAccountFederationRule"
-        ],
-        "typescriptSdk": true
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "deleteServiceAccountFederationRule",
-      "otherAddresses": [],
-      "outcome": "done",
-      "regionalOnly": false,
-      "service": "identity-api",
-      "whoMayUse": "signed-in-human"
-    },
-    {
-      "action": "GET /.well-known/jwks.json",
-      "area": "Service accounts & sign-in",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api getJwks"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "getJwks",
-      "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": false,
-      "service": "identity-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "GET /.well-known/oauth-authorization-server",
-      "area": "Service accounts & sign-in",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api getOAuthAuthorizationServerMetadata"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "getOAuthAuthorizationServerMetadata",
-      "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": false,
-      "service": "identity-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "GET /.well-known/openid-configuration",
-      "area": "Service accounts & sign-in",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api getOpenIdConfiguration"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "getOpenIdConfiguration",
-      "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": false,
-      "service": "identity-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "GET /.well-known/revocations",
-      "area": "Service accounts & sign-in",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api getTokenRevocations"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "getTokenRevocations",
-      "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": false,
-      "service": "identity-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "GET /v1/organizations/{}/service-accounts",
-      "area": "Service accounts & sign-in",
-      "audience": "human-only",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [
-          "pages/service-accounts.vue"
-        ],
-        "pythonCommands": [
-          "service-accounts list"
-        ],
-        "pythonSdk": true,
-        "rustCommands": [
-          "service-accounts list"
-        ],
-        "rustSdk": true,
-        "targetRustCommands": [
-          "service-accounts list"
-        ],
-        "typescriptSdk": true
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "listServiceAccounts",
-      "otherAddresses": [],
-      "outcome": "done",
-      "regionalOnly": false,
-      "service": "identity-api",
-      "whoMayUse": "signed-in-human"
-    },
-    {
-      "action": "GET /v1/organizations/{}/service-accounts/{}",
-      "area": "Service accounts & sign-in",
-      "audience": "human-only",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [
-          "service-accounts get"
-        ],
-        "pythonSdk": true,
-        "rustCommands": [
-          "service-accounts get"
-        ],
-        "rustSdk": true,
-        "targetRustCommands": [
-          "service-accounts get"
-        ],
-        "typescriptSdk": true
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "getServiceAccount",
-      "otherAddresses": [],
-      "outcome": "done",
-      "regionalOnly": false,
-      "service": "identity-api",
-      "whoMayUse": "signed-in-human"
-    },
-    {
-      "action": "GET /v1/organizations/{}/service-accounts/{}/federation-rules",
-      "area": "Service accounts & sign-in",
-      "audience": "human-only",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [
-          "service-accounts federation list"
-        ],
-        "pythonSdk": true,
-        "rustCommands": [
-          "service-accounts federation list"
-        ],
-        "rustSdk": true,
-        "targetRustCommands": [
-          "service-accounts federation list"
-        ],
-        "typescriptSdk": true
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "listServiceAccountFederationRules",
-      "otherAddresses": [],
-      "outcome": "done",
-      "regionalOnly": false,
-      "service": "identity-api",
-      "whoMayUse": "signed-in-human"
-    },
-    {
-      "action": "GET /v1/service-accounts/scopes",
-      "area": "Service accounts & sign-in",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api listServiceAccountScopes"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "listServiceAccountScopes",
-      "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": false,
-      "service": "identity-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "PATCH /v1/organizations/{}/service-accounts/{}",
-      "area": "Service accounts & sign-in",
-      "audience": "human-only",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [
-          "service-accounts update"
-        ],
-        "pythonSdk": true,
-        "rustCommands": [
-          "service-accounts update"
-        ],
-        "rustSdk": true,
-        "targetRustCommands": [
-          "service-accounts update"
-        ],
-        "typescriptSdk": true
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "updateServiceAccount",
-      "otherAddresses": [],
-      "outcome": "done",
-      "regionalOnly": false,
-      "service": "identity-api",
-      "whoMayUse": "signed-in-human"
-    },
-    {
-      "action": "POST /v1/auth/oauth/register",
-      "area": "Service accounts & sign-in",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": false,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api registerOAuthClient"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": false,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "registerOAuthClient",
-      "otherAddresses": [],
-      "outcome": "exempt",
-      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
-      "regionalOnly": false,
-      "service": "identity-api",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/oauth/token",
-      "area": "Service accounts & sign-in",
-      "audience": "public",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [],
-        "pythonCommands": [],
-        "pythonSdk": true,
-        "rustCommands": [],
-        "rustSdk": false,
-        "targetRustCommands": [
-          "api exchangeOAuthToken"
-        ],
-        "typescriptSdk": false
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "exchangeOAuthToken",
-      "otherAddresses": [],
-      "outcome": "planned",
-      "regionalOnly": false,
-      "service": "identity-api",
-      "trackingWorkstream": "phase-c-service-accounts-contract",
-      "whoMayUse": "anyone"
-    },
-    {
-      "action": "POST /v1/organizations/{}/service-accounts",
-      "area": "Service accounts & sign-in",
-      "audience": "human-only",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [
-          "pages/service-accounts.vue"
-        ],
-        "pythonCommands": [
-          "service-accounts create"
-        ],
-        "pythonSdk": true,
-        "rustCommands": [
-          "service-accounts create"
-        ],
-        "rustSdk": true,
-        "targetRustCommands": [
-          "service-accounts create"
-        ],
-        "typescriptSdk": true
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "createServiceAccount",
-      "otherAddresses": [],
-      "outcome": "done",
-      "regionalOnly": false,
-      "service": "identity-api",
-      "whoMayUse": "signed-in-human"
-    },
-    {
-      "action": "POST /v1/organizations/{}/service-accounts/{}/credentials",
-      "area": "Service accounts & sign-in",
-      "audience": "human-only",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [
-          "pages/service-accounts.vue"
-        ],
-        "pythonCommands": [
-          "service-accounts credentials create"
-        ],
-        "pythonSdk": true,
-        "rustCommands": [
-          "service-accounts credentials create"
-        ],
-        "rustSdk": true,
-        "targetRustCommands": [
-          "service-accounts credentials create"
-        ],
-        "typescriptSdk": true
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "createServiceAccountCredential",
-      "otherAddresses": [],
-      "outcome": "done",
-      "regionalOnly": false,
-      "service": "identity-api",
-      "whoMayUse": "signed-in-human"
-    },
-    {
-      "action": "POST /v1/organizations/{}/service-accounts/{}/disable",
-      "area": "Service accounts & sign-in",
-      "audience": "human-only",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [
-          "pages/service-accounts.vue"
-        ],
-        "pythonCommands": [
-          "service-accounts disable"
-        ],
-        "pythonSdk": true,
-        "rustCommands": [
-          "service-accounts disable"
-        ],
-        "rustSdk": true,
-        "targetRustCommands": [
-          "service-accounts disable"
-        ],
-        "typescriptSdk": true
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "disableServiceAccount",
-      "otherAddresses": [],
-      "outcome": "done",
-      "regionalOnly": false,
-      "service": "identity-api",
-      "whoMayUse": "signed-in-human"
-    },
-    {
-      "action": "POST /v1/organizations/{}/service-accounts/{}/enable",
-      "area": "Service accounts & sign-in",
-      "audience": "human-only",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [
-          "pages/service-accounts.vue"
-        ],
-        "pythonCommands": [
-          "service-accounts enable"
-        ],
-        "pythonSdk": true,
-        "rustCommands": [
-          "service-accounts enable"
-        ],
-        "rustSdk": true,
-        "targetRustCommands": [
-          "service-accounts enable"
-        ],
-        "typescriptSdk": true
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "enableServiceAccount",
-      "otherAddresses": [],
-      "outcome": "done",
-      "regionalOnly": false,
-      "service": "identity-api",
-      "whoMayUse": "signed-in-human"
-    },
-    {
-      "action": "POST /v1/organizations/{}/service-accounts/{}/federation-rules",
-      "area": "Service accounts & sign-in",
-      "audience": "human-only",
-      "clients": {
-        "consoleLibraryOnly": false,
-        "consoleScreens": [
-          "pages/service-accounts.vue"
-        ],
-        "pythonCommands": [
-          "service-accounts federation add"
-        ],
-        "pythonSdk": true,
-        "rustCommands": [
-          "service-accounts federation add"
-        ],
-        "rustSdk": true,
-        "targetRustCommands": [
-          "service-accounts federation add"
-        ],
-        "typescriptSdk": true
-      },
-      "inScope": true,
-      "live": {
-        "prod": "unprobed",
-        "test": "unprobed"
-      },
-      "operationId": "createServiceAccountFederationRule",
-      "otherAddresses": [],
-      "outcome": "done",
-      "regionalOnly": false,
-      "service": "identity-api",
-      "whoMayUse": "signed-in-human"
     }
   ],
   "contractVersion": "1.0.0-alpha.1",
@@ -25279,187 +25337,187 @@
   ],
   "schemaVersion": 1,
   "summary": {
-    "totalCanonicalActions": 560,
-    "inScopeActions": 487,
     "actionsByOutcome": {
       "done": 119,
-      "planned": 368,
-      "exempt": 73,
-      "dropped": 0
-    },
-    "inScopeCoverage": {
-      "python": 408,
-      "console": 335,
-      "typescript": 148,
-      "rust": 301,
-      "allThreeSdks": 129
-    },
-    "liveReachability": {
-      "testAnswers": 0,
-      "testRegional": 17,
-      "testMissing": 0,
-      "testUnprobed": 543,
-      "prodAnswers": 0,
-      "prodRegional": 17,
-      "prodMissing": 0,
-      "prodUnprobed": 543
-    },
-    "pythonCommands": {
-      "total": 442,
-      "inRustCli": 126,
-      "done": 95,
-      "planned": 330,
-      "exempt": 17,
       "dropped": 0,
-      "rustParityPct": 28.5
+      "exempt": 75,
+      "planned": 368
     },
-    "unmappedClientCalls": 19,
     "byArea": {
       "Agents & templates": {
-        "totalActions": 120,
-        "inScope": 109,
-        "python": 89,
         "console": 91,
-        "typescript": 16,
-        "rust": 54,
         "done": 14,
+        "dropped": 0,
+        "exempt": 13,
+        "inScope": 109,
         "planned": 95,
-        "exempt": 11,
-        "dropped": 0
+        "python": 89,
+        "rust": 54,
+        "totalActions": 122,
+        "typescript": 16
       },
       "Clusters": {
-        "totalActions": 128,
-        "inScope": 119,
-        "python": 109,
         "console": 70,
-        "typescript": 42,
-        "rust": 94,
         "done": 36,
-        "planned": 83,
+        "dropped": 0,
         "exempt": 9,
-        "dropped": 0
+        "inScope": 119,
+        "planned": 83,
+        "python": 109,
+        "rust": 94,
+        "totalActions": 128,
+        "typescript": 42
       },
       "Deployments": {
-        "totalActions": 6,
-        "inScope": 6,
-        "python": 5,
         "console": 6,
-        "typescript": 6,
-        "rust": 6,
         "done": 5,
-        "planned": 1,
+        "dropped": 0,
         "exempt": 0,
-        "dropped": 0
+        "inScope": 6,
+        "planned": 1,
+        "python": 5,
+        "rust": 6,
+        "totalActions": 6,
+        "typescript": 6
       },
       "Files & batch": {
-        "totalActions": 13,
-        "inScope": 13,
-        "python": 9,
         "console": 4,
-        "typescript": 12,
-        "rust": 8,
         "done": 7,
-        "planned": 6,
+        "dropped": 0,
         "exempt": 0,
-        "dropped": 0
+        "inScope": 13,
+        "planned": 6,
+        "python": 9,
+        "rust": 8,
+        "totalActions": 13,
+        "typescript": 12
       },
       "Inference": {
-        "totalActions": 11,
-        "inScope": 3,
-        "python": 2,
         "console": 2,
-        "typescript": 2,
-        "rust": 2,
         "done": 2,
-        "planned": 1,
+        "dropped": 0,
         "exempt": 8,
-        "dropped": 0
+        "inScope": 3,
+        "planned": 1,
+        "python": 2,
+        "rust": 2,
+        "totalActions": 11,
+        "typescript": 2
       },
       "Marketplace, yield & reseller": {
-        "totalActions": 45,
-        "inScope": 39,
-        "python": 25,
         "console": 28,
-        "typescript": 0,
-        "rust": 30,
         "done": 0,
-        "planned": 39,
+        "dropped": 0,
         "exempt": 6,
-        "dropped": 0
+        "inScope": 39,
+        "planned": 39,
+        "python": 25,
+        "rust": 30,
+        "totalActions": 45,
+        "typescript": 0
       },
       "Model Factory": {
-        "totalActions": 118,
-        "inScope": 101,
-        "python": 89,
         "console": 67,
-        "typescript": 24,
-        "rust": 32,
         "done": 13,
-        "planned": 88,
+        "dropped": 0,
         "exempt": 17,
-        "dropped": 0
+        "inScope": 101,
+        "planned": 88,
+        "python": 89,
+        "rust": 32,
+        "totalActions": 118,
+        "typescript": 24
       },
       "On-demand compute": {
-        "totalActions": 5,
-        "inScope": 5,
-        "python": 5,
         "console": 3,
-        "typescript": 5,
-        "rust": 4,
         "done": 4,
-        "planned": 1,
+        "dropped": 0,
         "exempt": 0,
-        "dropped": 0
+        "inScope": 5,
+        "planned": 1,
+        "python": 5,
+        "rust": 4,
+        "totalActions": 5,
+        "typescript": 5
       },
       "Sandboxes & tunnels": {
-        "totalActions": 17,
-        "inScope": 17,
-        "python": 16,
         "console": 15,
-        "typescript": 7,
-        "rust": 10,
         "done": 6,
-        "planned": 11,
+        "dropped": 0,
         "exempt": 0,
-        "dropped": 0
+        "inScope": 17,
+        "planned": 11,
+        "python": 16,
+        "rust": 10,
+        "totalActions": 17,
+        "typescript": 7
       },
       "SecOps": {
-        "totalActions": 21,
-        "inScope": 18,
-        "python": 4,
         "console": 13,
-        "typescript": 0,
-        "rust": 15,
         "done": 0,
-        "planned": 18,
+        "dropped": 0,
         "exempt": 3,
-        "dropped": 0
+        "inScope": 18,
+        "planned": 18,
+        "python": 4,
+        "rust": 15,
+        "totalActions": 21,
+        "typescript": 0
       },
       "Service accounts & sign-in": {
-        "totalActions": 19,
-        "inScope": 13,
-        "python": 13,
         "console": 9,
-        "typescript": 12,
-        "rust": 12,
         "done": 12,
-        "planned": 1,
+        "dropped": 0,
         "exempt": 6,
-        "dropped": 0
+        "inScope": 13,
+        "planned": 1,
+        "python": 13,
+        "rust": 12,
+        "totalActions": 19,
+        "typescript": 12
       },
       "Workspace & audit": {
-        "totalActions": 57,
-        "inScope": 44,
-        "python": 42,
         "console": 27,
-        "typescript": 22,
-        "rust": 34,
         "done": 20,
-        "planned": 24,
+        "dropped": 0,
         "exempt": 13,
-        "dropped": 0
+        "inScope": 44,
+        "planned": 24,
+        "python": 42,
+        "rust": 34,
+        "totalActions": 57,
+        "typescript": 22
       }
-    }
+    },
+    "inScopeActions": 487,
+    "inScopeCoverage": {
+      "allThreeSdks": 129,
+      "console": 335,
+      "python": 408,
+      "rust": 301,
+      "typescript": 148
+    },
+    "liveReachability": {
+      "prodAnswers": 0,
+      "prodMissing": 0,
+      "prodRegional": 17,
+      "prodUnprobed": 545,
+      "testAnswers": 0,
+      "testMissing": 0,
+      "testRegional": 17,
+      "testUnprobed": 545
+    },
+    "pythonCommands": {
+      "done": 95,
+      "dropped": 0,
+      "exempt": 17,
+      "inRustCli": 126,
+      "planned": 330,
+      "rustParityPct": 28.5,
+      "total": 442
+    },
+    "totalCanonicalActions": 562,
+    "unmappedClientCalls": 19
   },
   "unmappedClientCalls": [
     {

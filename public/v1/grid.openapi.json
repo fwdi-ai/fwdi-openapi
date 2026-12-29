@@ -2244,6 +2244,375 @@
         "title": "AiFleetTelemetryIngestRequest",
         "type": "object"
       },
+      "ApprovalInboxDecideRequest": {
+        "description": "Decision request payload for ``POST /v1/agents/approvals/{approval_id}/decide``.",
+        "properties": {
+          "additionalAcu": {
+            "default": 0.0,
+            "maximum": 10000.0,
+            "minimum": 0.0,
+            "title": "Additionalacu",
+            "type": "number"
+          },
+          "decision": {
+            "enum": [
+              "approve",
+              "reject"
+            ],
+            "title": "Decision",
+            "type": "string"
+          },
+          "formData": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Formdata"
+          },
+          "notes": {
+            "anyOf": [
+              {
+                "maxLength": 2000,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Notes"
+          }
+        },
+        "required": [
+          "decision"
+        ],
+        "title": "ApprovalInboxDecideRequest",
+        "type": "object"
+      },
+      "ApprovalInboxDecisionResult": {
+        "description": "Unified decision response returned after routing an approval decision to its owner.",
+        "properties": {
+          "approval": {
+            "$ref": "#/components/schemas/ApprovalInboxItem"
+          },
+          "approval_receipt": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Approval Receipt"
+          },
+          "resumed_run": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Resumed Run"
+          }
+        },
+        "required": [
+          "approval"
+        ],
+        "title": "ApprovalInboxDecisionResult",
+        "type": "object"
+      },
+      "ApprovalInboxItem": {
+        "description": "Canonical tenant-scoped approval record aggregated across hosted apps, workflows, and direct runs.",
+        "properties": {
+          "action_summary": {
+            "title": "Action Summary",
+            "type": "string"
+          },
+          "allowed_approver_group_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Allowed Approver Group Ids",
+            "type": "array"
+          },
+          "allowed_approver_roles": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Allowed Approver Roles",
+            "type": "array"
+          },
+          "allowed_approver_user_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Allowed Approver User Ids",
+            "type": "array"
+          },
+          "approval_id": {
+            "title": "Approval Id",
+            "type": "string"
+          },
+          "artifact_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Artifact Id"
+          },
+          "artifact_kind": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Artifact Kind"
+          },
+          "created_at": {
+            "title": "Created At",
+            "type": "string"
+          },
+          "decided_at": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Decided At"
+          },
+          "decided_by": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Decided By"
+          },
+          "decided_via": {
+            "anyOf": [
+              {
+                "enum": [
+                  "operator",
+                  "guest_hitl",
+                  "slack",
+                  "teams"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Decided Via"
+          },
+          "decision_notes": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Decision Notes"
+          },
+          "exclude_initiator": {
+            "default": true,
+            "title": "Exclude Initiator",
+            "type": "boolean"
+          },
+          "initiator_id": {
+            "default": "operator",
+            "title": "Initiator Id",
+            "type": "string"
+          },
+          "interrupt_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Interrupt Id"
+          },
+          "node_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Node Id"
+          },
+          "reason": {
+            "title": "Reason",
+            "type": "string"
+          },
+          "requested_payload": {
+            "additionalProperties": true,
+            "title": "Requested Payload",
+            "type": "object"
+          },
+          "resumed_output": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Resumed Output"
+          },
+          "run_id": {
+            "title": "Run Id",
+            "type": "string"
+          },
+          "slug": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Slug"
+          },
+          "source_kind": {
+            "enum": [
+              "hosted_app",
+              "workflow",
+              "direct_run"
+            ],
+            "title": "Source Kind",
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "pending",
+              "processing",
+              "approved",
+              "rejected"
+            ],
+            "title": "Status",
+            "type": "string"
+          },
+          "tenant_id": {
+            "title": "Tenant Id",
+            "type": "string"
+          },
+          "thread_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Thread Id"
+          },
+          "title": {
+            "title": "Title",
+            "type": "string"
+          },
+          "tool_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Tool Name"
+          },
+          "trace_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Trace Id"
+          }
+        },
+        "required": [
+          "approval_id",
+          "tenant_id",
+          "source_kind",
+          "status",
+          "run_id",
+          "title",
+          "reason",
+          "action_summary"
+        ],
+        "title": "ApprovalInboxItem",
+        "type": "object"
+      },
+      "ApprovalInboxPage": {
+        "description": "Cursor-paginated response for ``GET /v1/agents/approvals``.",
+        "properties": {
+          "has_more": {
+            "default": false,
+            "title": "Has More",
+            "type": "boolean"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/ApprovalInboxItem"
+            },
+            "title": "Items",
+            "type": "array"
+          },
+          "next_cursor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Next Cursor"
+          },
+          "total_count": {
+            "default": 0,
+            "title": "Total Count",
+            "type": "integer"
+          }
+        },
+        "title": "ApprovalInboxPage",
+        "type": "object"
+      },
       "ApprovePlan": {
         "additionalProperties": false,
         "properties": {
@@ -9508,6 +9877,22 @@
       "CommitVaultFileBody": {
         "description": "Commit an uploaded Vault file and trigger durable 1024-d vector indexing .",
         "properties": {
+          "allowedGroupIds": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 128,
+            "title": "Allowedgroupids",
+            "type": "array"
+          },
+          "allowedUserIds": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 256,
+            "title": "Alloweduserids",
+            "type": "array"
+          },
           "content": {
             "anyOf": [
               {
@@ -12782,13 +13167,46 @@
             ],
             "title": "Accesskeyid"
           },
+          "allowedGroupIds": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 128,
+            "title": "Allowedgroupids",
+            "type": "array"
+          },
+          "allowedUserIds": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 256,
+            "title": "Alloweduserids",
+            "type": "array"
+          },
+          "authMode": {
+            "anyOf": [
+              {
+                "enum": [
+                  "capability_token",
+                  "bearer"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Authmode"
+          },
           "authType": {
             "anyOf": [
               {
                 "enum": [
                   "project_iam",
                   "iam_role",
-                  "access_key"
+                  "access_key",
+                  "capability_token",
+                  "bearer"
                 ],
                 "type": "string"
               },
@@ -12844,6 +13262,45 @@
               }
             ],
             "title": "Endpointurl"
+          },
+          "externalVaultBearerToken": {
+            "anyOf": [
+              {
+                "maxLength": 4096,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Externalvaultbearertoken"
+          },
+          "externalVaultPack": {
+            "default": "vaults-knowledge",
+            "maxLength": 128,
+            "title": "Externalvaultpack",
+            "type": "string"
+          },
+          "externalVaultProtocol": {
+            "default": "mcp",
+            "enum": [
+              "mcp",
+              "http"
+            ],
+            "title": "Externalvaultprotocol",
+            "type": "string"
+          },
+          "externalVaultUrl": {
+            "anyOf": [
+              {
+                "maxLength": 2048,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Externalvaulturl"
           },
           "kmsKeyArn": {
             "anyOf": [
@@ -12944,7 +13401,8 @@
             "default": "project_scoped_s3",
             "enum": [
               "project_scoped_s3",
-              "remote_s3"
+              "remote_s3",
+              "external_vault"
             ],
             "title": "Storagemode",
             "type": "string"
@@ -18031,6 +18489,23 @@
       "DryRunTemplateRequest": {
         "description": "Request payload for `POST /v1/templates/{id}:dry-run`.",
         "properties": {
+          "approverBindings": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Approverbindings"
+          },
+          "autoProvisionVault": {
+            "default": false,
+            "title": "Autoprovisionvault",
+            "type": "boolean"
+          },
           "backofficeOverlayOverrides": {
             "anyOf": [
               {
@@ -18184,6 +18659,18 @@
               }
             ],
             "title": "Secopsoverrides"
+          },
+          "vaultName": {
+            "anyOf": [
+              {
+                "maxLength": 120,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Vaultname"
           },
           "version": {
             "anyOf": [
@@ -18425,6 +18912,18 @@
             ],
             "default": null,
             "title": "Mergeditsmsreoverlay"
+          },
+          "provisionedVaultId": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Provisionedvaultid"
           },
           "recommendedComputeProfile": {
             "default": "shared_pro",
@@ -22134,6 +22633,7 @@
             "enum": [
               "embed_widget",
               "slack",
+              "teams",
               "whatsapp",
               "email",
               "webhook",
@@ -25374,6 +25874,23 @@
       "InstantiateTemplateRequest": {
         "description": "Request payload for `POST /v1/templates/{id}:instantiate`.",
         "properties": {
+          "approverBindings": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Approverbindings"
+          },
+          "autoProvisionVault": {
+            "default": false,
+            "title": "Autoprovisionvault",
+            "type": "boolean"
+          },
           "backofficeOverlayOverrides": {
             "anyOf": [
               {
@@ -25566,6 +26083,18 @@
               }
             ],
             "title": "Targetinstanceid"
+          },
+          "vaultName": {
+            "anyOf": [
+              {
+                "maxLength": 120,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Vaultname"
           },
           "version": {
             "anyOf": [
@@ -30942,7 +31471,8 @@
             "default": "hybrid_rrf",
             "enum": [
               "hybrid_rrf",
-              "lexical_preview_fallback"
+              "lexical_preview_fallback",
+              "external_vault_zero_copy"
             ],
             "title": "Retrieval Mode",
             "type": "string"
@@ -36792,6 +37322,18 @@
             "title": "Materializedirdigest",
             "type": "string"
           },
+          "provisionedVaultId": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Provisionedvaultid"
+          },
           "reimaginerEngagementId": {
             "anyOf": [
               {
@@ -39778,13 +40320,60 @@
             ],
             "title": "Accesskeyid"
           },
+          "allowedGroupIds": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "maxItems": 128,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Allowedgroupids"
+          },
+          "allowedUserIds": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "maxItems": 256,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Alloweduserids"
+          },
+          "authMode": {
+            "anyOf": [
+              {
+                "enum": [
+                  "capability_token",
+                  "bearer"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Authmode"
+          },
           "authType": {
             "anyOf": [
               {
                 "enum": [
                   "project_iam",
                   "iam_role",
-                  "access_key"
+                  "access_key",
+                  "capability_token",
+                  "bearer"
                 ],
                 "type": "string"
               },
@@ -39828,6 +40417,30 @@
               }
             ],
             "title": "Endpointurl"
+          },
+          "externalVaultBearerToken": {
+            "anyOf": [
+              {
+                "maxLength": 4096,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Externalvaultbearertoken"
+          },
+          "externalVaultUrl": {
+            "anyOf": [
+              {
+                "maxLength": 2048,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Externalvaulturl"
           },
           "kmsKeyArn": {
             "anyOf": [
@@ -42901,6 +43514,363 @@
         "x-fwdi-stability": "stable"
       }
     },
+    "/v1/agents/approvals": {
+      "get": {
+        "description": "List unified org approvals across hosted apps, workflows, and direct runs.",
+        "operationId": "listGridApprovalInbox",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "status",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "pending",
+                    "processing",
+                    "approved",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Status"
+            }
+          },
+          {
+            "in": "query",
+            "name": "source_kind",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "hosted_app",
+                    "workflow",
+                    "direct_run"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Source Kind"
+            }
+          },
+          {
+            "in": "query",
+            "name": "slug",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "maxLength": 63,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Slug"
+            }
+          },
+          {
+            "in": "query",
+            "name": "cursor",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "maxLength": 512,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Cursor"
+            }
+          },
+          {
+            "in": "query",
+            "name": "limit",
+            "required": false,
+            "schema": {
+              "default": 50,
+              "maximum": 200,
+              "minimum": 1,
+              "title": "Limit",
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApprovalInboxPage"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": [
+              "agent:read"
+            ]
+          }
+        ],
+        "summary": "List Grid Approval Inbox",
+        "tags": [
+          "agents"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-pagination-mode": "singleton",
+        "x-fwdi-scopes": [
+          "agent:read"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/agents/approvals/{approval_id}/decide": {
+      "post": {
+        "description": "Approve or reject any tenant approval from the unified org inbox.",
+        "operationId": "decideGridApprovalInboxItem",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "approval_id",
+            "required": true,
+            "schema": {
+              "maxLength": 200,
+              "minLength": 2,
+              "title": "Approval Id",
+              "type": "string"
+            }
+          },
+          {
+            "description": "Optional client-generated idempotency key (24h deduplication window; payload mismatch returns 409 IDEMPOTENCY_CONFLICT).",
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": false,
+            "schema": {
+              "maxLength": 256,
+              "minLength": 1,
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ApprovalInboxDecideRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApprovalInboxDecisionResult"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "HumanUserBearer": []
+          }
+        ],
+        "summary": "Decide Grid Approval Inbox Item",
+        "tags": [
+          "agents"
+        ],
+        "x-fwdi-audience": "human-only",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-human-only": true,
+        "x-fwdi-idempotency-mode": "idempotency-key",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [],
+        "x-fwdi-stability": "preview"
+      }
+    },
     "/v1/agents/apps": {
       "get": {
         "description": "List tenant-owned Stage-03 hosted apps.",
@@ -44102,6 +45072,7 @@
               "enum": [
                 "embed_widget",
                 "slack",
+                "teams",
                 "whatsapp",
                 "email",
                 "webhook",
