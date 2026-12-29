@@ -51925,7 +51925,11 @@
         "x-fwdi-scopes": [
           "agent:read"
         ],
-        "x-fwdi-stability": "preview"
+        "x-fwdi-stability": "preview",
+        "x-fwdi-streaming": {
+          "contentType": "text/event-stream",
+          "mode": "sse"
+        }
       }
     },
     "/v1/agents/studio/connectors": {
@@ -57787,6 +57791,11 @@
         "responses": {
           "200": {
             "content": {
+              "application/x-ndjson": {
+                "schema": {
+                  "type": "string"
+                }
+              },
               "text/csv": {
                 "schema": {
                   "type": "string"
@@ -57889,6 +57898,14 @@
         ],
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-download": {
+          "binary": false,
+          "contentTypes": [
+            "application/json",
+            "application/x-ndjson",
+            "text/csv"
+          ]
+        },
         "x-fwdi-idempotent": false,
         "x-fwdi-pagination-mode": "singleton",
         "x-fwdi-scopes": [
@@ -61358,6 +61375,12 @@
                 "schema": {
                   "$ref": "#/components/schemas/ChatCompletionResponse"
                 }
+              },
+              "text/event-stream": {
+                "schema": {
+                  "description": "Server-Sent Events stream (`text/event-stream`).",
+                  "type": "string"
+                }
               }
             },
             "description": "Successful Response"
@@ -61463,7 +61486,12 @@
         "x-fwdi-scopes": [
           "inference:invoke"
         ],
-        "x-fwdi-stability": "preview"
+        "x-fwdi-stability": "preview",
+        "x-fwdi-streaming": {
+          "contentType": "text/event-stream",
+          "mode": "sse-optional",
+          "param": "stream"
+        }
       }
     },
     "/v1/cluster-observability/options": {
@@ -70942,6 +70970,16 @@
           "requiresOwnerAgreement": false,
           "serviceAccountAllowed": true
         },
+        "x-fwdi-download": {
+          "binary": true,
+          "contentTypes": [
+            "application/zip",
+            "application/pdf",
+            "text/html",
+            "text/csv",
+            "application/json"
+          ]
+        },
         "x-fwdi-idempotent": false,
         "x-fwdi-pagination-mode": "singleton",
         "x-fwdi-scopes": [
@@ -71296,6 +71334,12 @@
         "responses": {
           "200": {
             "content": {
+              "application/octet-stream": {
+                "schema": {
+                  "format": "binary",
+                  "type": "string"
+                }
+              },
               "application/x-yaml": {
                 "schema": {
                   "type": "string"
@@ -71403,6 +71447,13 @@
           "redactOwnerPricing": false,
           "requiresOwnerAgreement": false,
           "serviceAccountAllowed": false
+        },
+        "x-fwdi-download": {
+          "binary": false,
+          "contentTypes": [
+            "application/x-yaml",
+            "application/octet-stream"
+          ]
         },
         "x-fwdi-human-only": true,
         "x-fwdi-idempotent": false,
@@ -79499,6 +79550,28 @@
                   "format": "binary",
                   "type": "string"
                 }
+              },
+              "application/pdf": {
+                "schema": {
+                  "format": "binary",
+                  "type": "string"
+                }
+              },
+              "application/zip": {
+                "schema": {
+                  "format": "binary",
+                  "type": "string"
+                }
+              },
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "text/html": {
+                "schema": {
+                  "type": "string"
+                }
               }
             },
             "description": "Immutable cluster validation evidence bundle archive"
@@ -79604,6 +79677,16 @@
           "redactOwnerPricing": true,
           "requiresOwnerAgreement": false,
           "serviceAccountAllowed": true
+        },
+        "x-fwdi-download": {
+          "binary": true,
+          "contentTypes": [
+            "application/zip",
+            "application/pdf",
+            "text/html",
+            "text/csv",
+            "application/json"
+          ]
         },
         "x-fwdi-idempotent": false,
         "x-fwdi-pagination-mode": "singleton",
@@ -88001,6 +88084,12 @@
         "x-fwdi-canonical-host": "api.fwdi.ai",
         "x-fwdi-canonical-path": "GET /v1/files/{file_id}/content",
         "x-fwdi-deprecated-alias": true,
+        "x-fwdi-download": {
+          "binary": true,
+          "contentTypes": [
+            "application/octet-stream"
+          ]
+        },
         "x-fwdi-idempotent": false,
         "x-fwdi-pagination-mode": "singleton",
         "x-fwdi-scopes": [
@@ -115644,6 +115733,12 @@
         ],
         "x-fwdi-audience": "public",
         "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-download": {
+          "binary": false,
+          "contentTypes": [
+            "text/csv"
+          ]
+        },
         "x-fwdi-idempotent": false,
         "x-fwdi-pagination-mode": "singleton",
         "x-fwdi-scopes": [
