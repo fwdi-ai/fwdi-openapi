@@ -1,5 +1,5 @@
 {
-  "contractVersion": "1.0.0",
+  "contractVersion": "1.0.0-alpha.1",
   "files": {
     "partner/v1/partner.openapi-3.0.json": {
       "bytes": 134596,
@@ -20,15 +20,15 @@
       "stableOperations": 0
     },
     "public/v1/grid.openapi-3.0.json": {
-      "bytes": 3052003,
-      "operations": 504,
-      "sha256": "4ff3456224599fe0214a4d83dece723e2e63923b5e2f12515739c2e2ca40e45e",
+      "bytes": 3141564,
+      "operations": 522,
+      "sha256": "730a42b3763ceaf609a18a995bdab2fe8b53562c6376646191d6b2b214679b74",
       "stableOperations": 45
     },
     "public/v1/grid.openapi.json": {
-      "bytes": 3286573,
-      "operations": 504,
-      "sha256": "c15ffff771be9b21539eedc6952717c6e0ba44fdf278d29318b23185ef7eb7f5",
+      "bytes": 3378747,
+      "operations": 522,
+      "sha256": "de415cdbdcd9045d4835676b3a1c12325dd419ea5d27166920c656ab9c81fdda",
       "stableOperations": 45
     },
     "public/v1/identity.openapi-3.0.json": {
