@@ -2,15 +2,15 @@
   "contractVersion": "1.0.0-alpha.1",
   "files": {
     "partner/v1/partner.openapi-3.0.json": {
-      "bytes": 134596,
+      "bytes": 134084,
       "operations": 20,
-      "sha256": "4e77b60896aa9363dd22c995df15c8b11755474a629705f1385df9656f67226b",
+      "sha256": "30d3569bc028f94dc012ffb4aedb0e75fa43283a9ceb5c12b3ca3660a761c954",
       "stableOperations": 0
     },
     "partner/v1/partner.openapi.json": {
-      "bytes": 140561,
+      "bytes": 140049,
       "operations": 20,
-      "sha256": "e668914d761d1b35ec4e064387f34bc6a3bc8368a96d6d2197818d05df023015",
+      "sha256": "3e33e68c44657f791f4ba9b4eac2b6187f76b3af98c61d7cfb93e3027c0b3b54",
       "stableOperations": 0
     },
     "public/v1/agent.openapi.json": {
