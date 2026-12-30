@@ -125,6 +125,34 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "DELETE /v1/agents/packs/private/{}",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api proxyDeletePrivatePack"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "proxyDeletePrivatePack",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "DELETE /v1/agents/studio/connectors/{}",
       "area": "Agents & templates",
       "audience": "public",
@@ -596,7 +624,10 @@
       "audience": "public",
       "clients": {
         "consoleLibraryOnly": false,
-        "consoleScreens": [],
+        "consoleScreens": [
+          "pages/compute/pods/[id].vue",
+          "pages/compute/pods/index.vue"
+        ],
         "pythonCommands": [
           "service-accounts delete"
         ],
@@ -1643,7 +1674,9 @@
       "audience": "public",
       "clients": {
         "consoleLibraryOnly": false,
-        "consoleScreens": [],
+        "consoleScreens": [
+          "pages/apps/[slug].vue"
+        ],
         "pythonCommands": [
           "apps versions"
         ],
@@ -1783,6 +1816,62 @@
         "test": "unprobed"
       },
       "operationId": "getOpenshellClusterTelemetry",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/agents/packs/private",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api proxyListPrivatePacks"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "proxyListPrivatePacks",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/agents/packs/private/{}",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api proxyGetPrivatePack"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "proxyGetPrivatePack",
       "otherAddresses": [],
       "outcome": "done",
       "regionalOnly": false,
@@ -1992,6 +2081,146 @@
         "test": "unprobed"
       },
       "operationId": "streamAgentRun",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/agents/runtime/.well-known/agent.json",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api proxyRuntimeAgentCard"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "proxyRuntimeAgentCard",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/agents/runtime/assistants",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api proxyRuntimeListAssistants"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "proxyRuntimeListAssistants",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/agents/runtime/mcp/tools",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api proxyRuntimeMcpTools"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "proxyRuntimeMcpTools",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/agents/runtime/runs/{}/events/stream",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api proxyRuntimeResumeRunStream"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "proxyRuntimeResumeRunStream",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/agents/runtime/threads/{}",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api proxyRuntimeGetThread"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "proxyRuntimeGetThread",
       "otherAddresses": [],
       "outcome": "done",
       "regionalOnly": false,
@@ -2320,6 +2549,34 @@
         "test": "unprobed"
       },
       "operationId": "getAgentVectorMapPoints",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/agents/workflows/runs/{}/stream",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api proxyResumeDualIrRunStream"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "proxyResumeDualIrRunStream",
       "otherAddresses": [],
       "outcome": "done",
       "regionalOnly": false,
@@ -4472,7 +4729,7 @@
       "area": "Clusters",
       "audience": "public",
       "clients": {
-        "consoleLibraryOnly": false,
+        "consoleLibraryOnly": true,
         "consoleScreens": [],
         "pythonCommands": [],
         "pythonSdk": true,
@@ -4501,7 +4758,9 @@
       "audience": "public",
       "clients": {
         "consoleLibraryOnly": false,
-        "consoleScreens": [],
+        "consoleScreens": [
+          "pages/compute/pods/index.vue"
+        ],
         "pythonCommands": [
           "service-accounts list"
         ],
@@ -4533,7 +4792,9 @@
       "audience": "public",
       "clients": {
         "consoleLibraryOnly": false,
-        "consoleScreens": [],
+        "consoleScreens": [
+          "pages/compute/pods/[id].vue"
+        ],
         "pythonCommands": [
           "agent run",
           "batch submit",
@@ -4644,12 +4905,44 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "GET /v1/compute/pods/{}/logs",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [
+          "pages/compute/pods/[id].vue"
+        ],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api getComputePodLogs"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getComputePodLogs",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "GET /v1/compute/pods/{}/ports",
       "area": "Clusters",
       "audience": "public",
       "clients": {
         "consoleLibraryOnly": false,
-        "consoleScreens": [],
+        "consoleScreens": [
+          "pages/compute/pods/[id].vue"
+        ],
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
@@ -4677,7 +4970,10 @@
       "audience": "public",
       "clients": {
         "consoleLibraryOnly": false,
-        "consoleScreens": [],
+        "consoleScreens": [
+          "pages/compute/pods/[id].vue",
+          "pages/compute/pods/index.vue"
+        ],
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
@@ -6039,6 +6335,34 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "GET /v1/router/runtime-status",
+      "area": "Workspace & audit",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api getOmniRouterRuntimeStatus"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getOmniRouterRuntimeStatus",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "gateway-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "GET /v1/sandboxes",
       "area": "Sandboxes & tunnels",
       "audience": "public",
@@ -6182,6 +6506,34 @@
         "test": "unprobed"
       },
       "operationId": "listSandboxTunnels",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/scheduler/runtime-status",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api getOmniSchedulerRuntimeStatus"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getOmniSchedulerRuntimeStatus",
       "otherAddresses": [],
       "outcome": "done",
       "regionalOnly": false,
@@ -8442,6 +8794,7 @@
       "clients": {
         "consoleLibraryOnly": false,
         "consoleScreens": [
+          "components/compute/ComputePodLaunchForm.vue",
           "pages/training/index.vue"
         ],
         "pythonCommands": [
@@ -9224,6 +9577,34 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "POST /v1/agents/bundles/{}:stream",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api proxyStreamAgentBundle"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "proxyStreamAgentBundle",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "POST /v1/agents/corrections/{}/promote",
       "area": "Agents & templates",
       "audience": "public",
@@ -9569,6 +9950,34 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "POST /v1/agents/packs/private",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api proxyPublishPrivatePack"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "proxyPublishPrivatePack",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "POST /v1/agents/reimaginer/engagements",
       "area": "Agents & templates",
       "audience": "public",
@@ -9694,6 +10103,174 @@
         "test": "unprobed"
       },
       "operationId": "resumeAgentRun",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/agents/runtime/a2a/tasks",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api proxyRuntimeA2aTask"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "proxyRuntimeA2aTask",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/agents/runtime/mcp/tools/{}:call",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api proxyRuntimeMcpCall"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "proxyRuntimeMcpCall",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/agents/runtime/responses",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api proxyRuntimeResponses"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "proxyRuntimeResponses",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/agents/runtime/threads",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api proxyRuntimeCreateThread"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "proxyRuntimeCreateThread",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/agents/runtime/threads/{}/runs",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api proxyRuntimeCreateThreadRun"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "proxyRuntimeCreateThreadRun",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/agents/runtime/threads/{}/runs/stream",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api proxyRuntimeStreamThreadRun"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "proxyRuntimeStreamThreadRun",
       "otherAddresses": [],
       "outcome": "done",
       "regionalOnly": false,
@@ -10287,6 +10864,34 @@
         "test": "unprobed"
       },
       "operationId": "projectAgentVectorMapQueryPoint",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/agents/workflows/{}:stream",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api proxyStreamWorkflowGraph"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "proxyStreamWorkflowGraph",
       "otherAddresses": [],
       "outcome": "done",
       "regionalOnly": false,
@@ -12259,7 +12864,9 @@
       "audience": "public",
       "clients": {
         "consoleLibraryOnly": false,
-        "consoleScreens": [],
+        "consoleScreens": [
+          "components/compute/ComputePodLaunchForm.vue"
+        ],
         "pythonCommands": [
           "service-accounts create"
         ],
@@ -12291,7 +12898,9 @@
       "audience": "public",
       "clients": {
         "consoleLibraryOnly": false,
-        "consoleScreens": [],
+        "consoleScreens": [
+          "pages/compute/pods/[id].vue"
+        ],
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
@@ -12319,7 +12928,10 @@
       "audience": "public",
       "clients": {
         "consoleLibraryOnly": false,
-        "consoleScreens": [],
+        "consoleScreens": [
+          "pages/compute/pods/[id].vue",
+          "pages/compute/pods/index.vue"
+        ],
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
@@ -12347,7 +12959,10 @@
       "audience": "public",
       "clients": {
         "consoleLibraryOnly": false,
-        "consoleScreens": [],
+        "consoleScreens": [
+          "pages/compute/pods/[id].vue",
+          "pages/compute/pods/index.vue"
+        ],
         "pythonCommands": [],
         "pythonSdk": true,
         "rustCommands": [],
@@ -13595,6 +14210,34 @@
       "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/messages",
+      "area": "Workspace & audit",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": true,
+        "rustCommands": [],
+        "rustSdk": true,
+        "targetRustCommands": [
+          "api createAnthropicMessage"
+        ],
+        "typescriptSdk": true
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "createAnthropicMessage",
+      "otherAddresses": [],
+      "outcome": "done",
+      "regionalOnly": false,
+      "service": "gateway-api",
       "whoMayUse": "anyone"
     },
     {
@@ -24896,35 +25539,35 @@
   "schemaVersion": 1,
   "summary": {
     "actionsByOutcome": {
-      "done": 553,
+      "done": 575,
       "dropped": 0,
       "exempt": 9,
       "planned": 0
     },
     "byArea": {
       "Agents & templates": {
-        "console": 91,
-        "done": 122,
+        "console": 92,
+        "done": 140,
         "dropped": 0,
         "exempt": 0,
-        "inScope": 122,
+        "inScope": 140,
         "planned": 0,
-        "python": 122,
-        "rust": 122,
-        "totalActions": 122,
-        "typescript": 122
+        "python": 140,
+        "rust": 140,
+        "totalActions": 140,
+        "typescript": 140
       },
       "Clusters": {
-        "console": 70,
-        "done": 128,
+        "console": 81,
+        "done": 130,
         "dropped": 0,
         "exempt": 0,
-        "inScope": 128,
+        "inScope": 130,
         "planned": 0,
-        "python": 128,
-        "rust": 128,
-        "totalActions": 128,
-        "typescript": 128
+        "python": 130,
+        "rust": 130,
+        "totalActions": 130,
+        "typescript": 130
       },
       "Deployments": {
         "console": 6,
@@ -25036,34 +25679,34 @@
       },
       "Workspace & audit": {
         "console": 27,
-        "done": 52,
+        "done": 54,
         "dropped": 0,
         "exempt": 5,
-        "inScope": 52,
+        "inScope": 54,
         "planned": 0,
-        "python": 52,
-        "rust": 52,
-        "totalActions": 57,
-        "typescript": 52
+        "python": 54,
+        "rust": 54,
+        "totalActions": 59,
+        "typescript": 54
       }
     },
-    "inScopeActions": 553,
+    "inScopeActions": 575,
     "inScopeCoverage": {
-      "allThreeSdks": 553,
-      "console": 335,
-      "python": 553,
-      "rust": 553,
-      "typescript": 553
+      "allThreeSdks": 575,
+      "console": 347,
+      "python": 575,
+      "rust": 575,
+      "typescript": 575
     },
     "liveReachability": {
       "prodAnswers": 0,
       "prodMissing": 0,
       "prodRegional": 17,
-      "prodUnprobed": 545,
+      "prodUnprobed": 567,
       "testAnswers": 0,
       "testMissing": 0,
       "testRegional": 17,
-      "testUnprobed": 545
+      "testUnprobed": 567
     },
     "pythonCommands": {
       "done": 425,
@@ -25074,7 +25717,7 @@
       "rustParityPct": 100.0,
       "total": 442
     },
-    "totalCanonicalActions": 562,
+    "totalCanonicalActions": 584,
     "unmappedClientCalls": 19
   },
   "unmappedClientCalls": [
