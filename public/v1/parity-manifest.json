@@ -1511,6 +1511,35 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "GET /v1/agents/apps/{}/runs/{}",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": true,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api getGridHostedAppRun"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": true,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getGridHostedAppRun",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "trackingWorkstream": "phase-c-agents-cli",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "GET /v1/agents/architect/admin/insights",
       "area": "Agents & templates",
       "audience": "public",
@@ -1874,6 +1903,35 @@
       "operationId": "proxyGetPrivatePack",
       "otherAddresses": [],
       "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/agents/permissions",
+      "area": "Agents & templates",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [
+          "api getAgentPermissions"
+        ],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getAgentPermissions",
+      "otherAddresses": [],
+      "outcome": "exempt",
+      "reason": "Not called by any current client; reachable via generated SDKs and fwdi api escape hatch.",
       "regionalOnly": false,
       "service": "grid-api",
       "whoMayUse": "anyone"
@@ -9323,7 +9381,7 @@
     {
       "action": "POST /v1/agents/apps/{}/guest-hitl-links",
       "area": "Agents & templates",
-      "audience": "public",
+      "audience": "human-only",
       "clients": {
         "consoleLibraryOnly": false,
         "consoleScreens": [
@@ -9352,7 +9410,7 @@
       "outcome": "done",
       "regionalOnly": false,
       "service": "grid-api",
-      "whoMayUse": "anyone"
+      "whoMayUse": "signed-in-human"
     },
     {
       "action": "POST /v1/agents/apps/{}/mcp",
@@ -25541,20 +25599,20 @@
     "actionsByOutcome": {
       "done": 575,
       "dropped": 0,
-      "exempt": 9,
-      "planned": 0
+      "exempt": 10,
+      "planned": 1
     },
     "byArea": {
       "Agents & templates": {
-        "console": 92,
+        "console": 93,
         "done": 140,
         "dropped": 0,
-        "exempt": 0,
-        "inScope": 140,
-        "planned": 0,
+        "exempt": 1,
+        "inScope": 141,
+        "planned": 1,
         "python": 140,
         "rust": 140,
-        "totalActions": 140,
+        "totalActions": 142,
         "typescript": 140
       },
       "Clusters": {
@@ -25690,10 +25748,10 @@
         "typescript": 54
       }
     },
-    "inScopeActions": 575,
+    "inScopeActions": 576,
     "inScopeCoverage": {
       "allThreeSdks": 575,
-      "console": 347,
+      "console": 348,
       "python": 575,
       "rust": 575,
       "typescript": 575
@@ -25702,11 +25760,11 @@
       "prodAnswers": 0,
       "prodMissing": 0,
       "prodRegional": 17,
-      "prodUnprobed": 567,
+      "prodUnprobed": 569,
       "testAnswers": 0,
       "testMissing": 0,
       "testRegional": 17,
-      "testUnprobed": 567
+      "testUnprobed": 569
     },
     "pythonCommands": {
       "done": 425,
@@ -25717,7 +25775,7 @@
       "rustParityPct": 100.0,
       "total": 442
     },
-    "totalCanonicalActions": 584,
+    "totalCanonicalActions": 586,
     "unmappedClientCalls": 19
   },
   "unmappedClientCalls": [
