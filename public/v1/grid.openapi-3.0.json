@@ -9386,7 +9386,7 @@
             "type": "array"
           },
           "modelId": {
-            "default": "forlex/livia-s1-pro",
+            "default": "Qwen/Qwen3.8-Flash",
             "maxLength": 256,
             "minLength": 1,
             "title": "Modelid",
@@ -27712,7 +27712,7 @@
             "type": "array"
           },
           "model": {
-            "default": "livia-s1",
+            "default": "grid-auto",
             "maxLength": 128,
             "minLength": 1,
             "title": "Model",
