@@ -26,6 +26,7 @@ FORBIDDEN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ),
     ("private_secret", re.compile(r"\b(?:fwsa|fwk|axk)_[A-Za-z0-9_-]{16,}\b")),
     ("internal_plane_token", re.compile(r"\bplane2[ab][_\w]*\b", re.IGNORECASE)),
+    ("leaked_forlex_module_path", re.compile(r"\bforlex__[A-Za-z0-9_]+\b", re.IGNORECASE)),
 )
 
 _TOKEN_RE = re.compile(r"[a-z0-9][a-z0-9_-]{3,40}")

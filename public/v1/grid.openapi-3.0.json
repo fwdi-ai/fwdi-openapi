@@ -16268,6 +16268,16 @@
         "title": "ForkSandboxRequest",
         "type": "object"
       },
+      "ForwardAgentModelTier": {
+        "description": "Model cost/capability tier for a single LLM call .",
+        "enum": [
+          "flash",
+          "standard",
+          "flagship"
+        ],
+        "title": "ModelTier",
+        "type": "string"
+      },
       "ForwardSelfEntitlementSummary": {
         "properties": {
           "grantedKeys": {
@@ -19873,7 +19883,7 @@
             "type": "number"
           },
           "model_tier": {
-            "$ref": "#/components/schemas/fwdi_agent_factory__runs__models__ModelTier"
+            "$ref": "#/components/schemas/ForwardAgentModelTier"
           },
           "router_decision": {
             "title": "Router Decision",
@@ -28536,7 +28546,7 @@
           "model_tier": {
             "allOf": [
               {
-                "$ref": "#/components/schemas/fwdi_agent_factory__runs__models__ModelTier"
+                "$ref": "#/components/schemas/ForwardAgentModelTier"
               }
             ],
             "description": "Billed tier (LLM steps only; null otherwise).",
@@ -34026,16 +34036,6 @@
           "private",
           "batch",
           "on_demand"
-        ],
-        "title": "ModelTier",
-        "type": "string"
-      },
-      "fwdi_agent_factory__runs__models__ModelTier": {
-        "description": "Model cost/capability tier for a single LLM call .",
-        "enum": [
-          "flash",
-          "standard",
-          "flagship"
         ],
         "title": "ModelTier",
         "type": "string"
