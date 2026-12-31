@@ -20,15 +20,15 @@
       "stableOperations": 0
     },
     "public/v1/grid.openapi-3.0.json": {
-      "bytes": 3161172,
+      "bytes": 3161106,
       "operations": 524,
-      "sha256": "8767214c0755b30512e78d4c41435503d38219c2ee2f7c365b7d9e8736caff07",
+      "sha256": "b34811c3ed2c47b310d457fd8047001fff52577b3f40e92822bb9cfa5108794f",
       "stableOperations": 45
     },
     "public/v1/grid.openapi.json": {
-      "bytes": 3399785,
+      "bytes": 3399719,
       "operations": 524,
-      "sha256": "da3eacdc03aa65a38f736d54b5a2632c85b23fe400021383d9ad846dc7887f1b",
+      "sha256": "1e2fb8521a8fde628c8895578295e82e285676d721dc773824d4030a16ef37e6",
       "stableOperations": 45
     },
     "public/v1/identity.openapi-3.0.json": {
