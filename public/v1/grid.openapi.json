@@ -8853,6 +8853,17 @@
             ],
             "title": "Shared Storage Group Id"
           },
+          "storageTierGroup": {
+            "default": "standard",
+            "description": "Vendor-neutral 3-tier storage group: 'standard' (Elastic Regional Storage), 'performance' (Fast Workspace & Hot Cache), or 'extreme' (Shared Parallel All-Flash POSIX in Super-Hubs).",
+            "enum": [
+              "standard",
+              "performance",
+              "extreme"
+            ],
+            "title": "Storagetiergroup",
+            "type": "string"
+          },
           "storage_bucket_scope": {
             "anyOf": [
               {
@@ -8884,6 +8895,8 @@
                 "type": "null"
               }
             ],
+            "deprecated": true,
+            "description": "Deprecated legacy storage tier selector retained for backward compatibility. Prefer 'storageTierGroup'.",
             "title": "Storage Tier"
           },
           "subscription_at": {
@@ -9510,7 +9523,20 @@
               }
             ],
             "default": null,
+            "deprecated": true,
+            "description": "Deprecated legacy storage tier alias retained for backward compatibility. Prefer 'storageTierGroup'.",
             "title": "Storagetier"
+          },
+          "storageTierGroup": {
+            "default": "standard",
+            "description": "Vendor-neutral 3-tier storage group: 'standard' (Elastic Regional Storage), 'performance' (Fast Workspace & Hot Cache), or 'extreme' (Shared Parallel All-Flash POSIX in Super-Hubs).",
+            "enum": [
+              "standard",
+              "performance",
+              "extreme"
+            ],
+            "title": "Storagetiergroup",
+            "type": "string"
           }
         },
         "title": "ClusterStorageUpdateResponse",
@@ -14902,6 +14928,17 @@
             ],
             "title": "Shared Storage Group Id"
           },
+          "storageTierGroup": {
+            "default": "standard",
+            "description": "Vendor-neutral 3-tier storage group: 'standard' (Elastic Regional Storage), 'performance' (Fast Workspace & Hot Cache), or 'extreme' (Shared Parallel All-Flash POSIX in Super-Hubs).",
+            "enum": [
+              "standard",
+              "performance",
+              "extreme"
+            ],
+            "title": "Storagetiergroup",
+            "type": "string"
+          },
           "storage_bucket_scope": {
             "anyOf": [
               {
@@ -14933,6 +14970,8 @@
                 "type": "null"
               }
             ],
+            "deprecated": true,
+            "description": "Deprecated legacy storage tier selector retained for backward compatibility. Prefer 'storageTierGroup'.",
             "title": "Storage Tier"
           },
           "subscription_at": {
@@ -15489,6 +15528,18 @@
             ],
             "title": "Slaclass",
             "type": "string"
+          },
+          "storage": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ModelStorageSpec"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional vendor-neutral storage configuration for model weight caching, KV-cache offloading, LoRA adapters, and customer-managed encryption."
           },
           "tensorParallelSize": {
             "default": 1,
@@ -16801,12 +16852,32 @@
             "type": "integer"
           },
           "storageTier": {
-            "default": "zonal_rapid",
-            "enum": [
-              "zonal_rapid",
-              "regional_hns_lake"
+            "anyOf": [
+              {
+                "enum": [
+                  "zonal_rapid",
+                  "regional_hns_lake"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
             ],
-            "title": "Storagetier",
+            "default": null,
+            "deprecated": true,
+            "description": "Deprecated legacy storage tier alias retained for backward compatibility. Prefer 'storageTierGroup'.",
+            "title": "Storagetier"
+          },
+          "storageTierGroup": {
+            "default": "standard",
+            "description": "Vendor-neutral 3-tier storage group: 'standard' (Elastic Regional Storage), 'performance' (Fast Workspace & Hot Cache), or 'extreme' (Shared Parallel All-Flash POSIX in Super-Hubs).",
+            "enum": [
+              "standard",
+              "performance",
+              "extreme"
+            ],
+            "title": "Storagetiergroup",
             "type": "string"
           }
         },
@@ -18502,6 +18573,18 @@
             "title": "Status",
             "type": "string"
           },
+          "storage": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ModelStorageSpec"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional vendor-neutral storage configuration for model weight caching, KV-cache offloading, LoRA adapters, and customer-managed encryption."
+          },
           "tenantId": {
             "title": "Tenantid",
             "type": "string"
@@ -19731,6 +19814,17 @@
           },
           "status": {
             "title": "Status",
+            "type": "string"
+          },
+          "storageTierGroup": {
+            "default": "standard",
+            "description": "Vendor-neutral 3-tier storage group: 'standard' (Elastic Regional Storage), 'performance' (Fast Workspace & Hot Cache), or 'extreme' (Shared Parallel All-Flash POSIX in Super-Hubs).",
+            "enum": [
+              "standard",
+              "performance",
+              "extreme"
+            ],
+            "title": "Storagetiergroup",
             "type": "string"
           },
           "updatedAt": {
@@ -27202,6 +27296,62 @@
         ],
         "title": "ModelKind",
         "type": "string"
+      },
+      "ModelStorageSpec": {
+        "description": "Vendor-neutral storage configuration for inference model weight caching, KV-cache offloading, LoRA adapter artifacts, and customer-managed encryption keys.",
+        "properties": {
+          "cmekKeyUri": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional customer-managed encryption key (CMEK) URI for encrypting cached model weights and deployment storage artifacts.",
+            "title": "Cmekkeyuri"
+          },
+          "kvOffloadTier": {
+            "default": "auto",
+            "description": "Vendor-neutral storage tier for KV-cache offloading: 'auto' (platform-selected), 'none' (disabled), or 'extreme' (Shared Parallel All-Flash POSIX in Super-Hubs).",
+            "enum": [
+              "auto",
+              "none",
+              "extreme"
+            ],
+            "title": "Kvoffloadtier",
+            "type": "string"
+          },
+          "loraAdapterRef": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional reference URI or identifier for a LoRA adapter artifact mounted onto the deployment.",
+            "title": "Loraadapterref"
+          },
+          "weightCacheTier": {
+            "default": "auto",
+            "description": "Vendor-neutral storage tier for model weight caching: 'auto' (platform-selected), 'standard' (Elastic Regional Storage), 'performance' (Fast Workspace & Hot Cache), or 'extreme' (Shared Parallel All-Flash POSIX in Super-Hubs).",
+            "enum": [
+              "auto",
+              "standard",
+              "performance",
+              "extreme"
+            ],
+            "title": "Weightcachetier",
+            "type": "string"
+          }
+        },
+        "title": "ModelStorageSpec",
+        "type": "object"
       },
       "ModelTier-Input": {
         "enum": [
@@ -40685,7 +40835,8 @@
             "type": "boolean"
           },
           "monthlyRateUsdPerGib": {
-            "default": 0.08,
+            "default": 0.04,
+            "description": "Effective monthly storage rate in USD per GiB ($0.04 default for Standard Elastic Regional Storage; varies by storageTierGroup).",
             "title": "Monthlyrateusdpergib",
             "type": "number"
           },
@@ -40713,11 +40864,32 @@
             "type": "string"
           },
           "storageTier": {
-            "enum": [
-              "zonal_rapid",
-              "regional_hns_lake"
+            "anyOf": [
+              {
+                "enum": [
+                  "zonal_rapid",
+                  "regional_hns_lake"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
             ],
-            "title": "Storagetier",
+            "default": null,
+            "deprecated": true,
+            "description": "Deprecated legacy storage tier alias retained for backward compatibility. Prefer 'storageTierGroup'.",
+            "title": "Storagetier"
+          },
+          "storageTierGroup": {
+            "default": "standard",
+            "description": "Vendor-neutral 3-tier storage group: 'standard' (Elastic Regional Storage), 'performance' (Fast Workspace & Hot Cache), or 'extreme' (Shared Parallel All-Flash POSIX in Super-Hubs).",
+            "enum": [
+              "standard",
+              "performance",
+              "extreme"
+            ],
+            "title": "Storagetiergroup",
             "type": "string"
           },
           "tenantId": {
@@ -40735,7 +40907,6 @@
           "tenantId",
           "name",
           "sizeGib",
-          "storageTier",
           "createdAt"
         ],
         "title": "TrainingVolumeRecord",
@@ -41852,6 +42023,24 @@
             ],
             "title": "Shared Storage Group Id"
           },
+          "storageTierGroup": {
+            "anyOf": [
+              {
+                "enum": [
+                  "standard",
+                  "performance",
+                  "extreme"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Vendor-neutral 3-tier storage group: 'standard' (Elastic Regional Storage), 'performance' (Fast Workspace & Hot Cache), or 'extreme' (Shared Parallel All-Flash POSIX in Super-Hubs).",
+            "title": "Storagetiergroup"
+          },
           "storage_bucket_scope": {
             "anyOf": [
               {
@@ -41883,6 +42072,8 @@
                 "type": "null"
               }
             ],
+            "deprecated": true,
+            "description": "Deprecated legacy storage tier selector retained for backward compatibility. Prefer 'storageTierGroup'.",
             "title": "Storage Tier"
           },
           "workload_mode": {
@@ -41966,6 +42157,18 @@
               }
             ],
             "title": "Minreplicas"
+          },
+          "storage": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ModelStorageSpec"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional vendor-neutral storage configuration for model weight caching, KV-cache offloading, LoRA adapters, and customer-managed encryption."
           },
           "tensorParallelSize": {
             "anyOf": [
