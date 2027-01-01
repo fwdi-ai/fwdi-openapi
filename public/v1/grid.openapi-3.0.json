@@ -3748,6 +3748,41 @@
         "title": "BenchmarkVerifyResponse",
         "type": "object"
       },
+      "BootProfileSpec": {
+        "description": "Sandboxed build-time boot-trace profiling configuration for contiguous prefetch layout.",
+        "properties": {
+          "command": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 64,
+            "title": "Command",
+            "type": "array"
+          },
+          "enabled": {
+            "default": false,
+            "title": "Enabled",
+            "type": "boolean"
+          },
+          "extraPrefetchPaths": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 128,
+            "title": "Extraprefetchpaths",
+            "type": "array"
+          },
+          "timeoutSeconds": {
+            "maximum": 15.0,
+            "minimum": 1.0,
+            "nullable": true,
+            "title": "Timeoutseconds",
+            "type": "integer"
+          }
+        },
+        "title": "BootProfileSpec",
+        "type": "object"
+      },
       "Budget": {
         "additionalProperties": false,
         "description": "Spend guardrails for a delegate run.",
@@ -3777,6 +3812,29 @@
           }
         },
         "title": "Budget",
+        "type": "object"
+      },
+      "BuildSecretSpec": {
+        "description": "Ephemeral tmpfs-only build secret mounted strictly during remote image compilation.",
+        "properties": {
+          "id": {
+            "maxLength": 64,
+            "minLength": 1,
+            "title": "Id",
+            "type": "string"
+          },
+          "value": {
+            "maxLength": 65536,
+            "minLength": 1,
+            "title": "Value",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "value"
+        ],
+        "title": "BuildSecretSpec",
         "type": "object"
       },
       "CPTJobRequest": {
@@ -8048,6 +8106,89 @@
         "title": "ComputePodSnapshotPolicy",
         "type": "object"
       },
+      "ComputePodSnapshotResponse": {
+        "additionalProperties": true,
+        "description": "Captured CPU/GPU memory snapshot receipt for a Launchpad Compute Pod.",
+        "properties": {
+          "artifactHandles": {
+            "items": {
+              "additionalProperties": {
+                "type": "string"
+              },
+              "type": "object"
+            },
+            "title": "Artifacthandles",
+            "type": "array"
+          },
+          "boundContentName": {
+            "default": null,
+            "nullable": true,
+            "title": "Boundcontentname",
+            "type": "string"
+          },
+          "captureDurationSeconds": {
+            "default": null,
+            "nullable": true,
+            "title": "Capturedurationseconds",
+            "type": "number"
+          },
+          "namespace": {
+            "default": null,
+            "nullable": true,
+            "title": "Namespace",
+            "type": "string"
+          },
+          "podId": {
+            "title": "Podid",
+            "type": "string"
+          },
+          "podName": {
+            "default": null,
+            "nullable": true,
+            "title": "Podname",
+            "type": "string"
+          },
+          "providerKind": {
+            "default": null,
+            "nullable": true,
+            "title": "Providerkind",
+            "type": "string"
+          },
+          "snapshotId": {
+            "title": "Snapshotid",
+            "type": "string"
+          },
+          "snapshotStoreName": {
+            "default": null,
+            "nullable": true,
+            "title": "Snapshotstorename",
+            "type": "string"
+          },
+          "status": {
+            "default": "ready",
+            "title": "Status",
+            "type": "string"
+          },
+          "storageUri": {
+            "default": null,
+            "nullable": true,
+            "title": "Storageuri",
+            "type": "string"
+          },
+          "triggerName": {
+            "default": null,
+            "nullable": true,
+            "title": "Triggername",
+            "type": "string"
+          }
+        },
+        "required": [
+          "snapshotId",
+          "podId"
+        ],
+        "title": "ComputePodSnapshotResponse",
+        "type": "object"
+      },
       "ComputePodSshTokenRequest": {
         "description": "Request body for minting a short-lived tenant-scoped SSH certificate.",
         "properties": {
@@ -9172,6 +9313,147 @@
           }
         },
         "title": "ConvergeClusterGpuNodesRequest",
+        "type": "object"
+      },
+      "ConvertFastImageRequest": {
+        "description": "Eagerly convert an external OCI image into a signed Forward Fast Image.",
+        "properties": {
+          "chunkSizeBytes": {
+            "maximum": 16777216.0,
+            "minimum": 4096.0,
+            "nullable": true,
+            "title": "Chunksizebytes",
+            "type": "integer"
+          },
+          "cloud": {
+            "enum": [
+              "gcp",
+              "aws"
+            ],
+            "nullable": true,
+            "title": "Cloud",
+            "type": "string"
+          },
+          "compressionProfile": {
+            "default": "fast_boot",
+            "enum": [
+              "fast_boot",
+              "balanced",
+              "compact"
+            ],
+            "title": "Compressionprofile",
+            "type": "string"
+          },
+          "imagePullSecretRef": {
+            "maxLength": 253,
+            "nullable": true,
+            "title": "Imagepullsecretref",
+            "type": "string"
+          },
+          "name": {
+            "maxLength": 128,
+            "nullable": true,
+            "title": "Name",
+            "type": "string"
+          },
+          "ociRef": {
+            "maxLength": 512,
+            "minLength": 1,
+            "title": "Ociref",
+            "type": "string"
+          },
+          "prewarm": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PrewarmSpec"
+              }
+            ],
+            "nullable": true
+          },
+          "profileBoot": {
+            "default": false,
+            "title": "Profileboot",
+            "type": "boolean"
+          },
+          "residency": {
+            "maxLength": 64,
+            "nullable": true,
+            "title": "Residency",
+            "type": "string"
+          },
+          "tag": {
+            "maxLength": 128,
+            "nullable": true,
+            "title": "Tag",
+            "type": "string"
+          },
+          "targetRegion": {
+            "maxLength": 64,
+            "nullable": true,
+            "title": "Targetregion",
+            "type": "string"
+          }
+        },
+        "required": [
+          "ociRef"
+        ],
+        "title": "ConvertFastImageRequest",
+        "type": "object"
+      },
+      "ConvertFastImageResponse": {
+        "description": "Response for eager conversion of an external OCI image into a Forward Fast Image.",
+        "properties": {
+          "buildId": {
+            "nullable": true,
+            "title": "Buildid",
+            "type": "string"
+          },
+          "cacheHit": {
+            "default": false,
+            "title": "Cachehit",
+            "type": "boolean"
+          },
+          "cloud": {
+            "enum": [
+              "gcp",
+              "aws"
+            ],
+            "nullable": true,
+            "title": "Cloud",
+            "type": "string"
+          },
+          "image": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/FastImageRecord"
+              }
+            ],
+            "nullable": true
+          },
+          "imageId": {
+            "nullable": true,
+            "title": "Imageid",
+            "type": "string"
+          },
+          "imageRef": {
+            "nullable": true,
+            "title": "Imageref",
+            "type": "string"
+          },
+          "region": {
+            "nullable": true,
+            "title": "Region",
+            "type": "string"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status"
+        ],
+        "title": "ConvertFastImageResponse",
         "type": "object"
       },
       "CopyAuditSummary": {
@@ -10850,6 +11132,16 @@
             "title": "Env",
             "type": "object"
           },
+          "fastImagePolicy": {
+            "default": "prefer",
+            "enum": [
+              "prefer",
+              "require",
+              "oci_only"
+            ],
+            "title": "Fastimagepolicy",
+            "type": "string"
+          },
           "gpuCount": {
             "default": 1,
             "maximum": 8.0,
@@ -11232,6 +11524,258 @@
           "passed"
         ],
         "title": "CreateEvalBody",
+        "type": "object"
+      },
+      "CreateFastImageBuildRequest": {
+        "description": "Create a remote Forward Fast Image build or short-circuit on an idempotent content hash hit.",
+        "properties": {
+          "baseCacheHint": {
+            "maxLength": 512,
+            "nullable": true,
+            "title": "Basecachehint",
+            "type": "string"
+          },
+          "bootProfile": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/BootProfileSpec"
+              }
+            ],
+            "nullable": true
+          },
+          "buildArgs": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "title": "Buildargs",
+            "type": "object"
+          },
+          "chunkSizeBytes": {
+            "maximum": 16777216.0,
+            "minimum": 4096.0,
+            "nullable": true,
+            "title": "Chunksizebytes",
+            "type": "integer"
+          },
+          "cloud": {
+            "enum": [
+              "gcp",
+              "aws"
+            ],
+            "nullable": true,
+            "title": "Cloud",
+            "type": "string"
+          },
+          "compressionProfile": {
+            "default": "fast_boot",
+            "enum": [
+              "fast_boot",
+              "balanced",
+              "compact"
+            ],
+            "title": "Compressionprofile",
+            "type": "string"
+          },
+          "contextContentType": {
+            "maxLength": 128,
+            "nullable": true,
+            "title": "Contextcontenttype",
+            "type": "string"
+          },
+          "contextSha256": {
+            "maxLength": 71,
+            "minLength": 64,
+            "title": "Contextsha256",
+            "type": "string"
+          },
+          "contextSizeBytes": {
+            "minimum": 0.0,
+            "nullable": true,
+            "title": "Contextsizebytes",
+            "type": "integer"
+          },
+          "dockerfile": {
+            "default": "Dockerfile",
+            "maxLength": 256,
+            "minLength": 1,
+            "title": "Dockerfile",
+            "type": "string"
+          },
+          "dockerfileSha256": {
+            "maxLength": 71,
+            "minLength": 64,
+            "title": "Dockerfilesha256",
+            "type": "string"
+          },
+          "name": {
+            "maxLength": 128,
+            "nullable": true,
+            "title": "Name",
+            "type": "string"
+          },
+          "platform": {
+            "default": "linux/amd64",
+            "enum": [
+              "linux/amd64",
+              "linux/arm64"
+            ],
+            "nullable": true,
+            "title": "Platform",
+            "type": "string"
+          },
+          "prewarm": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PrewarmSpec"
+              }
+            ],
+            "nullable": true
+          },
+          "residency": {
+            "maxLength": 64,
+            "nullable": true,
+            "title": "Residency",
+            "type": "string"
+          },
+          "secrets": {
+            "items": {
+              "$ref": "#/components/schemas/BuildSecretSpec"
+            },
+            "maxItems": 32,
+            "title": "Secrets",
+            "type": "array"
+          },
+          "tag": {
+            "maxLength": 128,
+            "nullable": true,
+            "title": "Tag",
+            "type": "string"
+          },
+          "targetRegion": {
+            "maxLength": 64,
+            "nullable": true,
+            "title": "Targetregion",
+            "type": "string"
+          },
+          "weights": {
+            "items": {
+              "$ref": "#/components/schemas/ExternalWeightModelSpec"
+            },
+            "maxItems": 16,
+            "title": "Weights",
+            "type": "array"
+          }
+        },
+        "required": [
+          "dockerfileSha256",
+          "contextSha256"
+        ],
+        "title": "CreateFastImageBuildRequest",
+        "type": "object"
+      },
+      "CreateFastImageBuildResponse": {
+        "description": "Response for creating a remote Forward Fast Image build (cache hit or presigned upload).",
+        "properties": {
+          "buildId": {
+            "title": "Buildid",
+            "type": "string"
+          },
+          "cacheHit": {
+            "default": false,
+            "title": "Cachehit",
+            "type": "boolean"
+          },
+          "cloud": {
+            "enum": [
+              "gcp",
+              "aws"
+            ],
+            "nullable": true,
+            "title": "Cloud",
+            "type": "string"
+          },
+          "contextSha256": {
+            "nullable": true,
+            "title": "Contextsha256",
+            "type": "string"
+          },
+          "image": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/FastImageRecord"
+              }
+            ],
+            "nullable": true
+          },
+          "imageId": {
+            "nullable": true,
+            "title": "Imageid",
+            "type": "string"
+          },
+          "imageRef": {
+            "nullable": true,
+            "title": "Imageref",
+            "type": "string"
+          },
+          "region": {
+            "nullable": true,
+            "title": "Region",
+            "type": "string"
+          },
+          "residencyMode": {
+            "nullable": true,
+            "title": "Residencymode",
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "pending_upload",
+              "queued",
+              "building_oci",
+              "packing_rafs",
+              "profiling_boot",
+              "repacking_signed",
+              "prewarming",
+              "completed",
+              "failed",
+              "cancelled"
+            ],
+            "title": "Status",
+            "type": "string"
+          },
+          "targetRegion": {
+            "nullable": true,
+            "title": "Targetregion",
+            "type": "string"
+          },
+          "uploadExpiresAt": {
+            "nullable": true,
+            "title": "Uploadexpiresat",
+            "type": "string"
+          },
+          "uploadHeaders": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "title": "Uploadheaders",
+            "type": "object"
+          },
+          "uploadMethod": {
+            "nullable": true,
+            "title": "Uploadmethod",
+            "type": "string"
+          },
+          "uploadUrl": {
+            "nullable": true,
+            "title": "Uploadurl",
+            "type": "string"
+          }
+        },
+        "required": [
+          "buildId",
+          "status"
+        ],
+        "title": "CreateFastImageBuildResponse",
         "type": "object"
       },
       "CreateGenerationRun": {
@@ -12318,6 +12862,92 @@
         "title": "CreateVolumeRequest",
         "type": "object"
       },
+      "CuratedBaseImage": {
+        "description": "Curated public base image pre-seeded into regional NVMe cache partitions.",
+        "properties": {
+          "compressionProfile": {
+            "default": "fast_boot",
+            "enum": [
+              "fast_boot",
+              "balanced",
+              "compact"
+            ],
+            "nullable": true,
+            "title": "Compressionprofile",
+            "type": "string"
+          },
+          "description": {
+            "nullable": true,
+            "title": "Description",
+            "type": "string"
+          },
+          "digestSha256": {
+            "nullable": true,
+            "title": "Digestsha256",
+            "type": "string"
+          },
+          "imageRef": {
+            "title": "Imageref",
+            "type": "string"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "partitionASeeded": {
+            "default": true,
+            "title": "Partitionaseeded",
+            "type": "boolean"
+          },
+          "platform": {
+            "default": "linux/amd64",
+            "enum": [
+              "linux/amd64",
+              "linux/arm64"
+            ],
+            "nullable": true,
+            "title": "Platform",
+            "type": "string"
+          },
+          "regions": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Regions",
+            "type": "array"
+          },
+          "sizeBytes": {
+            "nullable": true,
+            "title": "Sizebytes",
+            "type": "integer"
+          },
+          "tag": {
+            "nullable": true,
+            "title": "Tag",
+            "type": "string"
+          }
+        },
+        "required": [
+          "imageRef",
+          "name"
+        ],
+        "title": "CuratedBaseImage",
+        "type": "object"
+      },
+      "CuratedBaseListResponse": {
+        "description": "Catalog of curated public Forward Fast Image base layers.",
+        "properties": {
+          "bases": {
+            "items": {
+              "$ref": "#/components/schemas/CuratedBaseImage"
+            },
+            "title": "Bases",
+            "type": "array"
+          }
+        },
+        "title": "CuratedBaseListResponse",
+        "type": "object"
+      },
       "CustomModelRequest": {
         "properties": {
           "displayName": {
@@ -13192,6 +13822,31 @@
           "expires_at"
         ],
         "title": "DelegationSummary",
+        "type": "object"
+      },
+      "DeleteFastImageResponse": {
+        "description": "Deletion receipt for a Forward Fast Image and its regional RAFS metadata.",
+        "properties": {
+          "deleted": {
+            "default": true,
+            "title": "Deleted",
+            "type": "boolean"
+          },
+          "imageId": {
+            "title": "Imageid",
+            "type": "string"
+          },
+          "status": {
+            "default": "deleted",
+            "nullable": true,
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "imageId"
+        ],
+        "title": "DeleteFastImageResponse",
         "type": "object"
       },
       "DeletePrivatePackProxyResponse": {
@@ -15928,6 +16583,45 @@
         "title": "ExposureChange",
         "type": "object"
       },
+      "ExternalWeightModelSpec": {
+        "description": "Pinned externalized model weight pointer mounted separately from container rootfs layers.",
+        "properties": {
+          "id": {
+            "maxLength": 64,
+            "minLength": 1,
+            "title": "Id",
+            "type": "string"
+          },
+          "mountPath": {
+            "maxLength": 512,
+            "minLength": 1,
+            "title": "Mountpath",
+            "type": "string"
+          },
+          "preloadMode": {
+            "default": "nvme_cache",
+            "enum": [
+              "gpu_hbm_parallel",
+              "nvme_cache"
+            ],
+            "title": "Preloadmode",
+            "type": "string"
+          },
+          "source": {
+            "maxLength": 512,
+            "minLength": 3,
+            "title": "Source",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "source",
+          "mountPath"
+        ],
+        "title": "ExternalWeightModelSpec",
+        "type": "object"
+      },
       "ExtractionReview": {
         "additionalProperties": false,
         "properties": {
@@ -15957,6 +16651,285 @@
           "note"
         ],
         "title": "ExtractionReview",
+        "type": "object"
+      },
+      "FastImageBuildRecord": {
+        "description": "Remote Forward Fast Image build lifecycle record.",
+        "properties": {
+          "buildId": {
+            "title": "Buildid",
+            "type": "string"
+          },
+          "cacheHit": {
+            "default": false,
+            "title": "Cachehit",
+            "type": "boolean"
+          },
+          "cloud": {
+            "enum": [
+              "gcp",
+              "aws"
+            ],
+            "nullable": true,
+            "title": "Cloud",
+            "type": "string"
+          },
+          "completedAt": {
+            "nullable": true,
+            "title": "Completedat",
+            "type": "string"
+          },
+          "createdAt": {
+            "nullable": true,
+            "title": "Createdat",
+            "type": "string"
+          },
+          "durationSeconds": {
+            "minimum": 0.0,
+            "nullable": true,
+            "title": "Durationseconds",
+            "type": "number"
+          },
+          "errorCode": {
+            "nullable": true,
+            "title": "Errorcode",
+            "type": "string"
+          },
+          "errorMessage": {
+            "nullable": true,
+            "title": "Errormessage",
+            "type": "string"
+          },
+          "image": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/FastImageRecord"
+              }
+            ],
+            "nullable": true
+          },
+          "imageId": {
+            "nullable": true,
+            "title": "Imageid",
+            "type": "string"
+          },
+          "imageRef": {
+            "nullable": true,
+            "title": "Imageref",
+            "type": "string"
+          },
+          "ociRef": {
+            "nullable": true,
+            "title": "Ociref",
+            "type": "string"
+          },
+          "phase": {
+            "nullable": true,
+            "title": "Phase",
+            "type": "string"
+          },
+          "region": {
+            "nullable": true,
+            "title": "Region",
+            "type": "string"
+          },
+          "residencyMode": {
+            "nullable": true,
+            "title": "Residencymode",
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "pending_upload",
+              "queued",
+              "building_oci",
+              "packing_rafs",
+              "profiling_boot",
+              "repacking_signed",
+              "prewarming",
+              "completed",
+              "failed",
+              "cancelled"
+            ],
+            "title": "Status",
+            "type": "string"
+          },
+          "updatedAt": {
+            "nullable": true,
+            "title": "Updatedat",
+            "type": "string"
+          }
+        },
+        "required": [
+          "buildId",
+          "status"
+        ],
+        "title": "FastImageBuildRecord",
+        "type": "object"
+      },
+      "FastImageListResponse": {
+        "description": "Cursor-paginated list of organization-owned Forward Fast Images.",
+        "properties": {
+          "hasMore": {
+            "default": false,
+            "title": "Hasmore",
+            "type": "boolean"
+          },
+          "images": {
+            "items": {
+              "$ref": "#/components/schemas/FastImageRecord"
+            },
+            "title": "Images",
+            "type": "array"
+          },
+          "nextCursor": {
+            "nullable": true,
+            "title": "Nextcursor",
+            "type": "string"
+          }
+        },
+        "title": "FastImageListResponse",
+        "type": "object"
+      },
+      "FastImageRecord": {
+        "description": "Forward Fast Image artifact catalog record with regional RAFS v6 and dedup metadata.",
+        "properties": {
+          "baseInheritanceRatio": {
+            "nullable": true,
+            "title": "Baseinheritanceratio",
+            "type": "number"
+          },
+          "basePublicDigestSha256": {
+            "nullable": true,
+            "title": "Basepublicdigestsha256",
+            "type": "string"
+          },
+          "bootstrapSha256": {
+            "nullable": true,
+            "title": "Bootstrapsha256",
+            "type": "string"
+          },
+          "chunkDedupRatio": {
+            "nullable": true,
+            "title": "Chunkdedupratio",
+            "type": "number"
+          },
+          "chunkMerkleRoot": {
+            "nullable": true,
+            "title": "Chunkmerkleroot",
+            "type": "string"
+          },
+          "chunkSizeBytes": {
+            "nullable": true,
+            "title": "Chunksizebytes",
+            "type": "integer"
+          },
+          "compressionProfile": {
+            "enum": [
+              "fast_boot",
+              "balanced",
+              "compact"
+            ],
+            "nullable": true,
+            "title": "Compressionprofile",
+            "type": "string"
+          },
+          "createdAt": {
+            "nullable": true,
+            "title": "Createdat",
+            "type": "string"
+          },
+          "fwdiRef": {
+            "nullable": true,
+            "title": "Fwdiref",
+            "type": "string"
+          },
+          "imageId": {
+            "title": "Imageid",
+            "type": "string"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "ociRef": {
+            "nullable": true,
+            "title": "Ociref",
+            "type": "string"
+          },
+          "prefetchBytes": {
+            "nullable": true,
+            "title": "Prefetchbytes",
+            "type": "integer"
+          },
+          "prefetchRatio": {
+            "nullable": true,
+            "title": "Prefetchratio",
+            "type": "number"
+          },
+          "prewarmSnapshots": {
+            "items": {
+              "$ref": "#/components/schemas/PrewarmSnapshotStatus"
+            },
+            "title": "Prewarmsnapshots",
+            "type": "array"
+          },
+          "regionalRafsStatus": {
+            "items": {
+              "$ref": "#/components/schemas/RegionalRafsStatus"
+            },
+            "title": "Regionalrafsstatus",
+            "type": "array"
+          },
+          "sourceDigestSha256": {
+            "nullable": true,
+            "title": "Sourcedigestsha256",
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "building",
+              "ready",
+              "failed",
+              "deleted"
+            ],
+            "title": "Status",
+            "type": "string"
+          },
+          "tag": {
+            "nullable": true,
+            "title": "Tag",
+            "type": "string"
+          },
+          "totalBytes": {
+            "nullable": true,
+            "title": "Totalbytes",
+            "type": "integer"
+          },
+          "uniqueTenantBytes": {
+            "nullable": true,
+            "title": "Uniquetenantbytes",
+            "type": "integer"
+          },
+          "updatedAt": {
+            "nullable": true,
+            "title": "Updatedat",
+            "type": "string"
+          },
+          "weights": {
+            "items": {
+              "$ref": "#/components/schemas/ExternalWeightModelSpec"
+            },
+            "title": "Weights",
+            "type": "array"
+          }
+        },
+        "required": [
+          "imageId",
+          "name",
+          "status"
+        ],
+        "title": "FastImageRecord",
         "type": "object"
       },
       "FdeConnectorRegisterStagingResponse": {
@@ -22174,6 +23147,112 @@
         "title": "PretrainJobRequest",
         "type": "object"
       },
+      "PrewarmReadinessProbeSpec": {
+        "description": "HTTP readiness probe executed prior to capturing a build-time prewarm snapshot.",
+        "properties": {
+          "httpGet": {
+            "maxLength": 256,
+            "minLength": 1,
+            "title": "Httpget",
+            "type": "string"
+          },
+          "port": {
+            "maximum": 65535.0,
+            "minimum": 1.0,
+            "title": "Port",
+            "type": "integer"
+          },
+          "timeoutSeconds": {
+            "maximum": 600.0,
+            "minimum": 1.0,
+            "nullable": true,
+            "title": "Timeoutseconds",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "httpGet",
+          "port"
+        ],
+        "title": "PrewarmReadinessProbeSpec",
+        "type": "object"
+      },
+      "PrewarmSnapshotStatus": {
+        "description": "Per-SKU build-time memory/GPU prewarm snapshot state.",
+        "properties": {
+          "cloud": {
+            "enum": [
+              "gcp",
+              "aws"
+            ],
+            "nullable": true,
+            "title": "Cloud",
+            "type": "string"
+          },
+          "createdAt": {
+            "nullable": true,
+            "title": "Createdat",
+            "type": "string"
+          },
+          "driverMajor": {
+            "nullable": true,
+            "title": "Drivermajor",
+            "type": "string"
+          },
+          "region": {
+            "nullable": true,
+            "title": "Region",
+            "type": "string"
+          },
+          "sku": {
+            "title": "Sku",
+            "type": "string"
+          },
+          "snapshotId": {
+            "nullable": true,
+            "title": "Snapshotid",
+            "type": "string"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "sku",
+          "status"
+        ],
+        "title": "PrewarmSnapshotStatus",
+        "type": "object"
+      },
+      "PrewarmSpec": {
+        "description": "Opt-in build-time GPU/CPU memory snapshot prewarm specification.",
+        "properties": {
+          "enabled": {
+            "default": false,
+            "title": "Enabled",
+            "type": "boolean"
+          },
+          "readinessProbe": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PrewarmReadinessProbeSpec"
+              }
+            ],
+            "nullable": true
+          },
+          "targetSkus": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 16,
+            "title": "Targetskus",
+            "type": "array"
+          }
+        },
+        "title": "PrewarmSpec",
+        "type": "object"
+      },
       "PrimitiveCapabilitiesResponse": {
         "additionalProperties": true,
         "description": "Interactive training primitives server capabilities.",
@@ -22885,6 +23964,53 @@
         "title": "PublicKeyMetadata",
         "type": "object"
       },
+      "PublicStatusBannerResponse": {
+        "description": "Public global Console maintenance / operational status banner.",
+        "properties": {
+          "enabled": {
+            "default": false,
+            "title": "Enabled",
+            "type": "boolean"
+          },
+          "linkLabel": {
+            "nullable": true,
+            "title": "Linklabel",
+            "type": "string"
+          },
+          "linkUrl": {
+            "nullable": true,
+            "title": "Linkurl",
+            "type": "string"
+          },
+          "message": {
+            "default": "",
+            "title": "Message",
+            "type": "string"
+          },
+          "severity": {
+            "default": "info",
+            "enum": [
+              "info",
+              "warning",
+              "critical"
+            ],
+            "title": "Severity",
+            "type": "string"
+          },
+          "title": {
+            "default": "",
+            "title": "Title",
+            "type": "string"
+          },
+          "updatedAt": {
+            "nullable": true,
+            "title": "Updatedat",
+            "type": "string"
+          }
+        },
+        "title": "PublicStatusBannerResponse",
+        "type": "object"
+      },
       "PublicStatusResponse": {
         "additionalProperties": true,
         "description": "Public service health & component status (`GET /v1/status/public`).",
@@ -23374,6 +24500,59 @@
         "title": "RegionStorageAvailabilityItem",
         "type": "object"
       },
+      "RegionalRafsStatus": {
+        "description": "Regional RAFS v6 artifact availability and DSSE signature verification status.",
+        "properties": {
+          "blockImageUri": {
+            "nullable": true,
+            "title": "Blockimageuri",
+            "type": "string"
+          },
+          "bootstrapUri": {
+            "nullable": true,
+            "title": "Bootstrapuri",
+            "type": "string"
+          },
+          "cloud": {
+            "enum": [
+              "gcp",
+              "aws"
+            ],
+            "title": "Cloud",
+            "type": "string"
+          },
+          "dsseVerified": {
+            "nullable": true,
+            "title": "Dsseverified",
+            "type": "boolean"
+          },
+          "kmsKeyVersion": {
+            "nullable": true,
+            "title": "Kmskeyversion",
+            "type": "string"
+          },
+          "region": {
+            "title": "Region",
+            "type": "string"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          },
+          "updatedAt": {
+            "nullable": true,
+            "title": "Updatedat",
+            "type": "string"
+          }
+        },
+        "required": [
+          "cloud",
+          "region",
+          "status"
+        ],
+        "title": "RegionalRafsStatus",
+        "type": "object"
+      },
       "RegisterEnvironmentRequest": {
         "properties": {
           "axiomDatasetPolicyHash": {
@@ -23742,6 +24921,51 @@
           "tokenEstimate"
         ],
         "title": "RenderedDatasetSampleItem",
+        "type": "object"
+      },
+      "ReplicateFastImageRequest": {
+        "description": "Replicate a Forward Fast Image to additional regions permitted by residency policy.",
+        "properties": {
+          "regions": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 16,
+            "minItems": 1,
+            "title": "Regions",
+            "type": "array"
+          }
+        },
+        "required": [
+          "regions"
+        ],
+        "title": "ReplicateFastImageRequest",
+        "type": "object"
+      },
+      "ReplicateFastImageResponse": {
+        "description": "Regional RAFS v6 replication status for a Forward Fast Image.",
+        "properties": {
+          "imageId": {
+            "title": "Imageid",
+            "type": "string"
+          },
+          "regions": {
+            "items": {
+              "$ref": "#/components/schemas/RegionalRafsStatus"
+            },
+            "title": "Regions",
+            "type": "array"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "imageId",
+          "status"
+        ],
+        "title": "ReplicateFastImageResponse",
         "type": "object"
       },
       "ResellerAllocationRecord": {
@@ -28866,6 +30090,32 @@
         "title": "SpotPriceQuoteEnvelope",
         "type": "object"
       },
+      "StartFastImageBuildRequest": {
+        "description": "Optional verification metadata passed when starting an uploaded remote image build.",
+        "properties": {
+          "contentEncoding": {
+            "maxLength": 64,
+            "nullable": true,
+            "title": "Contentencoding",
+            "type": "string"
+          },
+          "contextArchiveSha256": {
+            "maxLength": 71,
+            "minLength": 64,
+            "nullable": true,
+            "title": "Contextarchivesha256",
+            "type": "string"
+          },
+          "contextSizeBytes": {
+            "minimum": 0.0,
+            "nullable": true,
+            "title": "Contextsizebytes",
+            "type": "integer"
+          }
+        },
+        "title": "StartFastImageBuildRequest",
+        "type": "object"
+      },
       "StepAttribution": {
         "additionalProperties": false,
         "description": "Credits & ACU attribution for one run step (LLM call, retrieval round, wall-clock).",
@@ -31823,6 +33073,31 @@
           "expected_version"
         ],
         "title": "TrialControl",
+        "type": "object"
+      },
+      "TriggerComputePodSnapshotRequest": {
+        "description": "Trigger an on-demand CPU/GPU memory snapshot for a running Launchpad Compute Pod (`CPOD-57`).",
+        "properties": {
+          "snapshotId": {
+            "maxLength": 128,
+            "nullable": true,
+            "title": "Snapshotid",
+            "type": "string"
+          },
+          "timeoutSeconds": {
+            "default": 120.0,
+            "maximum": 300.0,
+            "minimum": 5.0,
+            "title": "Timeoutseconds",
+            "type": "number"
+          },
+          "waitReady": {
+            "default": true,
+            "title": "Waitready",
+            "type": "boolean"
+          }
+        },
+        "title": "TriggerComputePodSnapshotRequest",
         "type": "object"
       },
       "TriggerSelfHealRequest": {
@@ -73714,6 +74989,1502 @@
         "x-fwdi-stability": "preview"
       }
     },
+    "/v1/compute/images": {
+      "get": {
+        "description": "List Forward Fast Images owned by the authenticated organization.",
+        "operationId": "listFastImages",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "limit",
+            "required": false,
+            "schema": {
+              "maximum": 200,
+              "minimum": 1,
+              "nullable": true,
+              "title": "Limit",
+              "type": "integer"
+            }
+          },
+          {
+            "in": "query",
+            "name": "after",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "After",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "region",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "Region",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "status",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "Status",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FastImageListResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "List Fast Images",
+        "tags": [
+          "compute-images"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-paginated": true,
+        "x-fwdi-pagination-mode": "cursor",
+        "x-fwdi-scopes": [
+          "compute_images:read"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/compute/images/bases": {
+      "get": {
+        "description": "List curated public Forward Fast Image base images pre-seeded in regional NVMe cache partitions.",
+        "operationId": "listCuratedBaseImages",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CuratedBaseListResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "List Curated Base Images",
+        "tags": [
+          "compute-images"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-pagination-mode": "fixed",
+        "x-fwdi-scopes": [
+          "compute_images:read"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/compute/images/builds": {
+      "post": {
+        "description": "Create a remote Forward Fast Image build or return an immediate content-hash cache hit.",
+        "operationId": "createFastImageBuild",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "Idempotency-Key",
+              "type": "string"
+            }
+          },
+          {
+            "in": "header",
+            "name": "X-Fwdi-Target-Region",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "X-Fwdi-Target-Region",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateFastImageBuildRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreateFastImageBuildResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Create Fast Image Build",
+        "tags": [
+          "compute-images"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotency-mode": "idempotency-key",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [
+          "compute_images:write"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/compute/images/builds/{build_id}": {
+      "get": {
+        "description": "Fetch remote Forward Fast Image build status and resulting artifact metadata.",
+        "operationId": "getFastImageBuild",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "build_id",
+            "required": true,
+            "schema": {
+              "title": "Build Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FastImageBuildRecord"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Get Fast Image Build",
+        "tags": [
+          "compute-images"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-scopes": [
+          "compute_images:read"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/compute/images/builds/{build_id}/cancel": {
+      "post": {
+        "description": "Cancel an active remote image build and scrub ephemeral builder scratch storage.",
+        "operationId": "cancelFastImageBuild",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "build_id",
+            "required": true,
+            "schema": {
+              "title": "Build Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "Idempotency-Key",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FastImageBuildRecord"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Cancel Fast Image Build",
+        "tags": [
+          "compute-images"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotency-mode": "idempotency-key",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [
+          "compute_images:write"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/compute/images/builds/{build_id}/logs": {
+      "get": {
+        "description": "Stream remote Forward Fast Image build phase logs as Server-Sent Events.",
+        "operationId": "streamFastImageBuildLogs",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "build_id",
+            "required": true,
+            "schema": {
+              "title": "Build Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "text/event-stream": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Server-Sent Events (`text/event-stream`) stream of remote image build logs."
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Stream Fast Image Build Logs",
+        "tags": [
+          "compute-images"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-pagination-mode": "singleton",
+        "x-fwdi-scopes": [
+          "compute_images:read"
+        ],
+        "x-fwdi-stability": "preview",
+        "x-fwdi-streaming": {
+          "contentType": "text/event-stream",
+          "mode": "sse"
+        }
+      }
+    },
+    "/v1/compute/images/builds/{build_id}/start": {
+      "post": {
+        "description": "Start remote image compilation and RAFS v6 packing after uploading the build context archive.",
+        "operationId": "startFastImageBuild",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "build_id",
+            "required": true,
+            "schema": {
+              "title": "Build Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "Idempotency-Key",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "allOf": [
+                  {
+                    "$ref": "#/components/schemas/StartFastImageBuildRequest"
+                  }
+                ],
+                "nullable": true,
+                "title": "Req"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FastImageBuildRecord"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Start Fast Image Build",
+        "tags": [
+          "compute-images"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotency-mode": "idempotency-key",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [
+          "compute_images:write"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/compute/images/convert": {
+      "post": {
+        "description": "Eagerly convert an external OCI image into a signed tenant-isolated Forward Fast Image.",
+        "operationId": "convertFastImage",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "Idempotency-Key",
+              "type": "string"
+            }
+          },
+          {
+            "in": "header",
+            "name": "X-Fwdi-Target-Region",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "X-Fwdi-Target-Region",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConvertFastImageRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ConvertFastImageResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Convert Fast Image",
+        "tags": [
+          "compute-images"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotency-mode": "idempotency-key",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [
+          "compute_images:write"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/compute/images/{image_id}": {
+      "delete": {
+        "description": "Delete a Forward Fast Image and invalidate its regional RAFS v6 metadata.",
+        "operationId": "deleteFastImage",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "image_id",
+            "required": true,
+            "schema": {
+              "title": "Image Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DeleteFastImageResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Delete Fast Image",
+        "tags": [
+          "compute-images"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotency-mode": "naturally-idempotent",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [
+          "compute_images:write"
+        ],
+        "x-fwdi-stability": "preview"
+      },
+      "get": {
+        "description": "Inspect a Forward Fast Image including regional RAFS v6 status and prefetch ratios.",
+        "operationId": "getFastImage",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "image_id",
+            "required": true,
+            "schema": {
+              "title": "Image Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FastImageRecord"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Get Fast Image",
+        "tags": [
+          "compute-images"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-scopes": [
+          "compute_images:read"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/compute/images/{image_id}/replicate": {
+      "post": {
+        "description": "Replicate a Forward Fast Image to additional regions permitted by residency policy.",
+        "operationId": "replicateFastImage",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "image_id",
+            "required": true,
+            "schema": {
+              "title": "Image Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "Idempotency-Key",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReplicateFastImageRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReplicateFastImageResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Replicate Fast Image",
+        "tags": [
+          "compute-images"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotency-mode": "idempotency-key",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [
+          "compute_images:write"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
     "/v1/compute/pods": {
       "get": {
         "description": "List Launchpad Compute Pods owned by the authenticated organization.",
@@ -74668,6 +77439,158 @@
         "x-fwdi-pagination-mode": "fixed",
         "x-fwdi-scopes": [
           "compute_pods:read"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/compute/pods/{pod_id}/snapshots": {
+      "post": {
+        "description": "Trigger an on-demand tenant-scoped CPU/GPU memory snapshot on a running Launchpad Compute Pod (`CPOD-57`).",
+        "operationId": "createComputePodSnapshot",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "pod_id",
+            "required": true,
+            "schema": {
+              "title": "Pod Id",
+              "type": "string"
+            }
+          },
+          {
+            "description": "Optional client-generated idempotency key (24h deduplication window; payload mismatch returns 409 IDEMPOTENCY_CONFLICT).",
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": false,
+            "schema": {
+              "maxLength": 256,
+              "minLength": 1,
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "allOf": [
+                  {
+                    "$ref": "#/components/schemas/TriggerComputePodSnapshotRequest"
+                  }
+                ],
+                "nullable": true,
+                "title": "Req"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComputePodSnapshotResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Create Compute Pod Snapshot",
+        "tags": [
+          "compute-pods"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotency-mode": "idempotency-key",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [
+          "compute_pods:write"
         ],
         "x-fwdi-stability": "preview"
       }
@@ -92565,6 +95488,105 @@
         "x-fwdi-stability": "stable"
       }
     },
+    "/v1/status/banner": {
+      "get": {
+        "description": "Return the current global Console maintenance banner without authentication.",
+        "operationId": "publicStatusBanner",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicStatusBannerResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [],
+        "summary": "Public Status Banner",
+        "tags": [
+          "status"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-pagination-mode": "singleton",
+        "x-fwdi-scopes": [],
+        "x-fwdi-stability": "stable"
+      }
+    },
     "/v1/status/public": {
       "get": {
         "operationId": "getPublicStatus",
@@ -109302,6 +112324,10 @@
     {
       "description": "OmniScheduler multi-cloud placement quotes and compute availability",
       "name": "scheduler"
+    },
+    {
+      "description": "Forward Fast Images remote builds, RAFS v6 conversion, and replication",
+      "name": "compute-images"
     },
     {
       "description": "Launchpad Compute Pods on gVisor Spot-first ComputeClasses",
