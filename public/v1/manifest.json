@@ -20,16 +20,16 @@
       "stableOperations": 0
     },
     "public/v1/grid.openapi-3.0.json": {
-      "bytes": 3185940,
-      "operations": 528,
-      "sha256": "a99a8ef03179fb73a837eae071e8211aa9766e515189e231719b8f9b5ac8a135",
-      "stableOperations": 45
+      "bytes": 3272397,
+      "operations": 541,
+      "sha256": "8143b0277d08e7cd5a96a48f80f8091dcf675af8156b482f8b2bc524319e5e62",
+      "stableOperations": 46
     },
     "public/v1/grid.openapi.json": {
-      "bytes": 3425834,
-      "operations": 528,
-      "sha256": "c46115e3b6d7f464db1d55f9d5589a97040a1af655c9a33b05eeb23805c0f0c1",
-      "stableOperations": 45
+      "bytes": 3525174,
+      "operations": 541,
+      "sha256": "906cbf3ae73a25ae3079a47ee2683d64241170d8a2cf06557cfc7c1ab1b3f4c5",
+      "stableOperations": 46
     },
     "public/v1/identity.openapi-3.0.json": {
       "bytes": 74722,
@@ -44,15 +44,15 @@
       "stableOperations": 19
     },
     "public/v1/inference.openapi-3.0.json": {
-      "bytes": 535882,
+      "bytes": 535945,
       "operations": 77,
-      "sha256": "31d3c5b8ed704fbf6aa3433882af19f59a1eedcae600bd7021043d704ff6bdd6",
+      "sha256": "9bc494be799cd01bf28e42a0f09d5733bcad92d69696c6cdc0fd8650fbc5da4b",
       "stableOperations": 17
     },
     "public/v1/inference.openapi.json": {
-      "bytes": 602607,
+      "bytes": 602670,
       "operations": 77,
-      "sha256": "d8bc39bc731506980679f08334489216f8f0f64f19c63c0ab9c96a80b48f0587",
+      "sha256": "4e671709414446c9c9d44b1ea08420c946ce7798a536ce8f3971d128da8aa198",
       "stableOperations": 17
     }
   },
