@@ -3783,6 +3783,270 @@
         "title": "BootProfileSpec",
         "type": "object"
       },
+      "BootstrapEntitlementsSummary": {
+        "additionalProperties": true,
+        "description": "Resolved feature entitlement keys granted to the signed-in organization member.",
+        "properties": {
+          "grantedKeys": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Grantedkeys",
+            "type": "array"
+          },
+          "organizationId": {
+            "title": "Organizationid",
+            "type": "string"
+          }
+        },
+        "required": [
+          "organizationId"
+        ],
+        "title": "BootstrapEntitlementsSummary",
+        "type": "object"
+      },
+      "BootstrapMaintenanceBanner": {
+        "additionalProperties": true,
+        "description": "Global maintenance and operational status banner.",
+        "properties": {
+          "enabled": {
+            "default": false,
+            "title": "Enabled",
+            "type": "boolean"
+          },
+          "linkLabel": {
+            "nullable": true,
+            "title": "Linklabel",
+            "type": "string"
+          },
+          "linkUrl": {
+            "nullable": true,
+            "title": "Linkurl",
+            "type": "string"
+          },
+          "message": {
+            "default": "",
+            "title": "Message",
+            "type": "string"
+          },
+          "severity": {
+            "default": "info",
+            "enum": [
+              "info",
+              "warning",
+              "critical"
+            ],
+            "title": "Severity",
+            "type": "string"
+          },
+          "title": {
+            "default": "",
+            "title": "Title",
+            "type": "string"
+          },
+          "updatedAt": {
+            "nullable": true,
+            "title": "Updatedat",
+            "type": "string"
+          }
+        },
+        "title": "BootstrapMaintenanceBanner",
+        "type": "object"
+      },
+      "BootstrapOnboardingStatus": {
+        "additionalProperties": true,
+        "description": "Organization onboarding status returned during console bootstrap.",
+        "properties": {
+          "completed": {
+            "title": "Completed",
+            "type": "boolean"
+          },
+          "hasApiKey": {
+            "default": false,
+            "title": "Hasapikey",
+            "type": "boolean"
+          },
+          "inviteOnly": {
+            "title": "Inviteonly",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "inviteOnly",
+          "completed"
+        ],
+        "title": "BootstrapOnboardingStatus",
+        "type": "object"
+      },
+      "BootstrapQuotaAlert": {
+        "additionalProperties": true,
+        "description": "Organization usage quota alert entry.",
+        "properties": {
+          "breached": {
+            "default": false,
+            "title": "Breached",
+            "type": "boolean"
+          },
+          "creditsPerAcu": {
+            "nullable": true,
+            "title": "Creditsperacu",
+            "type": "integer"
+          },
+          "current": {
+            "nullable": true,
+            "title": "Current",
+            "type": "number"
+          },
+          "currentCredits": {
+            "nullable": true,
+            "title": "Currentcredits",
+            "type": "integer"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "limit": {
+            "nullable": true,
+            "title": "Limit",
+            "type": "number"
+          },
+          "limitCredits": {
+            "nullable": true,
+            "title": "Limitcredits",
+            "type": "integer"
+          },
+          "message": {
+            "nullable": true,
+            "title": "Message",
+            "type": "string"
+          },
+          "metric": {
+            "title": "Metric",
+            "type": "string"
+          },
+          "severity": {
+            "default": "ok",
+            "title": "Severity",
+            "type": "string"
+          },
+          "source": {
+            "nullable": true,
+            "title": "Source",
+            "type": "string"
+          },
+          "sourceStatus": {
+            "nullable": true,
+            "title": "Sourcestatus",
+            "type": "string"
+          },
+          "usageSourceConnected": {
+            "nullable": true,
+            "title": "Usagesourceconnected",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "metric"
+        ],
+        "title": "BootstrapQuotaAlert",
+        "type": "object"
+      },
+      "BootstrapSnapshotResponse": {
+        "additionalProperties": true,
+        "description": "Consolidated authenticated bootstrap payload for Console Web and Mobile clients.",
+        "properties": {
+          "activeQuotaAlert": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/BootstrapQuotaAlert"
+              }
+            ],
+            "nullable": true
+          },
+          "alerts": {
+            "items": {
+              "$ref": "#/components/schemas/BootstrapQuotaAlert"
+            },
+            "nullable": true,
+            "title": "Alerts",
+            "type": "array"
+          },
+          "entitlementsSummary": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/BootstrapEntitlementsSummary"
+              }
+            ],
+            "nullable": true
+          },
+          "generatedAt": {
+            "title": "Generatedat",
+            "type": "string"
+          },
+          "maintenanceBanner": {
+            "$ref": "#/components/schemas/BootstrapMaintenanceBanner"
+          },
+          "onboardingStatus": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/BootstrapOnboardingStatus"
+              }
+            ],
+            "nullable": true
+          },
+          "tenant": {
+            "$ref": "#/components/schemas/BootstrapTenantContext"
+          }
+        },
+        "required": [
+          "tenant",
+          "generatedAt"
+        ],
+        "title": "BootstrapSnapshotResponse",
+        "type": "object"
+      },
+      "BootstrapTenantContext": {
+        "additionalProperties": true,
+        "description": "Authenticated tenant, user, and regional control-plane anchor context.",
+        "properties": {
+          "email": {
+            "default": "",
+            "title": "Email",
+            "type": "string"
+          },
+          "organizationId": {
+            "title": "Organizationid",
+            "type": "string"
+          },
+          "regionAnchor": {
+            "title": "Regionanchor",
+            "type": "string"
+          },
+          "regionAnchorUrl": {
+            "title": "Regionanchorurl",
+            "type": "string"
+          },
+          "tenantId": {
+            "title": "Tenantid",
+            "type": "string"
+          },
+          "userId": {
+            "title": "Userid",
+            "type": "string"
+          }
+        },
+        "required": [
+          "tenantId",
+          "organizationId",
+          "userId",
+          "regionAnchor",
+          "regionAnchorUrl"
+        ],
+        "title": "BootstrapTenantContext",
+        "type": "object"
+      },
       "Budget": {
         "additionalProperties": false,
         "description": "Spend guardrails for a delegate run.",
@@ -12094,6 +12358,63 @@
         "title": "CreateOrgAuditSinkPayload",
         "type": "object"
       },
+      "CreateOrganizationRequest": {
+        "description": "Request body for idempotent organization creation with residency and legal consent.",
+        "properties": {
+          "accountResidencyMode": {
+            "nullable": true,
+            "title": "Accountresidencymode",
+            "type": "string"
+          },
+          "country": {
+            "default": "",
+            "title": "Country",
+            "type": "string"
+          },
+          "dataResidencyRegion": {
+            "default": "",
+            "title": "Dataresidencyregion",
+            "type": "string"
+          },
+          "idempotencyKey": {
+            "nullable": true,
+            "title": "Idempotencykey",
+            "type": "string"
+          },
+          "legalConsentAccepted": {
+            "default": false,
+            "title": "Legalconsentaccepted",
+            "type": "boolean"
+          },
+          "name": {
+            "default": "",
+            "title": "Name",
+            "type": "string"
+          },
+          "privacyPolicyVersion": {
+            "default": "",
+            "title": "Privacypolicyversion",
+            "type": "string"
+          },
+          "termsVersion": {
+            "default": "",
+            "title": "Termsversion",
+            "type": "string"
+          }
+        },
+        "title": "CreateOrganizationRequest",
+        "type": "object"
+      },
+      "CreatePrepaidTopUpRequest": {
+        "description": "Request body for starting a prepaid wallet top-up.",
+        "properties": {
+          "amountCents": {
+            "title": "Amountcents"
+          }
+        },
+        "title": "CreatePrepaidTopUpRequest",
+        "type": "object"
+      },
       "CreatePrivateLinkRequest": {
         "properties": {
           "allowed_principals": {
@@ -12860,6 +13181,45 @@
           "name"
         ],
         "title": "CreateVolumeRequest",
+        "type": "object"
+      },
+      "CreatedOrganizationReceipt": {
+        "additionalProperties": true,
+        "description": "Receipt returned after creating or idempotently recovering an organization.",
+        "properties": {
+          "accountResidencyMode": {
+            "enum": [
+              "flexible",
+              "strict_home_jurisdiction"
+            ],
+            "nullable": true,
+            "title": "Accountresidencymode",
+            "type": "string"
+          },
+          "dataResidencyRegion": {
+            "title": "Dataresidencyregion",
+            "type": "string"
+          },
+          "externalOrgId": {
+            "title": "Externalorgid",
+            "type": "string"
+          },
+          "homeCell": {
+            "default": "",
+            "title": "Homecell",
+            "type": "string"
+          },
+          "organizationId": {
+            "title": "Organizationid",
+            "type": "string"
+          }
+        },
+        "required": [
+          "organizationId",
+          "externalOrgId",
+          "dataResidencyRegion"
+        ],
+        "title": "CreatedOrganizationReceipt",
         "type": "object"
       },
       "CuratedBaseImage": {
@@ -15136,6 +15496,61 @@
       "EmbeddingSpaceId": {
         "pattern": "^[a-z0-9][a-z0-9._-]{1,63}:(256|512|768|1024|1536|2048|4096):(cos|l2|ip)$",
         "type": "string"
+      },
+      "EnrollmentZoneOption": {
+        "additionalProperties": true,
+        "description": "Available data residency enrollment zone.",
+        "properties": {
+          "computeRegion": {
+            "title": "Computeregion",
+            "type": "string"
+          },
+          "displayName": {
+            "title": "Displayname",
+            "type": "string"
+          },
+          "gdprEuResident": {
+            "default": false,
+            "title": "Gdpreuresident",
+            "type": "boolean"
+          },
+          "homeCell": {
+            "default": "",
+            "title": "Homecell",
+            "type": "string"
+          },
+          "isDefault": {
+            "default": false,
+            "title": "Isdefault",
+            "type": "boolean"
+          },
+          "region": {
+            "title": "Region",
+            "type": "string"
+          },
+          "regionalApiDomain": {
+            "nullable": true,
+            "title": "Regionalapidomain",
+            "type": "string"
+          },
+          "regionalBffDomain": {
+            "nullable": true,
+            "title": "Regionalbffdomain",
+            "type": "string"
+          },
+          "shortCode": {
+            "default": "",
+            "title": "Shortcode",
+            "type": "string"
+          }
+        },
+        "required": [
+          "region",
+          "computeRegion",
+          "displayName"
+        ],
+        "title": "EnrollmentZoneOption",
+        "type": "object"
       },
       "EnterpriseClusterListResponse": {
         "additionalProperties": true,
@@ -18340,6 +18755,108 @@
         "title": "GroundingTier",
         "type": "string"
       },
+      "GtcEnrollmentSummary": {
+        "additionalProperties": true,
+        "description": "Promotional credit program enrollment summary.",
+        "properties": {
+          "attribution_source": {
+            "default": "",
+            "title": "Attribution Source",
+            "type": "string"
+          },
+          "campaign_code": {
+            "default": "",
+            "title": "Campaign Code",
+            "type": "string"
+          },
+          "current_tranche": {
+            "default": 0,
+            "title": "Current Tranche",
+            "type": "integer"
+          },
+          "enrollment_id": {
+            "title": "Enrollment Id",
+            "type": "string"
+          },
+          "lago_promo_wallet_id": {
+            "nullable": true,
+            "title": "Promo Wallet ID",
+            "type": "string"
+          },
+          "program_track": {
+            "title": "Program Track",
+            "type": "string"
+          },
+          "promo_expires_at": {
+            "nullable": true,
+            "title": "Promo Expires At",
+            "type": "string"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          },
+          "total_granted_cents": {
+            "default": 0,
+            "title": "Total Granted Cents",
+            "type": "integer"
+          },
+          "tranches": {
+            "items": {
+              "$ref": "#/components/schemas/GtcTrancheItem"
+            },
+            "title": "Tranches",
+            "type": "array"
+          }
+        },
+        "required": [
+          "enrollment_id",
+          "program_track",
+          "status"
+        ],
+        "title": "GtcEnrollmentSummary",
+        "type": "object"
+      },
+      "GtcTrancheItem": {
+        "additionalProperties": true,
+        "description": "Promotional credit tranche progress entry.",
+        "properties": {
+          "amount_cents": {
+            "title": "Amount Cents",
+            "type": "integer"
+          },
+          "granted": {
+            "title": "Granted",
+            "type": "boolean"
+          },
+          "requirement": {
+            "title": "Requirement",
+            "type": "string"
+          },
+          "title": {
+            "title": "Title",
+            "type": "string"
+          },
+          "tranche_number": {
+            "title": "Tranche Number",
+            "type": "integer"
+          },
+          "validity_days": {
+            "title": "Validity Days",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "tranche_number",
+          "amount_cents",
+          "validity_days",
+          "title",
+          "requirement",
+          "granted"
+        ],
+        "title": "GtcTrancheItem",
+        "type": "object"
+      },
       "HTTPValidationError": {
         "properties": {
           "detail": {
@@ -18949,6 +19466,33 @@
           "service"
         ],
         "title": "HealthResponse",
+        "type": "object"
+      },
+      "HfModelMetadataResponse": {
+        "description": "Model card facts resolved from Hugging Face Hub metadata, config, and README.",
+        "properties": {
+          "contextWindow": {
+            "nullable": true,
+            "title": "Contextwindow",
+            "type": "integer"
+          },
+          "description": {
+            "nullable": true,
+            "title": "Description",
+            "type": "string"
+          },
+          "license": {
+            "nullable": true,
+            "title": "License",
+            "type": "string"
+          },
+          "parameters": {
+            "nullable": true,
+            "title": "Parameters",
+            "type": "string"
+          }
+        },
+        "title": "HfModelMetadataResponse",
         "type": "object"
       },
       "HostdCertRecoverBody": {
@@ -20981,6 +21525,36 @@
         "title": "LatencyClass",
         "type": "string"
       },
+      "LegalConsentPolicy": {
+        "additionalProperties": true,
+        "description": "Active legal terms and privacy policy versions required for enrollment.",
+        "properties": {
+          "privacyPolicyUrl": {
+            "title": "Privacypolicyurl",
+            "type": "string"
+          },
+          "privacyPolicyVersion": {
+            "title": "Privacypolicyversion",
+            "type": "string"
+          },
+          "termsUrl": {
+            "title": "Termsurl",
+            "type": "string"
+          },
+          "termsVersion": {
+            "title": "Termsversion",
+            "type": "string"
+          }
+        },
+        "required": [
+          "termsVersion",
+          "privacyPolicyVersion",
+          "termsUrl",
+          "privacyPolicyUrl"
+        ],
+        "title": "LegalConsentPolicy",
+        "type": "object"
+      },
       "ListScheduledIdleWindowsResponse": {
         "description": "Typed list response for Mode 1B scheduled idle lending windows.",
         "properties": {
@@ -22702,6 +23276,157 @@
         "title": "OrgAuditLogSinksResponse",
         "type": "object"
       },
+      "OrganizationEnrollmentDisclosures": {
+        "additionalProperties": true,
+        "description": "Framework disclosures surfaced during organization creation.",
+        "properties": {
+          "gdpr": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ResidencyDisclosure"
+              }
+            ],
+            "nullable": true
+          },
+          "lgpd": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ResidencyDisclosure"
+              }
+            ],
+            "nullable": true
+          }
+        },
+        "title": "OrganizationEnrollmentDisclosures",
+        "type": "object"
+      },
+      "OrganizationEnrollmentPolicy": {
+        "additionalProperties": true,
+        "description": "Active data residency zones, legal consent versions, and existing membership status.",
+        "properties": {
+          "allowedCountries": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "enum": [
+                  "*"
+                ],
+                "type": "string"
+              }
+            ],
+            "title": "Allowedcountries"
+          },
+          "defaultRegion": {
+            "title": "Defaultregion",
+            "type": "string"
+          },
+          "defaultResidencyMode": {
+            "enum": [
+              "flexible",
+              "strict_home_jurisdiction"
+            ],
+            "title": "Defaultresidencymode",
+            "type": "string"
+          },
+          "disclosures": {
+            "$ref": "#/components/schemas/OrganizationEnrollmentDisclosures"
+          },
+          "existingExternalOrgId": {
+            "nullable": true,
+            "title": "Existingexternalorgid",
+            "type": "string"
+          },
+          "existingOrganizationId": {
+            "nullable": true,
+            "title": "Existingorganizationid",
+            "type": "string"
+          },
+          "hasOrganization": {
+            "title": "Hasorganization",
+            "type": "boolean"
+          },
+          "legalConsent": {
+            "$ref": "#/components/schemas/LegalConsentPolicy"
+          },
+          "recommendedEuCountries": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Recommendedeucountries",
+            "type": "array"
+          },
+          "zones": {
+            "items": {
+              "$ref": "#/components/schemas/EnrollmentZoneOption"
+            },
+            "title": "Zones",
+            "type": "array"
+          }
+        },
+        "required": [
+          "hasOrganization",
+          "defaultRegion",
+          "defaultResidencyMode",
+          "allowedCountries",
+          "legalConsent"
+        ],
+        "title": "OrganizationEnrollmentPolicy",
+        "type": "object"
+      },
+      "OrganizationResidencyPolicy": {
+        "additionalProperties": true,
+        "description": "Authoritative organization two-axis data residency policy.",
+        "properties": {
+          "accountResidencyMode": {
+            "enum": [
+              "flexible",
+              "strict_home_jurisdiction"
+            ],
+            "title": "Accountresidencymode",
+            "type": "string"
+          },
+          "dataResidencyRegion": {
+            "title": "Dataresidencyregion",
+            "type": "string"
+          },
+          "explicitCrossRegionAllowed": {
+            "title": "Explicitcrossregionallowed",
+            "type": "boolean"
+          },
+          "homeCell": {
+            "default": "",
+            "title": "Homecell",
+            "type": "string"
+          },
+          "homeComputeRegion": {
+            "title": "Homecomputeregion",
+            "type": "string"
+          },
+          "lockedByCompliancePolicy": {
+            "default": false,
+            "title": "Lockedbycompliancepolicy",
+            "type": "boolean"
+          },
+          "organizationId": {
+            "title": "Organizationid",
+            "type": "string"
+          }
+        },
+        "required": [
+          "organizationId",
+          "dataResidencyRegion",
+          "homeComputeRegion",
+          "accountResidencyMode",
+          "explicitCrossRegionAllowed"
+        ],
+        "title": "OrganizationResidencyPolicy",
+        "type": "object"
+      },
       "OrganizationSettingsResponse": {
         "additionalProperties": true,
         "description": "Organization profile & settings (`GET/PATCH /v1/settings/organization`).",
@@ -22972,6 +23697,86 @@
         ],
         "title": "PrepStatus",
         "type": "string"
+      },
+      "PrepaidBalanceSnapshot": {
+        "additionalProperties": true,
+        "description": "Organization prepaid wallet balance and recent top-up history.",
+        "properties": {
+          "activated": {
+            "default": false,
+            "title": "Activated",
+            "type": "boolean"
+          },
+          "balance_cents": {
+            "nullable": true,
+            "title": "Balance Cents",
+            "type": "integer"
+          },
+          "can_manage_billing": {
+            "default": false,
+            "title": "Can Manage Billing",
+            "type": "boolean"
+          },
+          "currency": {
+            "default": "usd",
+            "title": "Currency",
+            "type": "string"
+          },
+          "maximum_top_up_cents": {
+            "nullable": true,
+            "title": "Maximum Top Up Cents",
+            "type": "integer"
+          },
+          "minimum_top_up_cents": {
+            "nullable": true,
+            "title": "Minimum Top Up Cents",
+            "type": "integer"
+          },
+          "top_ups": {
+            "items": {
+              "$ref": "#/components/schemas/PrepaidTopUpRecord"
+            },
+            "title": "Top Ups",
+            "type": "array"
+          }
+        },
+        "title": "PrepaidBalanceSnapshot",
+        "type": "object"
+      },
+      "PrepaidTopUpRecord": {
+        "additionalProperties": true,
+        "description": "Prepaid wallet top-up transaction record.",
+        "properties": {
+          "amount_cents": {
+            "title": "Amount Cents",
+            "type": "integer"
+          },
+          "created_at": {
+            "title": "Created At",
+            "type": "string"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "payment_url": {
+            "nullable": true,
+            "title": "Payment Url",
+            "type": "string"
+          },
+          "status": {
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "amount_cents",
+          "status",
+          "created_at"
+        ],
+        "title": "PrepaidTopUpRecord",
+        "type": "object"
       },
       "PresignVaultUploadBody": {
         "properties": {
@@ -25573,6 +26378,41 @@
           "parentResellerOrgId"
         ],
         "title": "ResellerUsageResponse",
+        "type": "object"
+      },
+      "ResidencyDisclosure": {
+        "additionalProperties": true,
+        "description": "Regional regulatory disclosure notice.",
+        "properties": {
+          "country": {
+            "nullable": true,
+            "title": "Country",
+            "type": "string"
+          },
+          "framework": {
+            "title": "Framework",
+            "type": "string"
+          },
+          "recommendedRegion": {
+            "nullable": true,
+            "title": "Recommendedregion",
+            "type": "string"
+          },
+          "region": {
+            "nullable": true,
+            "title": "Region",
+            "type": "string"
+          },
+          "summary": {
+            "title": "Summary",
+            "type": "string"
+          }
+        },
+        "required": [
+          "framework",
+          "summary"
+        ],
+        "title": "ResidencyDisclosure",
         "type": "object"
       },
       "ResumeRequest": {
@@ -29348,6 +30188,131 @@
         "title": "ServerMarketplaceLeaseRequest",
         "type": "object"
       },
+      "ServiceAccountListResponse": {
+        "additionalProperties": true,
+        "description": "Collection of organization service accounts.",
+        "properties": {
+          "service_accounts": {
+            "items": {
+              "$ref": "#/components/schemas/ServiceAccountRecord"
+            },
+            "title": "Service Accounts",
+            "type": "array"
+          }
+        },
+        "title": "ServiceAccountListResponse",
+        "type": "object"
+      },
+      "ServiceAccountRecord": {
+        "additionalProperties": true,
+        "description": "Organization machine service account summary.",
+        "properties": {
+          "created_at": {
+            "nullable": true,
+            "title": "Created At",
+            "type": "string"
+          },
+          "description": {
+            "nullable": true,
+            "title": "Description",
+            "type": "string"
+          },
+          "disabled": {
+            "nullable": true,
+            "title": "Disabled",
+            "type": "boolean"
+          },
+          "name": {
+            "nullable": true,
+            "title": "Name",
+            "type": "string"
+          },
+          "organization_id": {
+            "nullable": true,
+            "title": "Organization Id",
+            "type": "string"
+          },
+          "scopes": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Scopes",
+            "type": "array"
+          },
+          "service_account_id": {
+            "nullable": true,
+            "title": "Service Account Id",
+            "type": "string"
+          },
+          "status": {
+            "nullable": true,
+            "title": "Status",
+            "type": "string"
+          },
+          "updated_at": {
+            "nullable": true,
+            "title": "Updated At",
+            "type": "string"
+          }
+        },
+        "title": "ServiceAccountRecord",
+        "type": "object"
+      },
+      "ServiceAccountResourceResponse": {
+        "additionalProperties": true,
+        "description": "Typed envelope returned by organization service-account resource operations.",
+        "properties": {
+          "credential_id": {
+            "nullable": true,
+            "title": "Credential Id",
+            "type": "string"
+          },
+          "deleted": {
+            "nullable": true,
+            "title": "Deleted",
+            "type": "boolean"
+          },
+          "federation_rules": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "nullable": true,
+            "title": "Federation Rules",
+            "type": "array"
+          },
+          "organization_id": {
+            "nullable": true,
+            "title": "Organization Id",
+            "type": "string"
+          },
+          "rule_id": {
+            "nullable": true,
+            "title": "Rule Id",
+            "type": "string"
+          },
+          "service_account_id": {
+            "nullable": true,
+            "title": "Service Account Id",
+            "type": "string"
+          },
+          "service_accounts": {
+            "items": {
+              "$ref": "#/components/schemas/ServiceAccountRecord"
+            },
+            "nullable": true,
+            "title": "Service Accounts",
+            "type": "array"
+          },
+          "status": {
+            "nullable": true,
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "title": "ServiceAccountResourceResponse",
+        "type": "object"
+      },
       "Sha256Digest": {
         "pattern": "^[a-f0-9]{64}$",
         "type": "string"
@@ -31633,6 +32598,139 @@
           }
         },
         "title": "TemplatesListResponse",
+        "type": "object"
+      },
+      "TierAndCreditsSnapshot": {
+        "additionalProperties": true,
+        "description": "Organization spend tier, credit balances, and operational quota limits.",
+        "properties": {
+          "cash_balance_cents": {
+            "default": 0,
+            "title": "Cash Balance Cents",
+            "type": "integer"
+          },
+          "cumulative_paid_deposit_cents": {
+            "default": 0,
+            "title": "Cumulative Paid Deposit Cents",
+            "type": "integer"
+          },
+          "currency": {
+            "default": "usd",
+            "title": "Currency",
+            "type": "string"
+          },
+          "daily_spend_cap_cents": {
+            "default": 0,
+            "title": "Daily Spend Cap Cents",
+            "type": "integer"
+          },
+          "effective_top_up_max_cents": {
+            "default": 0,
+            "title": "Effective Top Up Max Cents",
+            "type": "integer"
+          },
+          "effective_top_up_min_cents": {
+            "default": 0,
+            "title": "Effective Top Up Min Cents",
+            "type": "integer"
+          },
+          "first_top_up_min_cents": {
+            "default": 0,
+            "title": "First Top Up Min Cents",
+            "type": "integer"
+          },
+          "gtc_enrollment": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/GtcEnrollmentSummary"
+              }
+            ],
+            "nullable": true
+          },
+          "max_concurrent_sandboxes": {
+            "default": 0,
+            "title": "Max Concurrent Sandboxes",
+            "type": "integer"
+          },
+          "max_xpus": {
+            "default": 0,
+            "title": "Max Xpus",
+            "type": "integer"
+          },
+          "next_tier": {
+            "nullable": true,
+            "title": "Next Tier",
+            "type": "string"
+          },
+          "next_tier_remaining_cents": {
+            "default": 0,
+            "title": "Next Tier Remaining Cents",
+            "type": "integer"
+          },
+          "next_tier_threshold_cents": {
+            "nullable": true,
+            "title": "Next Tier Threshold Cents",
+            "type": "integer"
+          },
+          "organization_id": {
+            "default": "",
+            "title": "Organization Id",
+            "type": "string"
+          },
+          "override_tier": {
+            "nullable": true,
+            "title": "Override Tier",
+            "type": "string"
+          },
+          "promo_balance_cents": {
+            "default": 0,
+            "title": "Promo Balance Cents",
+            "type": "integer"
+          },
+          "promo_expires_at": {
+            "nullable": true,
+            "title": "Promo Expires At",
+            "type": "string"
+          },
+          "promo_wallet_lago_id": {
+            "nullable": true,
+            "title": "Promo Wallet Billing ID",
+            "type": "string"
+          },
+          "promo_zero_burn_only": {
+            "default": false,
+            "title": "Promo Zero Burn Only",
+            "type": "boolean"
+          },
+          "rpm_limit": {
+            "default": 0,
+            "title": "Rpm Limit",
+            "type": "integer"
+          },
+          "spend_tier": {
+            "title": "Spend Tier",
+            "type": "string"
+          },
+          "subsequent_top_up_min_cents": {
+            "default": 0,
+            "title": "Subsequent Top Up Min Cents",
+            "type": "integer"
+          },
+          "tier_label": {
+            "title": "Tier Label",
+            "type": "string"
+          },
+          "tpm_limit": {
+            "default": 0,
+            "title": "Tpm Limit",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "spend_tier",
+          "tier_label"
+        ],
+        "title": "TierAndCreditsSnapshot",
         "type": "object"
       },
       "TierPolicy": {
@@ -34094,6 +35192,18 @@
           }
         },
         "title": "UpdateOrgAuditConfigPayload",
+        "type": "object"
+      },
+      "UpdateOrganizationResidencyPolicyRequest": {
+        "description": "Request body for updating an organization's account residency mode.",
+        "properties": {
+          "accountResidencyMode": {
+            "default": "",
+            "title": "Accountresidencymode",
+            "type": "string"
+          }
+        },
+        "title": "UpdateOrganizationResidencyPolicyRequest",
         "type": "object"
       },
       "UpdateTraceConsentRequest": {
@@ -48750,9 +49860,19 @@
     },
     "/v1/agents/vaults": {
       "get": {
-        "description": "List tenant-scoped Managed Agent S3 Vaults (project-scoped S3 and attached remote S3).",
+        "description": "List tenant-scoped Managed Agent S3 Vaults (project-scoped S3 and attached remote S3).\n\nOmits heavy per-file ``contentPreview`` blobs on list responses; pass ``?include_files=false``\nto omit the ``files`` array completely while preserving accurate ACL-filtered counts and totals.",
         "operationId": "listAgentVaults",
         "parameters": [
+          {
+            "in": "query",
+            "name": "include_files",
+            "required": false,
+            "schema": {
+              "default": true,
+              "title": "Include Files",
+              "type": "boolean"
+            }
+          },
           {
             "description": "Maximum number of items to return per page (1-200).",
             "in": "query",
@@ -48825,6 +49945,16 @@
               }
             },
             "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
           },
           "429": {
             "content": {
@@ -55744,6 +56874,577 @@
         "x-fwdi-stability": "preview"
       }
     },
+    "/v1/billing/model-factory/activate": {
+      "post": {
+        "description": "Activate Model Factory for the signed-in billing admin's organization with a fresh server-side request ID.",
+        "operationId": "activateModelFactory",
+        "parameters": [
+          {
+            "description": "Optional client-generated idempotency key (24h deduplication window; payload mismatch returns 409 IDEMPOTENCY_CONFLICT).",
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": false,
+            "schema": {
+              "maxLength": 256,
+              "minLength": 1,
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Model Factory activated for the organization"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "HumanUserBearer": []
+          }
+        ],
+        "summary": "Activate Model Factory",
+        "tags": [
+          "billing"
+        ],
+        "x-fwdi-audience": "human-only",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-human-only": true,
+        "x-fwdi-idempotency-mode": "idempotency-key",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/billing/prepaid": {
+      "get": {
+        "description": "Return the signed-in organization's prepaid wallet balance and recent top-ups.",
+        "operationId": "getPrepaidBilling",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PrepaidBalanceSnapshot"
+                }
+              }
+            },
+            "description": "Organization prepaid wallet snapshot"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "HumanUserBearer": []
+          }
+        ],
+        "summary": "Get Prepaid Billing",
+        "tags": [
+          "billing"
+        ],
+        "x-fwdi-audience": "human-only",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-human-only": true,
+        "x-fwdi-idempotent": false,
+        "x-fwdi-pagination-mode": "singleton",
+        "x-fwdi-scopes": [],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/billing/tier-and-credits": {
+      "get": {
+        "description": "Return the signed-in organization's spend tier, promotional credits, and quota limits.",
+        "operationId": "getBillingTierAndCredits",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/components/schemas/TierAndCreditsSnapshot"
+                    },
+                    {
+                      "$ref": "#/components/schemas/TierAndCreditsSnapshot"
+                    }
+                  ],
+                  "nullable": true,
+                  "title": "Response 200 Get Billing Tier And Credits V1 Billing Tier And Credits Get"
+                }
+              }
+            },
+            "description": "Organization spend tier, credit balances, and quota limits (or null if unavailable)"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "HumanUserBearer": []
+          }
+        ],
+        "summary": "Get Billing Tier And Credits",
+        "tags": [
+          "billing"
+        ],
+        "x-fwdi-audience": "human-only",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-human-only": true,
+        "x-fwdi-idempotent": false,
+        "x-fwdi-pagination-mode": "singleton",
+        "x-fwdi-scopes": [],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/billing/top-ups": {
+      "post": {
+        "description": "Start an idempotent prepaid wallet top-up for the signed-in organization.",
+        "operationId": "createPrepaidTopUp",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "Idempotency-Key",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreatePrepaidTopUpRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PrepaidTopUpRecord"
+                }
+              }
+            },
+            "description": "Prepaid top-up checkout record created"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "HumanUserBearer": []
+          }
+        ],
+        "summary": "Create Prepaid Top Up",
+        "tags": [
+          "billing"
+        ],
+        "x-fwdi-audience": "human-only",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-human-only": true,
+        "x-fwdi-idempotency-mode": "idempotency-key",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/bootstrap": {
+      "get": {
+        "description": "Return tenant context, onboarding status, entitlements, quota alert, and maintenance banner in one request.",
+        "operationId": "getBootstrap",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BootstrapSnapshotResponse"
+                }
+              }
+            },
+            "description": "Consolidated bootstrap snapshot"
+          },
+          "304": {
+            "description": "Not Modified (If-None-Match matched current ETag)"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Get Bootstrap",
+        "tags": [
+          "bootstrap"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-pagination-mode": "singleton",
+        "x-fwdi-scopes": [
+          "usage:read"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
     "/v1/catalog/clusters": {
       "get": {
         "description": "Unauthenticated public 36m floor rate catalog (`` / ``).",
@@ -56099,6 +57800,20 @@
         "operationId": "listClusters",
         "parameters": [
           {
+            "in": "query",
+            "name": "view",
+            "required": false,
+            "schema": {
+              "default": "summary",
+              "enum": [
+                "summary",
+                "full"
+              ],
+              "title": "View",
+              "type": "string"
+            }
+          },
+          {
             "description": "Maximum number of items to return per page (1-200).",
             "in": "query",
             "name": "limit",
@@ -56170,6 +57885,16 @@
               }
             },
             "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
           },
           "429": {
             "content": {
@@ -76491,24 +78216,35 @@
         "operationId": "listComputePods",
         "parameters": [
           {
-            "description": "Maximum number of items to return per page (1-200).",
             "in": "query",
             "name": "limit",
             "required": false,
             "schema": {
-              "default": 50,
               "maximum": 200,
               "minimum": 1,
+              "nullable": true,
+              "title": "Limit",
               "type": "integer"
             }
           },
           {
-            "description": "Opaque HMAC-signed tenant-bound cursor returned as `nextCursor` by the previous page.",
             "in": "query",
             "name": "after",
             "required": false,
             "schema": {
+              "nullable": true,
+              "title": "After",
               "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "reconcile",
+            "required": false,
+            "schema": {
+              "default": false,
+              "title": "Reconcile",
+              "type": "boolean"
             }
           }
         ],
@@ -76562,6 +78298,16 @@
               }
             },
             "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
           },
           "429": {
             "content": {
@@ -80795,6 +82541,157 @@
         "x-fwdi-idempotent": true,
         "x-fwdi-scopes": [
           "evaluations:write"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/events/stream": {
+      "get": {
+        "description": "Stream tenant-scoped control-plane delta events over Server-Sent Events (`text/event-stream`).",
+        "operationId": "streamControlPlaneEvents",
+        "parameters": [
+          {
+            "description": "Comma-separated subset of topics (deployments,clusters,compute_pods,sandboxes,training,batch,approvals,usage_alerts). Defaults to all topics.",
+            "in": "query",
+            "name": "topics",
+            "required": false,
+            "schema": {
+              "description": "Comma-separated subset of topics (deployments,clusters,compute_pods,sandboxes,training,batch,approvals,usage_alerts). Defaults to all topics.",
+              "nullable": true,
+              "title": "Topics",
+              "type": "string"
+            }
+          },
+          {
+            "description": "Resume cursor (Valkey stream ID or sequence). Falls back to Last-Event-ID header.",
+            "in": "query",
+            "name": "after",
+            "required": false,
+            "schema": {
+              "description": "Resume cursor (Valkey stream ID or sequence). Falls back to Last-Event-ID header.",
+              "nullable": true,
+              "title": "After",
+              "type": "string"
+            }
+          },
+          {
+            "in": "header",
+            "name": "Last-Event-ID",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "Last-Event-Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "text/event-stream": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Server-Sent Events (`text/event-stream`) multiplexed tenant control-plane delta stream with gapless cursor replay, topic filtering, and periodic heartbeats."
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": []
+          }
+        ],
+        "summary": "Stream Control Plane Events",
+        "tags": [
+          "events"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-pagination-mode": "singleton",
+        "x-fwdi-scopes": [
+          "usage:read"
         ],
         "x-fwdi-stability": "preview"
       }
@@ -86837,6 +88734,132 @@
         "x-fwdi-stability": "stable"
       }
     },
+    "/v1/models/hf-metadata": {
+      "get": {
+        "description": "Resolve parameter count, context window, license, and model card summary from Hugging Face Hub.",
+        "operationId": "getHuggingFaceModelMetadata",
+        "parameters": [
+          {
+            "description": "Hugging Face repository slug in '<owner>/<model>' format",
+            "in": "query",
+            "name": "repo",
+            "required": false,
+            "schema": {
+              "default": "",
+              "description": "Hugging Face repository slug in '<owner>/<model>' format",
+              "title": "Repo",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HfModelMetadataResponse"
+                }
+              }
+            },
+            "description": "Resolved Hugging Face model metadata"
+          },
+          "304": {
+            "description": "Not Modified (If-None-Match matched current ETag)"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [],
+        "summary": "Get Hf Model Metadata",
+        "tags": [
+          "models"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-idempotent": false,
+        "x-fwdi-pagination-mode": "singleton",
+        "x-fwdi-scopes": [],
+        "x-fwdi-stability": "stable"
+      }
+    },
     "/v1/onboarding/complete": {
       "post": {
         "operationId": "completeOnboarding",
@@ -87072,6 +89095,1219 @@
         "x-fwdi-human-only": true,
         "x-fwdi-idempotent": false,
         "x-fwdi-pagination-mode": "singleton",
+        "x-fwdi-scopes": [],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/organization": {
+      "post": {
+        "description": "Create a new organization with deterministic slug derivation, single-flight dedup, and 409 recovery.",
+        "operationId": "createOrganization",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": false,
+            "schema": {
+              "nullable": true,
+              "title": "Idempotency-Key",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateOrganizationRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreatedOrganizationReceipt"
+                }
+              }
+            },
+            "description": "Organization created or recovered"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "HumanUserBearer": []
+          }
+        ],
+        "summary": "Create Organization",
+        "tags": [
+          "organization"
+        ],
+        "x-fwdi-audience": "human-only",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-human-only": true,
+        "x-fwdi-idempotency-mode": "idempotency-key",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/organization/enrollment-policy": {
+      "get": {
+        "description": "Return active residency zones, allowed countries, legal consent versions, and membership status.",
+        "operationId": "getOrganizationEnrollmentPolicy",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OrganizationEnrollmentPolicy"
+                }
+              }
+            },
+            "description": "Active residency zones, legal consent versions, and membership status"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "HumanUserBearer": []
+          }
+        ],
+        "summary": "Get Organization Enrollment Policy",
+        "tags": [
+          "organization"
+        ],
+        "x-fwdi-audience": "human-only",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-human-only": true,
+        "x-fwdi-idempotent": false,
+        "x-fwdi-pagination-mode": "singleton",
+        "x-fwdi-scopes": [],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/organization/residency-policy": {
+      "get": {
+        "description": "Fetch the active organization's authoritative two-axis residency policy.",
+        "operationId": "getOrganizationResidencyPolicy",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OrganizationResidencyPolicy"
+                }
+              }
+            },
+            "description": "Active organization residency policy"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "HumanUserBearer": []
+          }
+        ],
+        "summary": "Get Organization Residency Policy",
+        "tags": [
+          "organization"
+        ],
+        "x-fwdi-audience": "human-only",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-human-only": true,
+        "x-fwdi-idempotent": false,
+        "x-fwdi-pagination-mode": "singleton",
+        "x-fwdi-scopes": [],
+        "x-fwdi-stability": "preview"
+      },
+      "put": {
+        "description": "Update the active organization's two-axis home-region residency mode (owner/admin only).",
+        "operationId": "updateOrganizationResidencyPolicy",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateOrganizationResidencyPolicyRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OrganizationResidencyPolicy"
+                }
+              }
+            },
+            "description": "Updated organization residency policy"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "HumanUserBearer": []
+          }
+        ],
+        "summary": "Update Organization Residency Policy",
+        "tags": [
+          "organization"
+        ],
+        "x-fwdi-audience": "human-only",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-human-only": true,
+        "x-fwdi-idempotency-mode": "naturally-idempotent",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/organization/service-accounts": {
+      "get": {
+        "description": "List organization service accounts.",
+        "operationId": "listOrganizationServiceAccounts",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ServiceAccountListResponse"
+                }
+              }
+            },
+            "description": "Organization service accounts list"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "HumanUserBearer": []
+          }
+        ],
+        "summary": "List Organization Service Accounts",
+        "tags": [
+          "organization"
+        ],
+        "x-fwdi-audience": "human-only",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-human-only": true,
+        "x-fwdi-idempotent": false,
+        "x-fwdi-pagination-mode": "singleton",
+        "x-fwdi-scopes": [],
+        "x-fwdi-stability": "preview"
+      },
+      "post": {
+        "description": "Create a new organization service account.",
+        "operationId": "createOrganizationServiceAccount",
+        "parameters": [
+          {
+            "description": "Optional client-generated idempotency key (24h deduplication window; payload mismatch returns 409 IDEMPOTENCY_CONFLICT).",
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": false,
+            "schema": {
+              "maxLength": 256,
+              "minLength": 1,
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ServiceAccountResourceResponse"
+                }
+              }
+            },
+            "description": "Organization service account created"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "HumanUserBearer": []
+          }
+        ],
+        "summary": "Create Organization Service Account",
+        "tags": [
+          "organization"
+        ],
+        "x-fwdi-audience": "human-only",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-human-only": true,
+        "x-fwdi-idempotency-mode": "idempotency-key",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/organization/service-accounts/{path}": {
+      "delete": {
+        "description": "Delete an organization service account, credential, or federation rule.",
+        "operationId": "deleteOrganizationServiceAccountResource",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "path",
+            "required": true,
+            "schema": {
+              "title": "Path",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ServiceAccountResourceResponse"
+                }
+              }
+            },
+            "description": "Service account resource deleted"
+          },
+          "204": {
+            "description": "Service account resource deleted"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "HumanUserBearer": []
+          }
+        ],
+        "summary": "Delete Organization Service Account Resource",
+        "tags": [
+          "organization"
+        ],
+        "x-fwdi-audience": "human-only",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-human-only": true,
+        "x-fwdi-idempotency-mode": "naturally-idempotent",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [],
+        "x-fwdi-stability": "preview"
+      },
+      "get": {
+        "description": "Read an organization service account or its federation rules.",
+        "operationId": "getOrganizationServiceAccountResource",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "path",
+            "required": true,
+            "schema": {
+              "title": "Path",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ServiceAccountResourceResponse"
+                }
+              }
+            },
+            "description": "Service account resource"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "HumanUserBearer": []
+          }
+        ],
+        "summary": "Get Organization Service Account Resource",
+        "tags": [
+          "organization"
+        ],
+        "x-fwdi-audience": "human-only",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-human-only": true,
+        "x-fwdi-idempotent": false,
+        "x-fwdi-scopes": [],
+        "x-fwdi-stability": "preview"
+      },
+      "patch": {
+        "description": "Update an organization service account.",
+        "operationId": "patchOrganizationServiceAccountResource",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "path",
+            "required": true,
+            "schema": {
+              "title": "Path",
+              "type": "string"
+            }
+          },
+          {
+            "description": "Optional client-generated idempotency key (24h deduplication window; payload mismatch returns 409 IDEMPOTENCY_CONFLICT).",
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": false,
+            "schema": {
+              "maxLength": 256,
+              "minLength": 1,
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ServiceAccountResourceResponse"
+                }
+              }
+            },
+            "description": "Service account updated"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "HumanUserBearer": []
+          }
+        ],
+        "summary": "Patch Organization Service Account Resource",
+        "tags": [
+          "organization"
+        ],
+        "x-fwdi-audience": "human-only",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-human-only": true,
+        "x-fwdi-idempotency-mode": "idempotency-key",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [],
+        "x-fwdi-stability": "preview"
+      },
+      "post": {
+        "description": "Toggle a service account or create credentials or federation rules.",
+        "operationId": "postOrganizationServiceAccountResource",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "path",
+            "required": true,
+            "schema": {
+              "title": "Path",
+              "type": "string"
+            }
+          },
+          {
+            "description": "Optional client-generated idempotency key (24h deduplication window; payload mismatch returns 409 IDEMPOTENCY_CONFLICT).",
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": false,
+            "schema": {
+              "maxLength": 256,
+              "minLength": 1,
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ServiceAccountResourceResponse"
+                }
+              }
+            },
+            "description": "Service account action completed"
+          },
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ServiceAccountResourceResponse"
+                }
+              }
+            },
+            "description": "Service account child resource created"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "HumanUserBearer": []
+          }
+        ],
+        "summary": "Post Organization Service Account Resource",
+        "tags": [
+          "organization"
+        ],
+        "x-fwdi-audience": "human-only",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-human-only": true,
+        "x-fwdi-idempotency-mode": "idempotency-key",
+        "x-fwdi-idempotent": true,
         "x-fwdi-scopes": [],
         "x-fwdi-stability": "preview"
       }
@@ -99657,6 +102893,16 @@
               "nullable": true,
               "title": "After",
               "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "summary",
+            "required": false,
+            "schema": {
+              "default": false,
+              "title": "Summary",
+              "type": "boolean"
             }
           }
         ],
