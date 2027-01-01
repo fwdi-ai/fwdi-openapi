@@ -2,15 +2,15 @@
   "contractVersion": "1.0.0-alpha.1",
   "files": {
     "partner/v1/partner.openapi-3.0.json": {
-      "bytes": 134084,
+      "bytes": 134223,
       "operations": 20,
-      "sha256": "30d3569bc028f94dc012ffb4aedb0e75fa43283a9ceb5c12b3ca3660a761c954",
+      "sha256": "1293571f5615ff07a8cf730d5a4247d17831abc5e2187ce9b4db809becc1d324",
       "stableOperations": 0
     },
     "partner/v1/partner.openapi.json": {
-      "bytes": 140049,
+      "bytes": 140188,
       "operations": 20,
-      "sha256": "3e33e68c44657f791f4ba9b4eac2b6187f76b3af98c61d7cfb93e3027c0b3b54",
+      "sha256": "a945f71b8a0525df8448d9d9037dcf57cc9e451546f0b9c9eb67c218c7194a2a",
       "stableOperations": 0
     },
     "public/v1/agent.openapi.json": {
@@ -20,16 +20,16 @@
       "stableOperations": 0
     },
     "public/v1/grid.openapi-3.0.json": {
-      "bytes": 3185940,
-      "operations": 528,
-      "sha256": "a99a8ef03179fb73a837eae071e8211aa9766e515189e231719b8f9b5ac8a135",
-      "stableOperations": 45
+      "bytes": 3369804,
+      "operations": 558,
+      "sha256": "97b91f6d06945850ce02dee3b2d2517f21344680439590eb7b08a6d003530765",
+      "stableOperations": 47
     },
     "public/v1/grid.openapi.json": {
-      "bytes": 3425834,
-      "operations": 528,
-      "sha256": "c46115e3b6d7f464db1d55f9d5589a97040a1af655c9a33b05eeb23805c0f0c1",
-      "stableOperations": 45
+      "bytes": 3629631,
+      "operations": 558,
+      "sha256": "0e6a4f426878cd6d73b94a7275f1f76189daaffcf73b23bf7c32e852fc8e2664",
+      "stableOperations": 47
     },
     "public/v1/identity.openapi-3.0.json": {
       "bytes": 74722,
@@ -44,15 +44,15 @@
       "stableOperations": 19
     },
     "public/v1/inference.openapi-3.0.json": {
-      "bytes": 535882,
+      "bytes": 535945,
       "operations": 77,
-      "sha256": "31d3c5b8ed704fbf6aa3433882af19f59a1eedcae600bd7021043d704ff6bdd6",
+      "sha256": "9bc494be799cd01bf28e42a0f09d5733bcad92d69696c6cdc0fd8650fbc5da4b",
       "stableOperations": 17
     },
     "public/v1/inference.openapi.json": {
-      "bytes": 602607,
+      "bytes": 602670,
       "operations": 77,
-      "sha256": "d8bc39bc731506980679f08334489216f8f0f64f19c63c0ab9c96a80b48f0587",
+      "sha256": "4e671709414446c9c9d44b1ea08420c946ce7798a536ce8f3971d128da8aa198",
       "stableOperations": 17
     }
   },

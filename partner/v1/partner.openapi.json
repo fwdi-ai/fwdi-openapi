@@ -4924,6 +4924,10 @@
       "name": "scheduler"
     },
     {
+      "description": "Forward Fast Images remote builds, RAFS v6 conversion, and replication",
+      "name": "compute-images"
+    },
+    {
       "description": "Launchpad Compute Pods on gVisor Spot-first ComputeClasses",
       "name": "compute-pods"
     },
