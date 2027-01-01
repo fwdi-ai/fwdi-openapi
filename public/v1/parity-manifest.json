@@ -689,6 +689,32 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "DELETE /v1/exchange/elastic-yield/clusters/{}/windows/{}",
+      "area": "Marketplace, yield & reseller",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "cancelElasticYieldScheduledWindow",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "DELETE /v1/exchange/partner-nodes/{}",
       "area": "Marketplace, yield & reseller",
       "audience": "partner",
@@ -5440,6 +5466,32 @@
       "operationId": "getElasticYieldPolicy",
       "otherAddresses": [],
       "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/exchange/elastic-yield/clusters/{}/windows",
+      "area": "Marketplace, yield & reseller",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "listElasticYieldScheduledWindows",
+      "otherAddresses": [],
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
       "whoMayUse": "anyone"
@@ -13396,6 +13448,32 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "POST /v1/exchange/elastic-yield/clusters/{}/kill-switch",
+      "area": "Marketplace, yield & reseller",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "triggerElasticYieldClusterKillSwitch",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "POST /v1/exchange/elastic-yield/clusters/{}/reclaim",
       "area": "Marketplace, yield & reseller",
       "audience": "public",
@@ -13425,6 +13503,32 @@
       "operationId": "reclaimElasticYieldCluster",
       "otherAddresses": [],
       "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/exchange/elastic-yield/clusters/{}/windows",
+      "area": "Marketplace, yield & reseller",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "createElasticYieldScheduledWindow",
+      "otherAddresses": [],
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
       "whoMayUse": "anyone"
@@ -25600,7 +25704,7 @@
       "done": 575,
       "dropped": 0,
       "exempt": 10,
-      "planned": 1
+      "planned": 5
     },
     "byArea": {
       "Agents & templates": {
@@ -25669,10 +25773,10 @@
         "dropped": 0,
         "exempt": 0,
         "inScope": 45,
-        "planned": 0,
+        "planned": 4,
         "python": 45,
         "rust": 45,
-        "totalActions": 45,
+        "totalActions": 49,
         "typescript": 45
       },
       "Model Factory": {
@@ -25760,11 +25864,11 @@
       "prodAnswers": 0,
       "prodMissing": 0,
       "prodRegional": 17,
-      "prodUnprobed": 569,
+      "prodUnprobed": 573,
       "testAnswers": 0,
       "testMissing": 0,
       "testRegional": 17,
-      "testUnprobed": 569
+      "testUnprobed": 573
     },
     "pythonCommands": {
       "done": 425,
@@ -25775,7 +25879,7 @@
       "rustParityPct": 100.0,
       "total": 442
     },
-    "totalCanonicalActions": 586,
+    "totalCanonicalActions": 590,
     "unmappedClientCalls": 19
   },
   "unmappedClientCalls": [

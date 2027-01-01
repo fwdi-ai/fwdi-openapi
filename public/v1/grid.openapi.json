@@ -8853,17 +8853,6 @@
             ],
             "title": "Shared Storage Group Id"
           },
-          "storageTierGroup": {
-            "default": "standard",
-            "description": "Vendor-neutral 3-tier storage group: 'standard' (Elastic Regional Storage), 'performance' (Fast Workspace & Hot Cache), or 'extreme' (Shared Parallel All-Flash POSIX in Super-Hubs).",
-            "enum": [
-              "standard",
-              "performance",
-              "extreme"
-            ],
-            "title": "Storagetiergroup",
-            "type": "string"
-          },
           "storage_bucket_scope": {
             "anyOf": [
               {
@@ -8887,7 +8876,9 @@
                   "rapid_zonal_elastic",
                   "s3_posix_low_cost",
                   "shared_zonal_lustre",
-                  "dedicated_spine_lustre"
+                  "dedicated_spine_lustre",
+                  "weka_shared_fast",
+                  "aws_fsx_lustre"
                 ],
                 "type": "string"
               },
@@ -8895,9 +8886,23 @@
                 "type": "null"
               }
             ],
-            "deprecated": true,
-            "description": "Deprecated legacy storage tier selector retained for backward compatibility. Prefer 'storageTierGroup'.",
             "title": "Storage Tier"
+          },
+          "storage_tier_group": {
+            "anyOf": [
+              {
+                "enum": [
+                  "standard",
+                  "performance",
+                  "extreme"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Storage Tier Group"
           },
           "subscription_at": {
             "anyOf": [
@@ -9523,20 +9528,7 @@
               }
             ],
             "default": null,
-            "deprecated": true,
-            "description": "Deprecated legacy storage tier alias retained for backward compatibility. Prefer 'storageTierGroup'.",
             "title": "Storagetier"
-          },
-          "storageTierGroup": {
-            "default": "standard",
-            "description": "Vendor-neutral 3-tier storage group: 'standard' (Elastic Regional Storage), 'performance' (Fast Workspace & Hot Cache), or 'extreme' (Shared Parallel All-Flash POSIX in Super-Hubs).",
-            "enum": [
-              "standard",
-              "performance",
-              "extreme"
-            ],
-            "title": "Storagetiergroup",
-            "type": "string"
           }
         },
         "title": "ClusterStorageUpdateResponse",
@@ -14928,17 +14920,6 @@
             ],
             "title": "Shared Storage Group Id"
           },
-          "storageTierGroup": {
-            "default": "standard",
-            "description": "Vendor-neutral 3-tier storage group: 'standard' (Elastic Regional Storage), 'performance' (Fast Workspace & Hot Cache), or 'extreme' (Shared Parallel All-Flash POSIX in Super-Hubs).",
-            "enum": [
-              "standard",
-              "performance",
-              "extreme"
-            ],
-            "title": "Storagetiergroup",
-            "type": "string"
-          },
           "storage_bucket_scope": {
             "anyOf": [
               {
@@ -14962,7 +14943,9 @@
                   "rapid_zonal_elastic",
                   "s3_posix_low_cost",
                   "shared_zonal_lustre",
-                  "dedicated_spine_lustre"
+                  "dedicated_spine_lustre",
+                  "weka_shared_fast",
+                  "aws_fsx_lustre"
                 ],
                 "type": "string"
               },
@@ -14970,9 +14953,23 @@
                 "type": "null"
               }
             ],
-            "deprecated": true,
-            "description": "Deprecated legacy storage tier selector retained for backward compatibility. Prefer 'storageTierGroup'.",
             "title": "Storage Tier"
+          },
+          "storage_tier_group": {
+            "anyOf": [
+              {
+                "enum": [
+                  "standard",
+                  "performance",
+                  "extreme"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Storage Tier Group"
           },
           "subscription_at": {
             "anyOf": [
@@ -15538,7 +15535,6 @@
                 "type": "null"
               }
             ],
-            "default": null,
             "description": "Optional vendor-neutral storage configuration for model weight caching, KV-cache offloading, LoRA adapters, and customer-managed encryption."
           },
           "tensorParallelSize": {
@@ -16468,10 +16464,13 @@
               {
                 "enum": [
                   "l4",
+                  "a100",
+                  "a100_40gb",
                   "a100_80gb",
                   "rtx_pro_6000",
                   "h100",
-                  "h200"
+                  "h200",
+                  "b200"
                 ],
                 "type": "string"
               },
@@ -16557,6 +16556,103 @@
           "targetPort"
         ],
         "title": "CreateSandboxTunnelRequest",
+        "type": "object"
+      },
+      "CreateScheduledIdleWindowRequest": {
+        "properties": {
+          "awsAccountId": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Awsaccountid"
+          },
+          "clusterTier": {
+            "default": "p0a_dedicated",
+            "enum": [
+              "p0a_dedicated",
+              "p0b_sovereign",
+              "partner_pool"
+            ],
+            "title": "Clustertier",
+            "type": "string"
+          },
+          "endAt": {
+            "minLength": 1,
+            "title": "Endat",
+            "type": "string"
+          },
+          "explicitContractualOptIn": {
+            "default": false,
+            "title": "Explicitcontractualoptin",
+            "type": "boolean"
+          },
+          "gpuCount": {
+            "maximum": 2048.0,
+            "minimum": 1.0,
+            "title": "Gpucount",
+            "type": "integer"
+          },
+          "nodeIds": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Nodeids",
+            "type": "array"
+          },
+          "notes": {
+            "anyOf": [
+              {
+                "maxLength": 512,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Notes"
+          },
+          "preReturnBufferSeconds": {
+            "default": 3600,
+            "maximum": 43200.0,
+            "minimum": 300.0,
+            "title": "Prereturnbufferseconds",
+            "type": "integer"
+          },
+          "providerReservationId": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Providerreservationid"
+          },
+          "skuId": {
+            "default": "b200",
+            "maxLength": 64,
+            "minLength": 1,
+            "title": "Skuid",
+            "type": "string"
+          },
+          "startAt": {
+            "minLength": 1,
+            "title": "Startat",
+            "type": "string"
+          }
+        },
+        "required": [
+          "startAt",
+          "endAt",
+          "gpuCount"
+        ],
+        "title": "CreateScheduledIdleWindowRequest",
         "type": "object"
       },
       "CreateServerMarketplaceCollectionLeaseRequest": {
@@ -16831,6 +16927,18 @@
       },
       "CreateVolumeRequest": {
         "properties": {
+          "gpuFamily": {
+            "anyOf": [
+              {
+                "maxLength": 64,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Gpufamily"
+          },
           "name": {
             "maxLength": 128,
             "minLength": 1,
@@ -16852,11 +16960,24 @@
             "type": "integer"
           },
           "storageTier": {
+            "default": "regional_hns_lake",
+            "enum": [
+              "regional_hns_lake",
+              "zonal_rapid",
+              "regional_object_rwx",
+              "block_rwo",
+              "shared_fast_posix"
+            ],
+            "title": "Storagetier",
+            "type": "string"
+          },
+          "storageTierGroup": {
             "anyOf": [
               {
                 "enum": [
-                  "zonal_rapid",
-                  "regional_hns_lake"
+                  "standard",
+                  "performance",
+                  "extreme"
                 ],
                 "type": "string"
               },
@@ -16864,21 +16985,7 @@
                 "type": "null"
               }
             ],
-            "default": null,
-            "deprecated": true,
-            "description": "Deprecated legacy storage tier alias retained for backward compatibility. Prefer 'storageTierGroup'.",
-            "title": "Storagetier"
-          },
-          "storageTierGroup": {
-            "default": "standard",
-            "description": "Vendor-neutral 3-tier storage group: 'standard' (Elastic Regional Storage), 'performance' (Fast Workspace & Hot Cache), or 'extreme' (Shared Parallel All-Flash POSIX in Super-Hubs).",
-            "enum": [
-              "standard",
-              "performance",
-              "extreme"
-            ],
-            "title": "Storagetiergroup",
-            "type": "string"
+            "title": "Storagetiergroup"
           }
         },
         "required": [
@@ -18582,7 +18689,6 @@
                 "type": "null"
               }
             ],
-            "default": null,
             "description": "Optional vendor-neutral storage configuration for model weight caching, KV-cache offloading, LoRA adapters, and customer-managed encryption."
           },
           "tenantId": {
@@ -19488,6 +19594,15 @@
             "title": "Clustertier",
             "type": "string"
           },
+          "defaultLendingMode": {
+            "default": "mode_1a_dynamic",
+            "enum": [
+              "mode_1a_dynamic",
+              "mode_1b_scheduled_window"
+            ],
+            "title": "Defaultlendingmode",
+            "type": "string"
+          },
           "elasticYieldEnabled": {
             "title": "Elasticyieldenabled",
             "type": "boolean"
@@ -19496,6 +19611,11 @@
             "default": 2.1,
             "title": "Floorrateusdpergpuhour",
             "type": "number"
+          },
+          "killSwitchActive": {
+            "default": false,
+            "title": "Killswitchactive",
+            "type": "boolean"
           },
           "kueueCohort": {
             "default": "fwdi-usc1-global",
@@ -19515,6 +19635,13 @@
             "default": 0.0,
             "title": "Lentgpuhoursmtd",
             "type": "number"
+          },
+          "minOwnerCooldownSeconds": {
+            "default": 900,
+            "maximum": 86400,
+            "minimum": 0,
+            "title": "Minownercooldownseconds",
+            "type": "integer"
           },
           "ownerRevenueShare": {
             "default": 0.85,
@@ -19546,6 +19673,64 @@
         "title": "ElasticYieldClusterPolicy",
         "type": "object"
       },
+      "ElasticYieldKillSwitchReceipt": {
+        "properties": {
+          "cancelledWindowIds": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Cancelledwindowids",
+            "type": "array"
+          },
+          "clusterId": {
+            "title": "Clusterid",
+            "type": "string"
+          },
+          "cooldownAppliedNodes": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Cooldownappliednodes",
+            "type": "array"
+          },
+          "elasticYieldDisabled": {
+            "default": true,
+            "title": "Elasticyielddisabled",
+            "type": "boolean"
+          },
+          "killSwitchActivatedAt": {
+            "title": "Killswitchactivatedat",
+            "type": "string"
+          },
+          "lendingLimitSetTo": {
+            "default": 0,
+            "minimum": 0.0,
+            "title": "Lendinglimitsetto",
+            "type": "integer"
+          },
+          "reclaimReceipt": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ElasticYieldReclaimReceipt"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "tenantId": {
+            "title": "Tenantid",
+            "type": "string"
+          }
+        },
+        "required": [
+          "clusterId",
+          "tenantId",
+          "killSwitchActivatedAt"
+        ],
+        "title": "ElasticYieldKillSwitchReceipt",
+        "type": "object"
+      },
       "ElasticYieldReclaimReceipt": {
         "properties": {
           "clusterId": {
@@ -19556,6 +19741,13 @@
             "title": "Completedat",
             "type": "string"
           },
+          "cooldownAppliedNodes": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Cooldownappliednodes",
+            "type": "array"
+          },
           "evictedP3Pods": {
             "title": "Evictedp3Pods",
             "type": "integer"
@@ -19565,10 +19757,25 @@
             "title": "Hbmzeroed",
             "type": "boolean"
           },
+          "lendingMode": {
+            "default": "mode_1a_dynamic",
+            "enum": [
+              "mode_1a_dynamic",
+              "mode_1b_scheduled_window"
+            ],
+            "title": "Lendingmode",
+            "type": "string"
+          },
           "localNvmeScrubbed": {
             "default": true,
             "title": "Localnvmescrubbed",
             "type": "boolean"
+          },
+          "minOwnerCooldownSeconds": {
+            "default": 900,
+            "minimum": 0.0,
+            "title": "Minownercooldownseconds",
+            "type": "integer"
           },
           "reclaimDurationMs": {
             "title": "Reclaimdurationms",
@@ -19814,17 +20021,6 @@
           },
           "status": {
             "title": "Status",
-            "type": "string"
-          },
-          "storageTierGroup": {
-            "default": "standard",
-            "description": "Vendor-neutral 3-tier storage group: 'standard' (Elastic Regional Storage), 'performance' (Fast Workspace & Hot Cache), or 'extreme' (Shared Parallel All-Flash POSIX in Super-Hubs).",
-            "enum": [
-              "standard",
-              "performance",
-              "extreme"
-            ],
-            "title": "Storagetiergroup",
             "type": "string"
           },
           "updatedAt": {
@@ -26590,6 +26786,20 @@
         "title": "LatencyClass",
         "type": "string"
       },
+      "ListScheduledIdleWindowsResponse": {
+        "description": "Typed list response for Mode 1B scheduled idle lending windows.",
+        "properties": {
+          "windows": {
+            "items": {
+              "$ref": "#/components/schemas/ScheduledIdleWindow"
+            },
+            "title": "Windows",
+            "type": "array"
+          }
+        },
+        "title": "ListScheduledIdleWindowsResponse",
+        "type": "object"
+      },
       "LlmReceipt": {
         "additionalProperties": false,
         "description": "Proof of one fixture LLM call: tier, router decision, cache outcomes.",
@@ -27308,7 +27518,7 @@
         "type": "string"
       },
       "ModelStorageSpec": {
-        "description": "Vendor-neutral storage configuration for inference model weight caching, KV-cache offloading, LoRA adapter artifacts, and customer-managed encryption keys.",
+        "description": "Vendor-neutral storage configuration for model weight caching, KV offloading, LoRA adapters, and CMEK.",
         "properties": {
           "cmekKeyUri": {
             "anyOf": [
@@ -27319,7 +27529,6 @@
                 "type": "null"
               }
             ],
-            "default": null,
             "description": "Optional customer-managed encryption key (CMEK) URI for encrypting cached model weights and deployment storage artifacts.",
             "title": "Cmekkeyuri"
           },
@@ -27343,7 +27552,6 @@
                 "type": "null"
               }
             ],
-            "default": null,
             "description": "Optional reference URI or identifier for a LoRA adapter artifact mounted onto the deployment.",
             "title": "Loraadapterref"
           },
@@ -34396,10 +34604,13 @@
               {
                 "enum": [
                   "l4",
+                  "a100",
+                  "a100_40gb",
                   "a100_80gb",
                   "rtx_pro_6000",
                   "h100",
-                  "h200"
+                  "h200",
+                  "b200"
                 ],
                 "type": "string"
               },
@@ -34678,6 +34889,161 @@
         "title": "SandboxTunnelRecord",
         "type": "object"
       },
+      "ScheduledIdleWindow": {
+        "properties": {
+          "admittedWorkloadIds": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Admittedworkloadids",
+            "type": "array"
+          },
+          "clearingRateMultiplier": {
+            "default": 2.0,
+            "exclusiveMinimum": 0.0,
+            "title": "Clearingratemultiplier",
+            "type": "number"
+          },
+          "clusterId": {
+            "title": "Clusterid",
+            "type": "string"
+          },
+          "clusterTier": {
+            "enum": [
+              "p0a_dedicated",
+              "p0b_sovereign",
+              "partner_pool"
+            ],
+            "title": "Clustertier",
+            "type": "string"
+          },
+          "createdAt": {
+            "title": "Createdat",
+            "type": "string"
+          },
+          "endAt": {
+            "title": "Endat",
+            "type": "string"
+          },
+          "gpuCount": {
+            "minimum": 1.0,
+            "title": "Gpucount",
+            "type": "integer"
+          },
+          "lendingMode": {
+            "default": "mode_1b_scheduled_window",
+            "enum": [
+              "mode_1a_dynamic",
+              "mode_1b_scheduled_window"
+            ],
+            "title": "Lendingmode",
+            "type": "string"
+          },
+          "nodeIds": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Nodeids",
+            "type": "array"
+          },
+          "notes": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Notes"
+          },
+          "preReturnBufferSeconds": {
+            "default": 3600,
+            "minimum": 300.0,
+            "title": "Prereturnbufferseconds",
+            "type": "integer"
+          },
+          "preReturnDrainAt": {
+            "title": "Prereturndrainat",
+            "type": "string"
+          },
+          "preReturnWorkflowId": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Prereturnworkflowid"
+          },
+          "returnedCleanAt": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Returnedcleanat"
+          },
+          "scrubAttested": {
+            "default": false,
+            "title": "Scrubattested",
+            "type": "boolean"
+          },
+          "skuId": {
+            "default": "b200",
+            "title": "Skuid",
+            "type": "string"
+          },
+          "startAt": {
+            "title": "Startat",
+            "type": "string"
+          },
+          "status": {
+            "default": "scheduled",
+            "enum": [
+              "scheduled",
+              "active",
+              "draining",
+              "returned",
+              "cancelled",
+              "killed"
+            ],
+            "title": "Status",
+            "type": "string"
+          },
+          "tenantId": {
+            "title": "Tenantid",
+            "type": "string"
+          },
+          "updatedAt": {
+            "title": "Updatedat",
+            "type": "string"
+          },
+          "windowId": {
+            "title": "Windowid",
+            "type": "string"
+          }
+        },
+        "required": [
+          "windowId",
+          "clusterId",
+          "tenantId",
+          "clusterTier",
+          "startAt",
+          "endAt",
+          "preReturnDrainAt",
+          "gpuCount",
+          "createdAt",
+          "updatedAt"
+        ],
+        "title": "ScheduledIdleWindow",
+        "type": "object"
+      },
       "SchedulerQuoteRequestPayload": {
         "additionalProperties": false,
         "description": "Request body for ``POST /v1/scheduler/quote``.",
@@ -34690,6 +35056,38 @@
           "allow_spot": {
             "default": true,
             "title": "Allow Spot",
+            "type": "boolean"
+          },
+          "artifact_gb_by_source": {
+            "additionalProperties": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "title": "Artifact Gb By Source",
+            "type": "object"
+          },
+          "artifact_neutral_origin": {
+            "default": false,
+            "title": "Artifact Neutral Origin",
+            "type": "boolean"
+          },
+          "artifact_via_interconnect": {
+            "default": false,
+            "title": "Artifact Via Interconnect",
+            "type": "boolean"
+          },
+          "artifact_via_nat": {
+            "default": false,
+            "title": "Artifact Via Nat",
             "type": "boolean"
           },
           "checkpoint_interval_hours": {
@@ -34705,6 +35103,23 @@
             "minimum": 0.0,
             "title": "Checkpoint Reload Hours",
             "type": "number"
+          },
+          "checkpoint_size_gb": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "integer"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Checkpoint Size Gb"
           },
           "cold_start_hours": {
             "default": 0.05,
@@ -39187,7 +39602,7 @@
       },
       "ToolCallAttribution": {
         "additionalProperties": false,
-        "description": "One promoted tool call priced at the v0 table.",
+        "description": "One executed tool call and its price.",
         "properties": {
           "acu": {
             "minimum": 0.0,
@@ -40846,7 +41261,6 @@
           },
           "monthlyRateUsdPerGib": {
             "default": 0.04,
-            "description": "Effective monthly storage rate in USD per GiB ($0.04 default for Standard Elastic Regional Storage; varies by storageTierGroup).",
             "title": "Monthlyrateusdpergib",
             "type": "number"
           },
@@ -40874,11 +41288,23 @@
             "type": "string"
           },
           "storageTier": {
+            "enum": [
+              "regional_hns_lake",
+              "zonal_rapid",
+              "regional_object_rwx",
+              "block_rwo",
+              "shared_fast_posix"
+            ],
+            "title": "Storagetier",
+            "type": "string"
+          },
+          "storageTierGroup": {
             "anyOf": [
               {
                 "enum": [
-                  "zonal_rapid",
-                  "regional_hns_lake"
+                  "standard",
+                  "performance",
+                  "extreme"
                 ],
                 "type": "string"
               },
@@ -40886,21 +41312,7 @@
                 "type": "null"
               }
             ],
-            "default": null,
-            "deprecated": true,
-            "description": "Deprecated legacy storage tier alias retained for backward compatibility. Prefer 'storageTierGroup'.",
-            "title": "Storagetier"
-          },
-          "storageTierGroup": {
-            "default": "standard",
-            "description": "Vendor-neutral 3-tier storage group: 'standard' (Elastic Regional Storage), 'performance' (Fast Workspace & Hot Cache), or 'extreme' (Shared Parallel All-Flash POSIX in Super-Hubs).",
-            "enum": [
-              "standard",
-              "performance",
-              "extreme"
-            ],
-            "title": "Storagetiergroup",
-            "type": "string"
+            "title": "Storagetiergroup"
           },
           "tenantId": {
             "title": "Tenantid",
@@ -40917,6 +41329,7 @@
           "tenantId",
           "name",
           "sizeGib",
+          "storageTier",
           "createdAt"
         ],
         "title": "TrainingVolumeRecord",
@@ -42033,24 +42446,6 @@
             ],
             "title": "Shared Storage Group Id"
           },
-          "storageTierGroup": {
-            "anyOf": [
-              {
-                "enum": [
-                  "standard",
-                  "performance",
-                  "extreme"
-                ],
-                "type": "string"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "default": null,
-            "description": "Vendor-neutral 3-tier storage group: 'standard' (Elastic Regional Storage), 'performance' (Fast Workspace & Hot Cache), or 'extreme' (Shared Parallel All-Flash POSIX in Super-Hubs).",
-            "title": "Storagetiergroup"
-          },
           "storage_bucket_scope": {
             "anyOf": [
               {
@@ -42074,7 +42469,9 @@
                   "rapid_zonal_elastic",
                   "s3_posix_low_cost",
                   "shared_zonal_lustre",
-                  "dedicated_spine_lustre"
+                  "dedicated_spine_lustre",
+                  "weka_shared_fast",
+                  "aws_fsx_lustre"
                 ],
                 "type": "string"
               },
@@ -42082,9 +42479,23 @@
                 "type": "null"
               }
             ],
-            "deprecated": true,
-            "description": "Deprecated legacy storage tier selector retained for backward compatibility. Prefer 'storageTierGroup'.",
             "title": "Storage Tier"
+          },
+          "storage_tier_group": {
+            "anyOf": [
+              {
+                "enum": [
+                  "standard",
+                  "performance",
+                  "extreme"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Storage Tier Group"
           },
           "workload_mode": {
             "anyOf": [
@@ -42177,7 +42588,6 @@
                 "type": "null"
               }
             ],
-            "default": null,
             "description": "Optional vendor-neutral storage configuration for model weight caching, KV-cache offloading, LoRA adapters, and customer-managed encryption."
           },
           "tensorParallelSize": {
@@ -42239,6 +42649,13 @@
             "default": 0,
             "minimum": 0.0,
             "title": "Lendinglimit",
+            "type": "integer"
+          },
+          "minOwnerCooldownSeconds": {
+            "default": 900,
+            "maximum": 86400.0,
+            "minimum": 0.0,
+            "title": "Minownercooldownseconds",
             "type": "integer"
           }
         },
@@ -89962,6 +90379,152 @@
         "x-fwdi-stability": "preview"
       }
     },
+    "/v1/exchange/elastic-yield/clusters/{cluster_id}/kill-switch": {
+      "post": {
+        "operationId": "triggerElasticYieldClusterKillSwitch",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "cluster_id",
+            "required": true,
+            "schema": {
+              "title": "Cluster Id",
+              "type": "string"
+            }
+          },
+          {
+            "description": "Optional client-generated idempotency key (24h deduplication window; payload mismatch returns 409 IDEMPOTENCY_CONFLICT).",
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": false,
+            "schema": {
+              "maxLength": 256,
+              "minLength": 1,
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ElasticYieldKillSwitchReceipt"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": [
+              "clusters:write"
+            ]
+          }
+        ],
+        "summary": "Trigger Elastic Yield Cluster Kill Switch",
+        "tags": [
+          "exchange"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-cluster-authority": {
+          "authority": "owner_only",
+          "minApprovalLevel": null,
+          "oikosAction": "owner_only",
+          "redactOwnerPricing": false,
+          "requiresOwnerAgreement": false,
+          "serviceAccountAllowed": false
+        },
+        "x-fwdi-idempotency-mode": "idempotency-key",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [
+          "clusters:write"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
     "/v1/exchange/elastic-yield/clusters/{cluster_id}/reclaim": {
       "post": {
         "operationId": "reclaimElasticYieldCluster",
@@ -90101,6 +90664,439 @@
           "serviceAccountAllowed": false
         },
         "x-fwdi-idempotency-mode": "idempotency-key",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [
+          "clusters:write"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/exchange/elastic-yield/clusters/{cluster_id}/windows": {
+      "get": {
+        "operationId": "listElasticYieldScheduledWindows",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "cluster_id",
+            "required": true,
+            "schema": {
+              "title": "Cluster Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ListScheduledIdleWindowsResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": [
+              "clusters:read"
+            ]
+          }
+        ],
+        "summary": "List Elastic Yield Scheduled Windows",
+        "tags": [
+          "exchange"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-cluster-authority": {
+          "authority": "owner_only",
+          "minApprovalLevel": null,
+          "oikosAction": "owner_only",
+          "redactOwnerPricing": false,
+          "requiresOwnerAgreement": false,
+          "serviceAccountAllowed": false
+        },
+        "x-fwdi-idempotent": false,
+        "x-fwdi-pagination-mode": "singleton",
+        "x-fwdi-scopes": [
+          "clusters:read"
+        ],
+        "x-fwdi-stability": "preview"
+      },
+      "post": {
+        "operationId": "createElasticYieldScheduledWindow",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "cluster_id",
+            "required": true,
+            "schema": {
+              "title": "Cluster Id",
+              "type": "string"
+            }
+          },
+          {
+            "description": "Optional client-generated idempotency key (24h deduplication window; payload mismatch returns 409 IDEMPOTENCY_CONFLICT).",
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": false,
+            "schema": {
+              "maxLength": 256,
+              "minLength": 1,
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateScheduledIdleWindowRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ScheduledIdleWindow"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": [
+              "clusters:write"
+            ]
+          }
+        ],
+        "summary": "Create Elastic Yield Scheduled Window",
+        "tags": [
+          "exchange"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-cluster-authority": {
+          "authority": "owner_only",
+          "minApprovalLevel": null,
+          "oikosAction": "owner_only",
+          "redactOwnerPricing": false,
+          "requiresOwnerAgreement": false,
+          "serviceAccountAllowed": false
+        },
+        "x-fwdi-idempotency-mode": "idempotency-key",
+        "x-fwdi-idempotent": true,
+        "x-fwdi-scopes": [
+          "clusters:write"
+        ],
+        "x-fwdi-stability": "preview"
+      }
+    },
+    "/v1/exchange/elastic-yield/clusters/{cluster_id}/windows/{window_id}": {
+      "delete": {
+        "operationId": "cancelElasticYieldScheduledWindow",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "cluster_id",
+            "required": true,
+            "schema": {
+              "title": "Cluster Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "path",
+            "name": "window_id",
+            "required": true,
+            "schema": {
+              "title": "Window Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ScheduledIdleWindow"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Authentication required or token invalid/expired/revoked"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Missing required scope, wrong audience, entitlement, or human-only operation"
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource not found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Resource or idempotency conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Rate limit exceeded (honor Retry-After header)"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal server error (report X-Request-Id to support)"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Upstream service temporarily unavailable (honor Retry-After header)"
+          }
+        },
+        "security": [
+          {
+            "ServiceAccountBearer": [
+              "clusters:write"
+            ]
+          }
+        ],
+        "summary": "Cancel Elastic Yield Scheduled Window",
+        "tags": [
+          "exchange"
+        ],
+        "x-fwdi-audience": "public",
+        "x-fwdi-canonical-host": "bff.fwdi.ai",
+        "x-fwdi-cluster-authority": {
+          "authority": "owner_only",
+          "minApprovalLevel": null,
+          "oikosAction": "owner_only",
+          "redactOwnerPricing": false,
+          "requiresOwnerAgreement": false,
+          "serviceAccountAllowed": false
+        },
+        "x-fwdi-idempotency-mode": "naturally-idempotent",
         "x-fwdi-idempotent": true,
         "x-fwdi-scopes": [
           "clusters:write"
