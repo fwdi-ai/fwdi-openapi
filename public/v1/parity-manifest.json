@@ -619,6 +619,32 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "DELETE /v1/compute/images/{}",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "deleteFastImage",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "DELETE /v1/compute/pods/{}",
       "area": "Clusters",
       "audience": "public",
@@ -809,6 +835,32 @@
       "operationId": "deleteApiKey",
       "otherAddresses": [],
       "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "DELETE /v1/organization/service-accounts/{}",
+      "area": "Service accounts & sign-in",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "deleteOrganizationServiceAccountResource",
+      "otherAddresses": [],
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
       "whoMayUse": "signed-in-human"
@@ -1329,7 +1381,7 @@
         "prod": "unprobed",
         "test": "unprobed"
       },
-      "operationId": "ready",
+      "operationId": "ready2",
       "otherAddresses": [
         "GET /health/ready",
         "GET /readyz"
@@ -3104,6 +3156,84 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "GET /v1/billing/prepaid",
+      "area": "Workspace & audit",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getPrepaidBilling",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "GET /v1/billing/tier-and-credits",
+      "area": "Workspace & audit",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getBillingTierAndCredits",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "GET /v1/bootstrap",
+      "area": "Workspace & audit",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getBootstrap",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "GET /v1/catalog/clusters",
       "area": "Workspace & audit",
       "audience": "public",
@@ -4837,6 +4967,136 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "GET /v1/compute/images",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "listFastImages",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/compute/images/bases",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "listCuratedBaseImages",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/compute/images/builds/{}",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getFastImageBuild",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/compute/images/builds/{}/logs",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "streamFastImageBuildLogs",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/compute/images/{}",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getFastImage",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "GET /v1/compute/pods",
       "area": "Clusters",
       "audience": "public",
@@ -5400,6 +5660,32 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "GET /v1/events/stream",
+      "area": "Workspace & audit",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "streamControlPlaneEvents",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "GET /v1/exchange/access-requests",
       "area": "Marketplace, yield & reseller",
       "audience": "public",
@@ -5952,6 +6238,32 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "GET /v1/models/hf-metadata",
+      "area": "Inference",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getHuggingFaceModelMetadata",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "GET /v1/models/{}",
       "area": "Inference",
       "audience": "public",
@@ -6069,6 +6381,110 @@
       "regionalOnly": false,
       "service": "gateway-api",
       "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/organization/enrollment-policy",
+      "area": "Workspace & audit",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getOrganizationEnrollmentPolicy",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "GET /v1/organization/residency-policy",
+      "area": "Workspace & audit",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getOrganizationResidencyPolicy",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "GET /v1/organization/service-accounts",
+      "area": "Service accounts & sign-in",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "listOrganizationServiceAccounts",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "GET /v1/organization/service-accounts/{}",
+      "area": "Service accounts & sign-in",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "getOrganizationServiceAccountResource",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "signed-in-human"
     },
     {
       "action": "GET /v1/organizations/{}/service-accounts",
@@ -6943,6 +7359,32 @@
       "operationId": "getOrganizationSettings",
       "otherAddresses": [],
       "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "GET /v1/status/banner",
+      "area": "Workspace & audit",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "publicStatusBanner",
+      "otherAddresses": [],
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
       "whoMayUse": "anyone"
@@ -9175,6 +9617,32 @@
       "regionalOnly": false,
       "service": "grid-api",
       "whoMayUse": "anyone"
+    },
+    {
+      "action": "PATCH /v1/organization/service-accounts/{}",
+      "area": "Service accounts & sign-in",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "patchOrganizationServiceAccountResource",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "signed-in-human"
     },
     {
       "action": "PATCH /v1/organizations/{}/service-accounts/{}",
@@ -11433,6 +11901,58 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "POST /v1/billing/model-factory/activate",
+      "area": "Workspace & audit",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "activateModelFactory",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "POST /v1/billing/top-ups",
+      "area": "Workspace & audit",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "createPrepaidTopUp",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
       "action": "POST /v1/chat/completions",
       "area": "Inference",
       "audience": "public",
@@ -12969,6 +13489,136 @@
       "whoMayUse": "anyone"
     },
     {
+      "action": "POST /v1/compute/images/builds",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "createFastImageBuild",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/compute/images/builds/{}/cancel",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "cancelFastImageBuild",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/compute/images/builds/{}/start",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "startFastImageBuild",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/compute/images/convert",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "convertFastImage",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/compute/images/{}/replicate",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "replicateFastImage",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
       "action": "POST /v1/compute/pods",
       "area": "Clusters",
       "audience": "public",
@@ -13028,6 +13678,32 @@
       "operationId": "execComputePod",
       "otherAddresses": [],
       "outcome": "done",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/compute/pods/{}/snapshots",
+      "area": "Clusters",
+      "audience": "public",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "createComputePodSnapshot",
+      "otherAddresses": [],
+      "outcome": "planned",
       "regionalOnly": false,
       "service": "grid-api",
       "whoMayUse": "anyone"
@@ -14549,6 +15225,84 @@
       "regionalOnly": false,
       "service": "gateway-api",
       "whoMayUse": "anyone"
+    },
+    {
+      "action": "POST /v1/organization",
+      "area": "Workspace & audit",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "createOrganization",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "POST /v1/organization/service-accounts",
+      "area": "Service accounts & sign-in",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "createOrganizationServiceAccount",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "signed-in-human"
+    },
+    {
+      "action": "POST /v1/organization/service-accounts/{}",
+      "area": "Service accounts & sign-in",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "postOrganizationServiceAccountResource",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "signed-in-human"
     },
     {
       "action": "POST /v1/organizations/{}/service-accounts",
@@ -18665,6 +19419,32 @@
       "regionalOnly": false,
       "service": "grid-api",
       "whoMayUse": "anyone"
+    },
+    {
+      "action": "PUT /v1/organization/residency-policy",
+      "area": "Workspace & audit",
+      "audience": "human-only",
+      "clients": {
+        "consoleLibraryOnly": false,
+        "consoleScreens": [],
+        "pythonCommands": [],
+        "pythonSdk": false,
+        "rustCommands": [],
+        "rustSdk": false,
+        "targetRustCommands": [],
+        "typescriptSdk": false
+      },
+      "inScope": false,
+      "live": {
+        "prod": "unprobed",
+        "test": "unprobed"
+      },
+      "operationId": "updateOrganizationResidencyPolicy",
+      "otherAddresses": [],
+      "outcome": "planned",
+      "regionalOnly": false,
+      "service": "grid-api",
+      "whoMayUse": "signed-in-human"
     },
     {
       "action": "PUT /v1/policies/routing",
@@ -25704,7 +26484,7 @@
       "done": 575,
       "dropped": 0,
       "exempt": 10,
-      "planned": 5
+      "planned": 35
     },
     "byArea": {
       "Agents & templates": {
@@ -25725,10 +26505,10 @@
         "dropped": 0,
         "exempt": 0,
         "inScope": 130,
-        "planned": 0,
+        "planned": 12,
         "python": 130,
         "rust": 130,
-        "totalActions": 130,
+        "totalActions": 142,
         "typescript": 130
       },
       "Deployments": {
@@ -25761,10 +26541,10 @@
         "dropped": 0,
         "exempt": 0,
         "inScope": 11,
-        "planned": 0,
+        "planned": 1,
         "python": 11,
         "rust": 11,
-        "totalActions": 11,
+        "totalActions": 12,
         "typescript": 11
       },
       "Marketplace, yield & reseller": {
@@ -25833,10 +26613,10 @@
         "dropped": 0,
         "exempt": 4,
         "inScope": 15,
-        "planned": 0,
+        "planned": 6,
         "python": 15,
         "rust": 15,
-        "totalActions": 19,
+        "totalActions": 25,
         "typescript": 15
       },
       "Workspace & audit": {
@@ -25845,10 +26625,10 @@
         "dropped": 0,
         "exempt": 5,
         "inScope": 54,
-        "planned": 0,
+        "planned": 11,
         "python": 54,
         "rust": 54,
-        "totalActions": 59,
+        "totalActions": 70,
         "typescript": 54
       }
     },
@@ -25864,11 +26644,11 @@
       "prodAnswers": 0,
       "prodMissing": 0,
       "prodRegional": 17,
-      "prodUnprobed": 573,
+      "prodUnprobed": 603,
       "testAnswers": 0,
       "testMissing": 0,
       "testRegional": 17,
-      "testUnprobed": 573
+      "testUnprobed": 603
     },
     "pythonCommands": {
       "done": 425,
@@ -25879,7 +26659,7 @@
       "rustParityPct": 100.0,
       "total": 442
     },
-    "totalCanonicalActions": 590,
+    "totalCanonicalActions": 620,
     "unmappedClientCalls": 19
   },
   "unmappedClientCalls": [

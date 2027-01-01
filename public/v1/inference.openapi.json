@@ -2174,7 +2174,8 @@
             "enum": [
               "disk",
               "nixl_tensor",
-              "delta_checkpoint"
+              "delta_checkpoint",
+              "weka_snapshot"
             ],
             "title": "Transport",
             "type": "string"
@@ -2309,7 +2310,8 @@
             "enum": [
               "disk",
               "nixl_tensor",
-              "delta_checkpoint"
+              "delta_checkpoint",
+              "weka_snapshot"
             ],
             "title": "Transport",
             "type": "string"
@@ -4539,7 +4541,7 @@
     },
     "/ready": {
       "get": {
-        "operationId": "ready",
+        "operationId": "ready2",
         "responses": {
           "200": {
             "content": {
@@ -4635,7 +4637,7 @@
     "/readyz": {
       "get": {
         "deprecated": true,
-        "operationId": "ready2",
+        "operationId": "ready3",
         "responses": {
           "200": {
             "content": {
